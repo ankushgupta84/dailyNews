@@ -21,7 +21,9 @@ const SECTION_TITLES = {
 
 const PHONE = window.matchMedia("(max-width: 680px)");
 
-let dates = [];          // newest first
+const HISTORY_DAYS = 7;  // the archive offers today and the six days before it
+
+let dates = [];          // newest first, within HISTORY_DAYS
 let libraryLinks = {};   // source name -> library access URL
 let current = null;      // date being shown
 
@@ -264,7 +266,7 @@ function renderJump(edition) {
     const a = el("a", null, title);
     a.href = "#" + id;
     a.addEventListener("click", (event) => {
-      event.preventDefault(); // keep the URL hash free for the edition date
+      event.preventDefault(); // scroll in place without adding a URL hash
       const target = document.getElementById(id);
       if (target.tagName === "DETAILS") target.open = true;
       target.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -309,10 +311,15 @@ function editionPath(date) {
   return `editions/${y}/${m}/${date}.json`;
 }
 
-function todayIso() {
-  const now = new Date();
+function isoDaysAgo(days) {
+  const d = new Date();
+  d.setDate(d.getDate() - days);
   const pad = (n) => String(n).padStart(2, "0");
-  return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+}
+
+function todayIso() {
+  return isoDaysAgo(0);
 }
 
 function showError(error) {
@@ -332,7 +339,6 @@ async function show(date) {
   document.getElementById("next").disabled = index === 0;
   document.getElementById("prev").disabled = index === dates.length - 1;
   document.getElementById("archive").value = date;
-  if (location.hash.slice(1) !== date) history.replaceState(null, "", "#" + date);
 
   const notice = document.getElementById("notice");
   notice.hidden = !(index === 0 && date < todayIso());
@@ -361,12 +367,13 @@ function initTheme() {
 async function init() {
   initTheme();
   const [index, profile] = await Promise.all([getJson("editions/index.json"), getJson("profile.json")]);
-  dates = index.dates;
+  const oldest = isoDaysAgo(HISTORY_DAYS - 1);
+  dates = index.dates.filter(d => d >= oldest);
   libraryLinks = profile.libraryLinks;
   if (!dates.length) {
-    // Not an error: nothing has been published yet. Show a notice and render nothing else.
+    // Not an error: nothing was published this week. Show a notice and render nothing else.
     const notice = document.getElementById("notice");
-    notice.textContent = "No edition has been published yet.";
+    notice.textContent = "No edition has been published in the past week.";
     notice.hidden = false;
     return;
   }
@@ -380,13 +387,9 @@ async function init() {
   archive.addEventListener("change", () => show(archive.value).catch(showError));
   document.getElementById("prev").addEventListener("click", () => step(1));
   document.getElementById("next").addEventListener("click", () => step(-1));
-  window.addEventListener("hashchange", () => {
-    const wanted = location.hash.slice(1);
-    if (dates.includes(wanted) && wanted !== current) show(wanted).catch(showError);
-  });
 
-  const wanted = location.hash.slice(1);
-  await show(dates.includes(wanted) ? wanted : dates[0]);
+  // Always open on the newest edition; older ones are a pick from the archive.
+  await show(dates[0]);
 }
 
 init().catch(showError);
