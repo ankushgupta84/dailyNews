@@ -1,0 +1,467 @@
+{
+  "date": "2026-11-29",
+  "kind": "sunday",
+  "generatedAt": "2026-11-29T15:27:07Z",
+  "frontPage": [
+    {
+      "headline": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "summary": "Pakistan's military said it will send troops to help strengthen Saudi Arabia's defenses after repeated attacks by Yemen's Iran-backed Houthi rebels.",
+      "whyItMatters": "The Gulf conflict is spreading into regional troop commitments, which keeps energy and shipping risk on the table for markets.",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "source": "NPR"
+    },
+    {
+      "headline": "Google halts 'illegal construction' of Belgian AI data centre",
+      "summary": "The BBC reports that Google has halted what it describes as illegal construction of an AI data centre in Belgium. The legal dispute comes as backlash grows worldwide against data centres over environmental concerns.",
+      "whyItMatters": "Permitting and local legal risk are becoming a gating factor for AI capacity, not just chips and power.",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "tags": [
+        "GOOGL"
+      ]
+    },
+    {
+      "headline": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "summary": "BleepingComputer reports that the official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised and used to deliver trojanized installers carrying Python-based remote access malware.",
+      "whyItMatters": "A compromised official download channel defeats the usual advice to fetch from the vendor, which argues for verifying signatures and hashes out of band.",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "source": "BleepingComputer"
+    },
+    {
+      "headline": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge substantial differences between them, but reports say no further talks are planned.",
+      "whyItMatters": "A drawn-out coalition fight in Israel prolongs uncertainty in a region already dealing with the Houthi conflict.",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "headline": "OPEC+ to set oil production targets for 2027 amid internal divisions",
+      "summary": "The Washington Post reports OPEC+ is set to decide 2027 output targets at Sunday's meeting amid internal divisions, a projected oil surplus and the unresolved Middle East war.",
+      "whyItMatters": "Output targets set against an expected surplus and an unresolved war will shape energy costs that feed into data center power economics.",
+      "url": "https://www.washingtonpost.com/world/2026/11/29/opec-set-oil-production-targets-2027-amid-internal-divisions/",
+      "source": "The Washington Post"
+    },
+    {
+      "headline": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "summary": "The BBC reports a magnitude 5.0 earthquake and several aftershocks hit Los Angeles, shattering windows at LAX and damaging some stores and homes.",
+      "whyItMatters": "Seismic events are a reminder that West Coast infrastructure, including cloud regions, needs tested failover plans.",
+      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    }
+  ],
+  "watchlist": {
+    "asOf": "Nov 25 close",
+    "movers": [
+      {
+        "ticker": "IMSR",
+        "changePct": 5.6,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "IONQ",
+        "changePct": 5.1,
+        "reason": "IonQ's quantum key distribution systems passed IDEMIA validation, per a Zacks headline; the headline does not tie it to the move.",
+        "url": "https://www.nasdaq.com/articles/ionqs-qkd-systems-pass-idemia-validation-critical-communications"
+      },
+      {
+        "ticker": "ORCL",
+        "changePct": -5.1,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "MU",
+        "changePct": -4.5,
+        "reason": "A Motley Fool headline says the stock has fallen about 47% since June; it does not explain this session's drop.",
+        "url": "https://www.nasdaq.com/articles/micron-stock-has-fallen-about-47-june-heres-my-price-target-end-2030"
+      },
+      {
+        "ticker": "NVDA",
+        "changePct": -3.9,
+        "reason": "A Motley Fool headline says the stock fell below $150 again; it gives no cause for the move.",
+        "url": "https://www.nasdaq.com/articles/nvidia-stock-fell-below-150-again-even-jensen-huang-back-it-bargain-buy"
+      },
+      {
+        "ticker": "PATH",
+        "changePct": 3.7,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "META",
+        "changePct": 3.4,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "AMZN",
+        "changePct": -3.1,
+        "reason": "A Motley Fool headline notes the stock is up 6% in November while the Nasdaq is down 5%; it does not explain the day's decline.",
+        "url": "https://www.nasdaq.com/articles/amazon-stock-6-november-while-nasdaq-down-5-history-says-what-followed-other-7-times"
+      },
+      {
+        "ticker": "SMCI",
+        "changePct": 3.1,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "DRAM",
+        "changePct": -3.0,
+        "reason": "No headline found."
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "RBRK",
+        "date": "2026-11-30",
+        "note": "after the close"
+      },
+      {
+        "ticker": "PATH",
+        "date": "2026-12-03",
+        "note": "after the close"
+      },
+      {
+        "ticker": "AVGO",
+        "date": "2026-12-09",
+        "note": "after the close"
+      }
+    ],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-04",
+        "event": "Jobs report for November (8:30 a.m. ET)",
+        "note": "Employment data for the month."
+      },
+      {
+        "date": "2026-12-09",
+        "event": "Fed rate decision, with economic projections",
+        "note": "Central bank decision and fresh projections."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Consumer Price Index for November (8:30 a.m. ET)",
+        "note": "Inflation reading for the month."
+      }
+    ],
+    "bearCase": {
+      "subject": "Market rebound",
+      "summary": "MarketWatch argues that stock-market rebounds tend to give way to lower lows when they happen while the Fed is raising interest rates, so a bottom may not yet be in.",
+      "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+      "source": "MarketWatch"
+    }
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+          "summary": "MarketWatch previews Salesforce earnings as a status check on software stocks amid AI turmoil. An analyst quoted says a good quarter from Adobe and Salesforce could show the tech sector is about more than AI.",
+          "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "Gold, Bonds, Toothpaste—Everything Is an AI Trade Now",
+          "summary": "The Wall Street Journal argues that the AI trade has spread into other markets through its effect on the economy and on how investors behave.",
+          "url": "https://www.wsj.com/finance/stocks/gold-bonds-toothpasteeverything-is-an-ai-trade-now-922527d6?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+          "summary": "The New York Times reports that Black Friday sales rose 5.8 percent this year, with gains online and in stores, citing Mastercard's chief economist.",
+          "url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Netflix's gaming strategy is maturing. Will it pay off?",
+          "summary": "CNBC reports that Netflix has narrowed its gaming push to four areas as it looks for stronger engagement, retention and a clearer payoff.",
+          "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+          "source": "CNBC",
+          "tags": [
+            "NFLX"
+          ]
+        },
+        {
+          "headline": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+          "summary": "CNBC reports that a token tied to the Trump family-backed World Liberty Financial lost more than half its value in a day, and that the project blames Binance.",
+          "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
+          "summary": "The Times reports that the AI boom is on track to lift Manhattan's office market to its strongest year since 2000, and that AI companies are getting creative as space tightens.",
+          "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+          "summary": "Google has added four context-parallelism strategies to MaxText, its open-source JAX training framework. They allow LLM training with context lengths up to 14 million tokens on Cloud TPUs.",
+          "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "AI data center developer Lian plans $500m IPO in London, UK",
+          "summary": "Luxembourg-based AI data center developer Lian is planning a London IPO, with BNP Paribas, Berenberg, Investec and Societe Generale arranging the offering.",
+          "url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Unkernel and Trynix just transported computing to 2035",
+          "summary": "The Register's FOSS desk follows a blog post titled '2035 came early' and argues that quick-and-dirty projects such as Unkernel and Trynix may be where computing is shifting.",
+          "url": "https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200",
+          "source": "The Register"
+        },
+        {
+          "headline": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "summary": "Simon Willison observes that frontier LLMs released in the second half of 2026 are much better at visual reasoning and design, and argues that code-driven illustrations are more useful than images from dedicated image models.",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "source": "Simon Willison"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "College Board confirms data breach after unauthorized password changes",
+          "summary": "College Board confirmed a data breach after students reported unexpected password changes on Thanksgiving. It said attackers reached its account registration and financial aid application systems.",
+          "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "New Balance Japan suffers breach exposing 3.7 million customer records",
+          "summary": "New Balance Japan said a third-party data breach exposed 3.74 million customer records from its online store.",
+          "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+          "source": "BleepingComputer"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+          "summary": "Pinecone released pg_pinecone, an open-source PostgreSQL extension that adds vector search to existing pgvector columns without a Pinecone account. It filters during search, not after candidate retrieval, which targets a pgvector HNSW limitation on selective queries.",
+          "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes",
+          "summary": "Netflix built Quasar, an internal tool that uses semantic code indexing and API comparisons to find downstream consumers affected by library changes. It is also exploring agent-assisted migrations of those consumers.",
+          "url": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+          "source": "InfoQ Architecture"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+          "summary": "CNBC reports that health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
+          "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
+          "summary": "The New York Times interviews Mark Cuban, whose latest venture aims to lower the cost of medicine and who says he will work with Republicans, Democrats and artificial intelligence to do it.",
+          "url": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "A new era of AI-driven chaos? That might just be progress | Analysis",
+          "summary": "The Seattle Times analysis says incidents involving Microsoft's Outlook and the Federal Aviation Administration this month showed how dependent we are on fragile technology.",
+          "url": "https://www.seattletimes.com/business/a-new-era-of-ai-driven-chaos-that-might-just-be-progress-analysis/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_business",
+          "source": "The Seattle Times"
+        },
+        {
+          "headline": "Phone maker Nothing to launch earbuds and case with AI recording",
+          "summary": "Phone maker Nothing is preparing to debut earbuds with built-in microphones and a case with AI recording, the Seattle Times reports.",
+          "url": "https://www.seattletimes.com/business/phone-maker-nothing-to-launch-earbuds-and-case-with-ai-recording/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_business",
+          "source": "The Seattle Times"
+        },
+        {
+          "headline": "Defying the industry slump, a video game veteran and his son launch ski resort sim ‘Powder Park’",
+          "summary": "Patrick Wilkinson, co-founder of Cat Daddy Games, and his son released ski resort builder Powder Park with a team of recent graduates and laid-off developers.",
+          "url": "https://www.geekwire.com/2026/defying-the-industry-slump-a-video-game-veteran-and-his-son-launch-ski-resort-sim-powder-park/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+          "summary": "CNBC reports a Saudi-led coalition struck Houthi targets as the Iran-backed group vowed to hit key ports, signaling that the war begun in February still smolders across the Middle East.",
+          "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "summary": "Taiwan's opposition held the Taipei mayoralty against a Beijing critic, while the ruling DPP, which Beijing views as separatist, won in areas considered opposition strongholds.",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+          "summary": "The New York Times reports Spain's far right could break through in Sunday's elections as Prime Minister Pedro Sanchez, in power for eight years, faces a strong conservative and far-right challenge.",
+          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+          "summary": "BBC exit polls suggest Switzerland has voted to ease strict arms export rules, which would allow sales to 36 Western countries even if they are at war, while opponents warn it threatens neutrality.",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Explained | Will new U.S. tariffs speed up India-U.S. trade deal talks?",
+          "summary": "The Hindu explains that the USTR has proposed tariffs of up to 25% on India, with 17% on offer under a trade deal. It says the final rate is pending and a deal could be some time away.",
+          "url": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Tata Sons Nov 30 board meeting likely to be a cake walk as Noel to be lone dissenter",
+          "summary": "The Hindu reports the Tata Sons board meets on Nov 30 to decide on listing and ratify earlier resolutions, with Noel expected to be the lone dissenter.",
+          "url": "https://www.thehindu.com/business/Industry/tata-sonsnov-30board-meeting-likely-to-be-a-cake-walk-as-noel-to-be-lone-dissenter/article71755318.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "India’s Caste Census Spurs Political Reckoning Over Affirmative Action",
+          "summary": "The Wall Street Journal reports India's government is starting a massive count of the country's castes, stirring friction over quotas for jobs and schooling.",
+          "url": "https://www.wsj.com/world/india/indias-caste-census-spurs-political-reckoning-over-affirmative-action-f5c22f5e?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "India bets on new capacity to cut phosphatic fertilizer imports",
+          "summary": "Mint reports Coromandel International is adding 0.75 mt of phosphatic fertilizer capacity at Kakinada, and Hindustan Zinc a little over half a million tonnes, as India tries to cut imports.",
+          "url": "https://www.livemint.com/news/india-bets-on-new-capacity-to-cut-phosphatic-fertilizer-imports-11795937224347.html",
+          "source": "Mint"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "The Pulse: Is Amazon’s writing culture collapsing because of AI?",
+          "summary": "The Pragmatic Engineer's Pulse column asks whether Amazon's writing culture is collapsing because of AI, and also covers Anthropic going public with the largest-ever IPO and Meta reversing a shutdown of the Conductor AI coding harness.",
+          "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture",
+          "source": "The Pragmatic Engineer"
+        },
+        {
+          "headline": "Software factories and code reviews with Harjot Gill",
+          "summary": "CodeRabbit CEO Harjot Gill says he shipped over 5,000 pull requests in a month, argues human code review is dead, and says he spends $250,000 a month on AI.",
+          "url": "https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews",
+          "source": "The Pragmatic Engineer"
+        },
+        {
+          "headline": "Data Contracts",
+          "summary": "Simon Harrer and Arif Wider describe data contracts, which apply API design practices to data to describe a dataset's contents and guarantees.",
+          "url": "https://martinfowler.com/articles/data-contracts.html",
+          "source": "Martin Fowler"
+        },
+        {
+          "headline": "Your AI coding agent lacks context",
+          "summary": "LeadDev argues that context is where the hours go when an AI coding agent lacks it.",
+          "url": "https://leaddev.com/ai/your-ai-coding-agent-lacks-context?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "The end of manual code review?",
+          "summary": "LeadDev reports the JetBrains CEO gives manual code review two years.",
+          "url": "https://leaddev.com/software-quality/the-end-of-manual-code-review?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "The long view",
+    "format": "explainer",
+    "title": "Why a result is not yet a result",
+    "body": "Most engineering organisations treat a result as finished when the person who produced it says it works. A benchmark improves, a migration is declared safe, an AI-assisted workflow is said to double output. The long view asks a different question: would someone else, starting from the same description, get the same answer?\n\nThat question comes from science, where a claim counts only once an independent party reproduces it. A recent Irrational Exuberance essay applies the idea to company engineering. His starting point is that many early-stage startups are losing confidence because they are unsure software is still needed, given how capable a good harness around a model has become. When the ground shifts that fast, claims about what works travel faster than evidence for them.\n\nThe practical move is small. When a team reports a result that others will build on, a second team repeats it from the written method alone, without help from the first. If the repeat disagrees, you have learned something cheap: either the method was under-specified, or the original result depended on context nobody wrote down. If it agrees, the result now carries more weight than any single author could give it.\n\nConsider an agent-based review pipeline that one team says cuts review time. A second team runs it on their own repositories with only the documentation. Differences in repository size, test coverage or review norms surface immediately, and they tell you where the claim does and does not hold.\n\nFor a design, the lesson is to make results portable. Record inputs, versions, and the exact steps. Prefer measurements another team can rerun over summaries they must trust. Budget a little time for reproduction the way you budget for code review.\n\nCaveats: reproduction costs time, and not every claim deserves it. Save it for results that other teams will build decisions on. Note also that this piece was written from the essay's published summary, because the full page could not be opened in this run, so read the original for the author's own steps and examples.",
+    "url": "https://lethain.com/independent-reproduction-of-results/"
+  },
+  "liveWell": {
+    "productivity": {
+      "tip": "If you feel spread too thin, choose a smaller set of things to care about deeply and say no to the rest, rather than caring a little about everything.",
+      "url": "https://zenhabits.net/less-more/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-11-30",
+      "note": "RBRK reports earnings (after the close)."
+    },
+    {
+      "date": "2026-12-03",
+      "note": "PATH reports earnings (after the close)."
+    },
+    {
+      "date": "2026-12-09",
+      "note": "AVGO reports earnings (after the close)."
+    },
+    {
+      "date": "2026-12-04",
+      "note": "Jobs report for November (8:30 a.m. ET)."
+    },
+    {
+      "date": "2026-12-09",
+      "note": "Fed rate decision, with economic projections."
+    },
+    {
+      "date": "2026-12-10",
+      "note": "Consumer Price Index for November (8:30 a.m. ET)."
+    }
+  ],
+  "weekend": {
+    "weekInReview": "The week ahead is built around one earnings report, one jobs report and the Fed. RBRK reports on 2026-11-30 after the close, and PATH follows on 2026-12-03 after the close. The November jobs report lands on 2026-12-04 at 8:30 a.m. ET.\n\nThe larger event comes the following week. AVGO reports on 2026-12-09 after the close, the same day as the Fed rate decision with economic projections. The Consumer Price Index for November follows on 2026-12-10 at 8:30 a.m. ET. Micron's report on Dec. 17 is further out, and a Motley Fool headline argues its forecast for the next quarter matters more than the results.\n\nMarket tone going in is mixed. A Barchart wrap said stocks settled sharply higher as chipmakers and AI stocks rebounded, while MarketWatch argues a bottom could be forming but the Fed remains a wild card. Several headlines frame Nvidia's shares as having fallen below $150 again, and MarketWatch previews Salesforce earnings as a check on how software stocks are coping with AI turmoil.\n\nBeyond markets, the Middle East conflict continues to spread into troop deployments, OPEC+ sets 2027 targets on Sunday, and Spain votes. On the technology side, watch the legal and labor limits on data center construction, which this edition covers in Belgium and Texas.",
+    "longReads": [
+      {
+        "headline": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+        "summary": "The Wall Street Journal argues that the tech industry's history fuels hopes that powerful AI can solve intractable problems, but drug discovery is messier than that.",
+        "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8?mod=rss_markets_main",
+        "source": "The Wall Street Journal"
+      },
+      {
+        "headline": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+        "summary": "The New York Times reports that record gold prices have fueled a boom in illegal mines that have become incubators of some of the world's deadliest diseases.",
+        "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+        "source": "The New York Times"
+      },
+      {
+        "headline": "Botched air base plot shows Iran’s ambitions and limits in hitting U.S. targets",
+        "summary": "The Washington Post reports an alleged scheme in Britain this fall unraveled amid baffling failures, even as the U.S. evacuated bombers.",
+        "url": "https://www.washingtonpost.com/world/2026/11/29/botched-airbase-plot-shows-irans-ambitions-limits-hitting-us-targets/",
+        "source": "The Washington Post"
+      }
+    ]
+  },
+  "runReport": {
+    "sourcesReached": 57,
+    "fetchesFailed": [
+      "Fierce Healthcare",
+      "Cal Newport",
+      "The Register",
+      "Irrational Exuberance"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
