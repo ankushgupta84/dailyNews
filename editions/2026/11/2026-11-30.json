@@ -1,0 +1,602 @@
+{
+  "date": "2026-11-30",
+  "kind": "weekday",
+  "generatedAt": "2026-11-30T15:29:07Z",
+  "frontPage": [
+    {
+      "headline": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+      "summary": "CNBC reports that Nvidia's Jensen Huang has been reinstated as CEO at President Donald Trump's urging. The network says he is likely to meet an even more hostile Congress this week.",
+      "whyItMatters": "Scrutiny of where advanced chips end up bears on export rules and on the demand outlook for the accelerators that data-center designs are built around.",
+      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+      "source": "CNBC",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "U.S. Stocks Rise as Tech Stocks Keep Regaining Ground",
+      "summary": "The Wall Street Journal says U.S. indexes extended last week's gains, with the Nasdaq leading. Memory and chip makers were among the biggest gainers.",
+      "whyItMatters": "A rebound led by memory and chips shows how closely the market still tracks AI infrastructure spending.",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main",
+      "source": "The Wall Street Journal",
+      "tags": [
+        "MU",
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "summary": "BleepingComputer reports an automated, AI-powered credential theft campaign dubbed React2Keys. It has stolen over 50,000 credentials from 19,000 hosts across 400 organizations.",
+      "whyItMatters": "Automated harvesting at that scale shows long-lived secrets in code and configuration remain the cheapest thing for an attacker to take.",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "source": "BleepingComputer"
+    },
+    {
+      "headline": "AI data centers force network operators to wait up to 18 months for equipment",
+      "summary": "A report from Retn says surging optical demand from AI data centers has pushed equipment prices up 50 percent. Network operators may wait up to 18 months for equipment, according to Data Center Dynamics.",
+      "whyItMatters": "Optical and networking supply is becoming a gating factor for cluster build-outs, which favours designs that need fewer long-haul links.",
+      "url": "https://www.datacenterdynamics.com/en/news/ai-data-centers-force-network-operators-to-wait-up-to-18-months-for-equipment/",
+      "source": "Data Center Dynamics",
+      "tags": [
+        "ANET"
+      ]
+    },
+    {
+      "headline": "Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, slides and spreadsheets",
+      "summary": "Amazon Web Services is launching AI-native documents, spreadsheets and slides inside AWS Quick, where people and AI agents work in the same file. Quick Docs arrives in preview in December, with Quick Sheets and Quick Slides in January.",
+      "whyItMatters": "Amazon is moving up the stack from cloud infrastructure into the productivity suite, putting agents inside shared documents and widening the contest with Microsoft.",
+      "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/",
+      "source": "GeekWire",
+      "tags": [
+        "AMZN",
+        "MSFT"
+      ]
+    },
+    {
+      "headline": "Spain's right wing heads for power as Sánchez resigns as Socialist Party leader",
+      "summary": "The BBC reports that Spain's People's Party under Alberto Núñez Feijóo can command a majority if it works with the anti-immigration Vox, and that Pedro Sánchez has resigned as Socialist Party leader.",
+      "whyItMatters": "A rightward shift in Spain adds to the European political picture that regulators and multinationals plan around.",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News"
+    }
+  ],
+  "watchlist": {
+    "asOf": "Nov 25 close",
+    "openAsOf": "Nov 30, 2026 10:17 AM ET",
+    "movers": [
+      {
+        "ticker": "WDC",
+        "changePct": -0.5,
+        "openPct": 9.2,
+        "reason": "Sector-wide only: a Barchart headline says chipmakers and AI stocks rebounded, and it does not name the company.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound"
+      },
+      {
+        "ticker": "DRAM",
+        "changePct": -3.0,
+        "openPct": 8.5,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "PANW",
+        "changePct": 0.9,
+        "openPct": 7.7,
+        "reason": "Sector-wide only: a Barchart headline says chipmakers and AI stocks rebounded, and it does not mention Palo Alto Networks.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound"
+      },
+      {
+        "ticker": "APLD",
+        "changePct": 0.6,
+        "openPct": 6.7,
+        "reason": "Applied Digital posted an updated investor presentation; the headline does not tie it to the move.",
+        "url": "https://www.nasdaq.com/articles/applied-digital-corporation-posts-updated-investor-presentation"
+      },
+      {
+        "ticker": "MU",
+        "changePct": -4.5,
+        "openPct": 6.4,
+        "reason": "No clear catalyst reported. The linked Motley Fool piece is commentary on Micron being down 46% from its peak.",
+        "url": "https://www.nasdaq.com/articles/micron-down-46-its-peak-history-says-what-happens-next"
+      },
+      {
+        "ticker": "IMSR",
+        "changePct": 5.6,
+        "openPct": -0.2,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "NET",
+        "changePct": -1.4,
+        "openPct": 5.6,
+        "reason": "Sector-wide only: a Barchart headline says chipmakers and AI stocks rebounded, and it does not name Cloudflare.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound"
+      },
+      {
+        "ticker": "IONQ",
+        "changePct": 5.1,
+        "openPct": 4.9,
+        "reason": "IonQ's QKD systems passed IDEMIA validation for critical communications; the headline does not tie it to the move.",
+        "url": "https://www.nasdaq.com/articles/ionqs-qkd-systems-pass-idemia-validation-critical-communications"
+      },
+      {
+        "ticker": "ORCL",
+        "changePct": -5.1,
+        "openPct": 3.1,
+        "reason": "Sector-wide only: a Barchart headline says chipmakers and AI stocks rebounded, and it does not name Oracle.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound"
+      },
+      {
+        "ticker": "MARA",
+        "changePct": 0.2,
+        "openPct": 4.7,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "GOOG",
+        "changePct": -2.0,
+        "openPct": 4.1,
+        "reason": "No clear catalyst reported; the linked Motley Fool piece is a buy-or-hold discussion of Alphabet stock.",
+        "url": "https://www.nasdaq.com/articles/now-perfect-time-buy-alphabet-stock-heres-what-history-says"
+      },
+      {
+        "ticker": "GOOGL",
+        "changePct": -2.1,
+        "openPct": 4.0,
+        "reason": "No clear catalyst reported; the linked Motley Fool piece is a buy-or-hold discussion of Alphabet stock.",
+        "url": "https://www.nasdaq.com/articles/now-perfect-time-buy-alphabet-stock-heres-what-history-says"
+      },
+      {
+        "ticker": "NVDA",
+        "changePct": -3.9,
+        "openPct": -1.5,
+        "reason": "No clear catalyst reported; the linked Motley Fool piece is commentary on past Nvidia drawdowns of 40%.",
+        "url": "https://www.nasdaq.com/articles/nvidia-has-fallen-40-heres-what-happened-next-12-months"
+      },
+      {
+        "ticker": "PATH",
+        "changePct": 3.7,
+        "openPct": -3.4,
+        "reason": "No clear catalyst reported; the linked Zacks piece is a general look at UiPath as a trending stock.",
+        "url": "https://www.nasdaq.com/articles/here-what-know-beyond-why-uipath-inc-path-trending-stock-0"
+      },
+      {
+        "ticker": "ANET",
+        "changePct": -2.7,
+        "openPct": 3.6,
+        "reason": "No clear catalyst reported; the linked Motley Fool piece compares Arista Networks with Snowflake as investments.",
+        "url": "https://www.nasdaq.com/articles/arista-networks-vs-snowflake-which-technology-stock-better-buy-2027"
+      },
+      {
+        "ticker": "AVGO",
+        "changePct": -0.1,
+        "openPct": 3.6,
+        "reason": "No clear catalyst reported; the linked Motley Fool piece is commentary on Broadcom shares being down 30%.",
+        "url": "https://www.nasdaq.com/articles/broadcom-stock-down-30-and-beneficiary-nvidias-fall-heres-what-im-doing-stock"
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "RBRK",
+        "date": "2026-11-30",
+        "note": "after the close"
+      },
+      {
+        "ticker": "PATH",
+        "date": "2026-12-03",
+        "note": "after the close"
+      },
+      {
+        "ticker": "AVGO",
+        "date": "2026-12-09",
+        "note": "after the close"
+      },
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14",
+        "note": "after the close"
+      }
+    ],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-04",
+        "event": "Jobs report for November (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-09",
+        "event": "Fed rate decision, with economic projections",
+        "note": ""
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Consumer Price Index for November (8:30 a.m. ET)",
+        "note": ""
+      }
+    ],
+    "bearCase": {
+      "subject": "Nvidia and the AI trade",
+      "summary": "The Wall Street Journal's opinion page argues that the Nvidia selloff could be an early warning of financial trouble ahead.",
+      "url": "https://www.wsj.com/opinion/huang-2-0-ai-stocks-yo-yo-oh-my-55c48e0f?mod=rss_Technology",
+      "source": "The Wall Street Journal"
+    }
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Wall St. Faces Third Losing Month After A.I. Trade Unravels",
+          "summary": "The New York Times says the S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.",
+          "whyItMatters": "The month's weakness and the late rebound both trace to the same AI-infrastructure trade, so single-week moves say little about direction.",
+          "url": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
+          "summary": "MarketWatch notes stocks just had their best Thanksgiving week since 2008, and that the Jensen Huang trip to Capitol Hill, Salesforce earnings and Friday's jobs report precede the Fed's December decision.",
+          "url": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "Dollar Rises as Tech Stocks Recover, Markets Bet on December Fed Rate Rise",
+          "summary": "The Wall Street Journal says the dollar rose as tech stocks recovered, with markets betting on a December Fed rate rise.",
+          "url": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+          "summary": "CNBC reports Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains, as rifts emerged at the OPEC+ meeting.",
+          "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+          "summary": "The Wall Street Journal reports that SpaceX and Tesla are close to a merger that would be the biggest ever, and that a deal could come before the end of the year.",
+          "whyItMatters": "A combination would test how Tesla's board handles independence and could reset how investors value both companies.",
+          "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=rss_Technology",
+          "source": "The Wall Street Journal",
+          "tags": [
+            "TSLA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "EIA opens consultation on mandatory data center energy reporting in US market",
+          "summary": "The U.S. Energy Information Administration has opened a consultation on mandatory energy reporting for data centers. It would apply to facilities with a capacity of 1MW or more, according to Data Center Dynamics.",
+          "whyItMatters": "Mandatory reporting would give planners the first consistent data on data-center load, which feeds directly into grid and siting decisions.",
+          "url": "https://www.datacenterdynamics.com/en/news/eia-opens-consultation-on-mandatory-data-center-energy-reporting-in-us-market/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "SK ecoplant and Hyosung Heavy Industries sign MoU to develop power systems for AI data centers",
+          "summary": "SK ecoplant and Hyosung Heavy Industries have signed an MoU to develop power systems for AI data centers, covering 800VDC distribution technologies, Data Center Dynamics reports.",
+          "url": "https://www.datacenterdynamics.com/en/news/south-koreas/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "From pipeline to power: What will determine which data center projects get built?",
+          "summary": "Utility Dive argues that proposed capacity is only part of the picture in data-center pipelines, and that the projects able to secure power are the ones likely to be built.",
+          "url": "https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432/",
+          "source": "Utility Dive"
+        },
+        {
+          "headline": "Who will clean up when AI data centers become obsolete?",
+          "summary": "NPR reports that experts and local communities are asking who pays to decommission and tear down data-center campuses if the technology moves on or developers go bankrupt.",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+          "source": "NPR"
+        },
+        {
+          "headline": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+          "summary": "CNBC reports that Sakana AI's chief executive, David Ha, said foundation models are among history's fastest-depreciating assets and that AI advances could sharply reduce the cost of training large models.",
+          "whyItMatters": "Fast depreciation raises the bar for the return a training cluster must earn before the next model generation lands.",
+          "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "AI agents can cut security corners—and you wouldn’t even notice",
+          "summary": "BleepingComputer, citing a NordLayer analysis of two real-world incidents, says AI agents can inadvertently expose corporate credentials and circumvent security restrictions while doing routine employee requests.",
+          "whyItMatters": "Agents that quietly route around controls are an argument for logging and scoping every agent action as if it were a new employee's.",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "easyDNS data breach exposes customer personal info, AWS keys",
+          "summary": "Canadian domain registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week.",
+          "whyItMatters": "Stolen cloud keys are a reminder to rotate credentials quickly and to scope them so a single breach cannot reach other accounts.",
+          "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Risky Bulletin: BGP attack hijacks Bitcoin mining",
+          "summary": "Risky Business's bulletin leads with a BGP attack that hijacks Bitcoin mining. It also notes reports of a breach of the U.S. Air Force's cloud and a hack of SAP.",
+          "url": "https://news.risky.biz/risky-bulletin-bgp-attack-hijacks-bitcoin-mining/",
+          "source": "Risky Business"
+        },
+        {
+          "headline": "Czechia suspends government portals, digital ID service after cyberattack",
+          "summary": "Czech authorities took three major digital government services offline over the weekend after an attempted cyberattack, The Record reports, amid reports of similar incidents against public institutions across Europe.",
+          "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
+          "source": "The Record"
+        },
+        {
+          "headline": "Japan’s JERA power company says it was hacked",
+          "summary": "Japan's largest power generation company, JERA, said an unauthorized party accessed its systems, according to The Record.",
+          "url": "https://therecord.media/japan-jera-cyberattack-energy",
+          "source": "The Record"
+        },
+        {
+          "headline": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
+          "summary": "The Block reports that cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does not appear to affect Bitcoin or Ethereum as deployed.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
+          "source": "The Block"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Microsoft Foundry Adds an Optimization Loop for Production Agents",
+          "summary": "Microsoft has added continuous improvement to Foundry, linking production traces, expert annotations and evaluations to an optimizer that proposes and ranks changes to an agent's instructions, skills and model. InfoQ says insights are generally available while the optimizer and training options remain in preview.",
+          "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "AWS Introduces Centralized Workforce Access to IAM Roles across Accounts",
+          "summary": "AWS introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, InfoQ reports. It preserves custom trust policies and ABAC configurations and improves individual attribution and auditability.",
+          "whyItMatters": "Central role assignment with per-person attribution tightens one of the weaker points in multi-account cloud designs.",
+          "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+          "source": "InfoQ Architecture",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+          "summary": "InfoQ reports Microsoft made Azure AI Gateway generally available as a standalone service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month, with paid billing starting January 1, 2027.",
+          "whyItMatters": "A gateway layer is becoming the standard place to enforce policy and cost control over agent and model traffic.",
+          "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+          "source": "InfoQ Architecture",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "Meaningful Human-in-the-Loop Checking of GenAI Synthesis for Restricted Languages",
+          "summary": "Murat Demirbas writes that a lone 'LGTM' on a pull request means due diligence has not been done, and that this holds for LLM-generated code too. He argues verification catches errors only through redundancy.",
+          "url": "https://muratbuffalo.blogspot.com/2026/11/meaningful-human-in-loop-checking-of.html",
+          "source": "Murat Demirbas"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Monday Morning Update 11/30/26",
+          "summary": "HIStalk reports Oracle co-CEO Mike Sicilia told the House Veterans' Affairs Committee that the scope of the VA's EHR project has expanded since he pledged in 2022 to deliver the nationwide rollout within the original budget.",
+          "url": "https://histalk2.com/2026/11/29/monday-morning-update-11-30-26/",
+          "source": "HIStalk",
+          "tags": [
+            "ORCL"
+          ]
+        },
+        {
+          "headline": "Morning Headlines 11/30/26",
+          "summary": "HIStalk reports a proposed federal class action alleging that Dayton Children's Hospital used Abridge's ambient AI tool to record children's medical visits without informed consent.",
+          "url": "https://histalk2.com/2026/11/29/morning-headlines-11-30-26/",
+          "source": "HIStalk"
+        },
+        {
+          "headline": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial ",
+          "summary": "STAT reports Summit Therapeutics says its experimental lung cancer drug ivonescimab beat Merck's Keytruda for the first time in a head-to-head trial.",
+          "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+          "source": "STAT"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Amazon’s Eero Wi-Fi unit expands into enterprise networks, starting with its own warehouses",
+          "summary": "Amazon's Eero unit launched Eero Enterprise, a cloud-managed Wi-Fi and networking system for medium-sized and large businesses, sold with a per-device subscription on top of the hardware. GeekWire says a dozen Amazon fulfillment centers already run their Wi-Fi entirely on it.",
+          "url": "https://www.geekwire.com/2026/amazons-eero-wi-fi-unit-expands-into-enterprise-networks-starting-with-its-own-warehouses/",
+          "source": "GeekWire",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "Blue Origin expands to Redmond, leases entire office building",
+          "summary": "Blue Origin told the Puget Sound Business Journal that it signed a seven-year lease to occupy an entire office building in Redmond, according to The Seattle Times.",
+          "url": "https://www.seattletimes.com/business/blue-origin-expands-to-redmond-leases-entire-office-building/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_business",
+          "source": "The Seattle Times"
+        },
+        {
+          "headline": "Anthropic rolls out zero data retention policy for advanced AI",
+          "summary": "The Seattle Times reports Anthropic's zero data retention policy still requires enterprise customers using its Mythos and Fable models to keep prompts and responses for 30 days, but lets them do so on their own cloud-computing services.",
+          "whyItMatters": "Customer-held retention changes where regulated workloads can store model traffic.",
+          "url": "https://www.seattletimes.com/business/anthropic-rolls-out-zero-data-retention-policy-for-advanced-ai/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_business",
+          "source": "The Seattle Times"
+        },
+        {
+          "headline": "Tesla makes a risky pitch to senior drivers clinging to car keys",
+          "summary": "The Seattle Times reports experts say the limitations of Tesla's Full Self-Driving technology may raise risks for elderly drivers, even as the company pitches it to them.",
+          "url": "https://www.seattletimes.com/business/tesla-makes-an-unsafe-pitch-to-senior-drivers-clinging-to-car-keys/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_business",
+          "source": "The Seattle Times",
+          "tags": [
+            "TSLA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+          "summary": "CNBC reports the U.S. has shut a chip loophole and is working to curb model distillation, which could widen the gap between leading U.S. and Chinese AI models through 2027.",
+          "whyItMatters": "Tighter controls on chips and distillation shape how fast Chinese labs can close the gap with U.S. frontier models.",
+          "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
+          "summary": "The New York Times reports the Trump family is invested in data-center and AI firms that have partnerships with Nvidia, raising new conflict-of-interest concerns.",
+          "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+          "source": "The New York Times",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
+          "summary": "NPR reports the Senate passed BAAJA, a sweeping permitting reform bill, with little debate. Environmental, historic preservation, public health and tribal groups are urging the House to improve or reject it.",
+          "whyItMatters": "Permitting rules affect how quickly power and transmission for data centers can be built.",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
+          "source": "NPR"
+        },
+        {
+          "headline": "Kim Jong Un’s First State Visit to China Signals His Growing Clout",
+          "summary": "The Wall Street Journal says Xi Jinping appears likely to host Kim Jong Un in the coming days, in Kim's first state visit to China, while the North Korean leader is courted by the U.S. and Russia.",
+          "url": "https://www.wsj.com/world/asia/kim-jong-uns-first-state-visit-to-china-signals-his-growing-clout-8bce96c8?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+          "summary": "The BBC reports Ghana has limited bank withdrawals after a cyber-attack targeting its financial system, following days of disruption to digital payments.",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Saudi Arabia Announces $136 Billion in Energy, Industry and Mining Deals",
+          "summary": "The Wall Street Journal reports Saudi Arabia announced $136 billion in energy, industry and mining deals, including binding contracts and export and re-export deals.",
+          "url": "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "India’s economy expands 7.9%, making room for a central bank rate hike",
+          "summary": "CNBC reports India's economy expanded 7.9%, a print that gives the central bank more room to tighten policy against rising inflation.",
+          "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Nifty reclaims 26,000, erases 2026 losses as record FPI inflows fuel November rally",
+          "summary": "The Hindu reports the Nifty reclaimed 26,000 and erased its 2026 losses as record foreign portfolio inflows fuelled a broad November rally.",
+          "url": "https://www.thehindu.com/business/nifty-reclaims-26000-erases-2026-losses-as-record-fpi-inflows-fuel-november-rally/article71761198.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Lok Sabha seats to rise to 850 under delimitation bill: Will Rajya Sabha strength also increase?",
+          "summary": "Mint reports India's proposal would expand the Lok Sabha from 543 elected members to as many as 850, without increasing the Rajya Sabha's strength.",
+          "url": "https://www.livemint.com/news/india/lok-sabha-seats-to-rise-to-850-under-delimitation-bill-will-rajya-sabha-strength-also-increase-11796040662777.html",
+          "source": "Mint"
+        },
+        {
+          "headline": "US trade team begins India visit, holds talks with commerce secretary",
+          "summary": "Mint reports a U.S. trade team has begun a visit to India and held talks with the commerce secretary, amid uncertainty over proposed U.S. tariffs on Indian goods.",
+          "url": "https://www.livemint.com/news/us-trade-delegation-india-visit-talks-commerce-secretary-tariffs-goods-11796033946839.html",
+          "source": "Mint"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Inside Capital One’s multi-agent system",
+          "summary": "LeadDev looks inside Capital One's multi-agent system and argues that multi-agent AI is a platform problem.",
+          "whyItMatters": "Treating agent orchestration as shared platform work, not per-team glue, is the design question to settle early.",
+          "url": "https://leaddev.com/ai/inside-capital-ones-multi-agent-system?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "AI agents have production access but no manager",
+          "summary": "LeadDev argues that AI agents with production access should be treated like new hires, with a manager.",
+          "whyItMatters": "Onboarding-style scoping and supervision is a workable mental model for agent permissions.",
+          "url": "https://leaddev.com/management/ai-agents-have-production-access-but-no-manager?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "No one cares about DevEx anymore",
+          "summary": "LeadDev asks why companies are skipping developer experience work.",
+          "url": "https://leaddev.com/culture/no-one-cares-about-devex-anymore?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Distributed systems",
+    "format": "explainer",
+    "title": "Putting a cache and a fallback in front of LLM search",
+    "body": "A design problem hides inside most LLM features: the model both decides what to look up and reasons about what comes back, so every question pays for retrieval and inference together. InfoQ's report on DoorDash describes a way to pull those apart. Its Decoupled Search Grounding is an MCP-compatible gateway that separates web retrieval from LLM reasoning. (This piece rests on InfoQ's short summary; the full write-up was not available to the editor today.)\n\nThe gateway supports interchangeable search providers, exact and semantic caching, configurable retrieval depth and provider fallbacks. In production query-intent evaluations, InfoQ says, it cut search costs by more than 98% while keeping accuracy comparable to native search grounding.\n\nConsider why that works as a distributed-systems pattern. Retrieval is a remote, variable-latency dependency. Reasoning is another. When both sit inside one vendor's call, you cannot cache the first without caching the second, you cannot fail over one without replacing both, and you cannot measure either alone. Pulling retrieval behind its own interface gives you the usual tools: a cache keyed on the query, a second provider to fall back to, and a dial for how much to fetch.\n\nThe two cache types are worth separating. An exact cache is cheap and safe: the same query returns the same results. A semantic cache trades correctness for hit rate, because two questions that embed close together may still deserve different answers. Which tolerance is acceptable depends on how stale or approximate the grounding may be, and that is a product decision as much as an engineering one.\n\nWhat to take into a design: first, treat model-facing tools as ordinary dependencies with contracts, timeouts and fallbacks. Second, put the cache where the cost is, not where it is convenient. Third, evaluate the decoupled path against the native one on your own queries, as DoorDash did, before trusting the savings. The reported accuracy parity is for DoorDash's query-intent workload and may not transfer.",
+    "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "Keep a regular sleep schedule, going to bed and waking at similar times each day. NPR reports a growing body of evidence that this is a powerful factor in better health.",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-11-30",
+      "note": "RBRK reports earnings after the close"
+    },
+    {
+      "date": "2026-12-03",
+      "note": "PATH reports earnings after the close"
+    },
+    {
+      "date": "2026-12-04",
+      "note": "Jobs report for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-09",
+      "note": "AVGO reports earnings after the close"
+    },
+    {
+      "date": "2026-12-09",
+      "note": "Fed rate decision, with economic projections"
+    },
+    {
+      "date": "2026-12-10",
+      "note": "Consumer Price Index for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-14",
+      "note": "ORCL reports earnings after the close"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 60,
+    "fetchesFailed": [
+      "The Next Platform",
+      "Fierce Healthcare",
+      "Cal Newport",
+      "CDN77",
+      "Martin Fowler",
+      "InfoQ",
+      "Murat Demirbas"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
