@@ -1,0 +1,629 @@
+{
+  "date": "2026-12-01",
+  "kind": "weekday",
+  "generatedAt": "2026-12-01T15:28:32Z",
+  "frontPage": [
+    {
+      "headline": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+      "summary": "Anthropic published AI-driven research that found a theoretical quantum-computing shortcut affecting the math behind two U.S. post-quantum cryptography standards. The company says the finding poses no immediate threat to current systems.",
+      "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+      "source": "CNBC",
+      "whyItMatters": "Post-quantum migration plans should assume the lattice assumptions underneath the new standards will keep being probed, and that AI tools now take part in that probing."
+    },
+    {
+      "headline": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+      "summary": "Nvidia CEO Jensen Huang told House lawmakers in a closed-door interview that the company did not believe its restricted chips would go to China. He also said the government did not warn him about a suspected Chinese spy.",
+      "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "whyItMatters": "Export-control scrutiny is now a direct operating risk for the largest supplier of AI accelerators, and it bears on how data-center capacity gets planned.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Cyberattack on British government was AI-enabled, Prime Minister says",
+      "summary": "British Prime Minister Andy Burnham told a parliamentary committee on Monday that a cyberattack on the Department for Work and Pensions last week was enabled by artificial intelligence.",
+      "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
+      "source": "The Record",
+      "whyItMatters": "Governments are now publicly attributing attacks to AI-assisted tooling, which raises the bar for detection and recovery design in citizen-facing systems."
+    },
+    {
+      "headline": "Amazon is borrowing like it’s 1999: New $13B convertible bond sale comes as AI spending outruns cash",
+      "summary": "Amazon plans to sell $13 billion in convertible notes, on top of about $97 billion in regular bonds this year. Reports say that in July it told its banks it did not plan to sell more bonds in 2026.",
+      "url": "https://www.geekwire.com/2026/amazon-is-borrowing-like-its-1999-new-13b-convertible-bond-sale-comes-as-ai-spending-outruns-cash/",
+      "source": "GeekWire",
+      "whyItMatters": "The financing mix shows AI capital spending is now outrunning internally generated cash at the largest cloud provider.",
+      "tags": [
+        "AMZN"
+      ]
+    },
+    {
+      "headline": "Hut 8 signs 18-year, $7.2 billion data center lease with frontier AI lab; stock jumps 12%",
+      "summary": "Hut 8 signed a $7.2 billion AI data center lease with an unnamed frontier lab tenant for 18 years. The headline reports the stock jumped 12%.",
+      "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+      "source": "The Block",
+      "whyItMatters": "Long-dated leases like this show frontier labs locking in powered capacity from former bitcoin-mining operators."
+    },
+    {
+      "headline": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+      "summary": "Amazon announced AI-powered word processor and spreadsheet apps as alternatives to Microsoft's Word, Excel and PowerPoint. The report notes Microsoft's Azure has gained ground on Amazon Web Services.",
+      "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+      "source": "CNBC",
+      "whyItMatters": "Amazon is pushing agent-and-human shared documents into the productivity suite market, a move aimed at Microsoft's strongest enterprise franchise.",
+      "tags": [
+        "AMZN",
+        "MSFT"
+      ]
+    },
+    {
+      "headline": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+      "summary": "Gadi Eisenkot said he has struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transfer of power could come within days, The New York Times reports.",
+      "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+      "source": "The New York Times",
+      "whyItMatters": "A change of government in Israel would affect the regional security picture that is currently driving energy and shipping risk."
+    }
+  ],
+  "watchlist": {
+    "asOf": "Nov 30 close",
+    "openAsOf": "Dec 1, 2026 10:17 AM ET",
+    "movers": [
+      {
+        "ticker": "RBRK",
+        "changePct": 3.4,
+        "openPct": -13.6,
+        "reason": "Reported fiscal Q3 results: the headline says the loss narrowed and the FY27 revenue outlook was raised. The headline does not tie the move at the open to the report.",
+        "url": "https://www.nasdaq.com/articles/rubrik-inc-q3-loss-narrows-raises-fy27-revenue-outlook"
+      },
+      {
+        "ticker": "NET",
+        "changePct": 11.8,
+        "openPct": 0.2,
+        "reason": "Sector-wide: a Barchart wrap says stock indices settled higher on tech strength. No Cloudflare-specific cause is named.",
+        "url": "https://www.nasdaq.com/articles/stock-indices-settle-higher-tech-stock-strength"
+      },
+      {
+        "ticker": "INFQ",
+        "changePct": 3.3,
+        "openPct": 11.3,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "PANW",
+        "changePct": 10.1,
+        "openPct": -1.6,
+        "reason": "Sector-wide: a Barchart wrap says chipmakers and AI stocks rebounded and indices settled sharply higher.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound"
+      },
+      {
+        "ticker": "WDC",
+        "changePct": 10.1,
+        "openPct": -1.1,
+        "reason": "Sector-wide: a headline says memory stocks rallied.",
+        "url": "https://www.nasdaq.com/articles/memory-stocks-remember-how-rally"
+      },
+      {
+        "ticker": "MARA",
+        "changePct": 3.2,
+        "openPct": 9.1,
+        "reason": "The company completed its acquisition of Long Ridge Energy & Power; the headline does not tie the deal to the move.",
+        "url": "https://www.nasdaq.com/articles/mara-completes-acquisition-long-ridge-energy-power-0"
+      },
+      {
+        "ticker": "DRAM",
+        "changePct": 8.9,
+        "openPct": 0.3,
+        "reason": "The only headline notes an ETF outflow in DRAM and does not explain the move.",
+        "url": "https://www.nasdaq.com/articles/notable-etf-outflow-detected-dram-0"
+      },
+      {
+        "ticker": "APLD",
+        "changePct": 6.9,
+        "openPct": 8.3,
+        "reason": "Sector-wide: a Barchart wrap says chipmakers and AI stocks rebounded.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound"
+      },
+      {
+        "ticker": "CRWD",
+        "changePct": 8.3,
+        "openPct": -0.7,
+        "reason": "A headline asks why the stock rocketed higher, covering the previous session's gain; the headline itself does not state the cause.",
+        "url": "https://www.nasdaq.com/articles/why-crowdstrike-stock-rocketed-higher-today-0"
+      },
+      {
+        "ticker": "GOOGL",
+        "changePct": 7.3,
+        "openPct": 1.0,
+        "reason": "Sector-wide: a Barchart wrap says indices settled higher on tech strength. No Alphabet-specific cause is named.",
+        "url": "https://www.nasdaq.com/articles/stock-indices-settle-higher-tech-stock-strength"
+      },
+      {
+        "ticker": "GOOG",
+        "changePct": 7.1,
+        "openPct": 0.9,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/alphabet-about-12-above-price-id-pay-heres-why-im-waiting-250"
+      },
+      {
+        "ticker": "HOOD",
+        "changePct": 2.0,
+        "openPct": 6.8,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/robinhood-stock-near-52-week-low-should-you-buy-dip"
+      },
+      {
+        "ticker": "MU",
+        "changePct": 6.7,
+        "openPct": 0.0,
+        "reason": "Sector-wide: a Barchart wrap says indices settled higher on tech strength. No Micron-specific cause is named.",
+        "url": "https://www.nasdaq.com/articles/stock-indices-settle-higher-tech-stock-strength"
+      },
+      {
+        "ticker": "IMSR",
+        "changePct": 6.4,
+        "openPct": 3.6,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "PLTR",
+        "changePct": -2.2,
+        "openPct": 5.3,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/palantir-technologies-stock-it-buy-less-175"
+      },
+      {
+        "ticker": "IONQ",
+        "changePct": 5.2,
+        "openPct": 2.3,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/could-buying-ionq-stock-today-set-you-life"
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "PATH",
+        "date": "2026-12-03",
+        "note": "after the close"
+      },
+      {
+        "ticker": "AVGO",
+        "date": "2026-12-09",
+        "note": "after the close"
+      },
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14",
+        "note": "after the close"
+      }
+    ],
+    "analystAndInsider": [
+      {
+        "ticker": "TSLA",
+        "note": "CLSA upgraded Tesla to Outperform from Hold, according to a Nasdaq headline.",
+        "url": "https://www.nasdaq.com/articles/clsa-upgrades-tesla-outperform-hold"
+      }
+    ],
+    "macro": [
+      {
+        "date": "2026-12-04",
+        "event": "Jobs report for November (8:30 a.m. ET)",
+        "note": "Labor-market read ahead of the Fed meeting."
+      },
+      {
+        "date": "2026-12-09",
+        "event": "Fed rate decision, with economic projections",
+        "note": "Watch the projections for the rate path."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Consumer Price Index for November (8:30 a.m. ET)",
+        "note": "Inflation read the day after the Fed decision."
+      }
+    ],
+    "bearCase": {
+      "subject": "AI financing in credit markets",
+      "summary": "The Wall Street Journal argues that seemingly calm credit markets are concealing underlying troubles around AI, and that the bond market is flashing a new warning.",
+      "url": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0?mod=rss_markets_main",
+      "source": "The Wall Street Journal"
+    },
+    "earningsDeepDive": {
+      "ticker": "RBRK",
+      "results": "Rubrik reported fiscal quarter Oct 2026 EPS of -0.21 against a consensus forecast of -0.38, a surprise of 44.74%. A headline says the loss narrowed.",
+      "guidance": "A headline says the company raised its FY27 revenue outlook; no further detail is in the brief.",
+      "quotes": [],
+      "url": "https://www.nasdaq.com/articles/rubrik-inc-q3-loss-narrows-raises-fy27-revenue-outlook"
+    }
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Nasdaq Ticks Higher at Open as Markets Continue to Stabilize",
+          "summary": "U.S. stocks were ticking higher at the open, with chip and crypto-linked stocks leading gains.",
+          "url": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Treasury Yields Rise; 10-Year Touches 5% Again",
+          "summary": "Treasury yields rose, with the 10-year yield topping 5% again as investors awaited labor and other indicators to gauge how much tightening the Fed is likely to add.",
+          "url": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Oil Prices Rise as Supply Concerns Persist",
+          "summary": "Oil prices rose as traders weighed fresh attacks on Saudi energy infrastructure and persistent threats to shipping in the Strait of Hormuz against expectations of a global supply surplus.",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal",
+          "summary": "Bloom Energy's stock is surging on a possible SpaceX deal that analysts say may amount to around $15 billion in sales for Bloom.",
+          "url": "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "Trump reportedly wants a U.S. stake in Nvidia. Here’s how past bets have paid off.",
+          "summary": "The Trump administration has taken stakes in U.S. companies such as Intel and MP Materials viewed as critical to technological dominance. MarketWatch reviews how those bets have paid off after a report that it wants a stake in Nvidia.",
+          "url": "https://www.marketwatch.com/story/trump-reportedly-wants-a-u-s-stake-in-nvidia-heres-how-past-bets-have-paid-off-3e5b3677?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "tags": [
+            "NVDA",
+            "INTC",
+            "MP"
+          ]
+        },
+        {
+          "headline": "Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I.",
+          "summary": "Anthropic chief executive Dario Amodei called for tougher government guardrails on the industry, and investors still piled into the company's shares, The New York Times reports.",
+          "url": "https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Nvidia partners with big chip co. Cerebras to boost agentic AI inference",
+          "summary": "Nvidia and Cerebras signed a multi-year agreement that combines Nvidia's GB300 NVL72 offering with Cerebras CS-3 systems to speed agentic AI inference.",
+          "url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-cerebras-to-boost-agentic-ai-inference/",
+          "source": "Data Center Dynamics",
+          "whyItMatters": "Pairing specialised inference hardware with Nvidia racks suggests agent workloads are driving heterogeneous cluster designs.",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Nvidia announces Nemotron 4 with open-model champion Huang back at the helm",
+          "summary": "Nvidia announced Nemotron 4, reinforcing its role as the biggest corporate backer of open-weight models.",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+          "source": "CNBC",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+          "summary": "Nvidia said its Kyber Galaxy GPU technology for space will launch next year with SpaceX.",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+          "source": "CNBC",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "SpaceX to deploy Bloom fuel cells at Starbase data center in Texas - report",
+          "summary": "SpaceX may deploy Bloom fuel cells at its Starbase data center in Texas, up to 4.3GW worth, according to a report.",
+          "url": "https://www.datacenterdynamics.com/en/news/spacex-to-deploy-bloom-fuel-cells-at-starbase-data-center-in-texas-report/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "US representatives introduce bill to give federal regulators data center rate-class authority",
+          "summary": "U.S. representatives introduced a bill that would give federal regulators rate-class authority over data centers, so that large-load facilities bear the full allocation of grid and generation costs.",
+          "url": "https://www.datacenterdynamics.com/en/news/us-representatives-introduce-bill-to-give-federal-regulators-data-center-rate-class-authority/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "SPP expands with new Colorado member, $22.8B transmission plan",
+          "summary": "The Southwest Power Pool added a new Colorado member and issued a $22.8B transmission plan. Peak demand in its territory could grow 90% by 2035, according to the grid operator.",
+          "url": "https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853/",
+          "source": "Utility Dive"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "CISA warns of hackers using AI tools to target federal agencies",
+          "summary": "CISA warned on Monday that attackers are using AI tools to target federal agencies' networks.",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "CISA orders federal agencies to patch HFS servers by Thursday",
+          "summary": "CISA ordered federal agencies on Monday to patch a critical Rejetto HFS flaw that hackers are exploiting in the wild, with a Thursday deadline.",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+          "summary": "Microsoft is rolling out new Entra ID defenses against automated fraud aimed at accounts that use telephony-based multifactor authentication.",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Iran-linked crew takes aim at US waterworks, Britain's energy sector",
+          "summary": "A group known as CyberAv3ngers is moving from defacing industrial equipment to interfering with safety controls, with US waterworks and Britain's energy sector as targets, The Register reports.",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/01/iran-linked-crew-takes-aim-at-us-waterworks-britains-energy-sector/5313622",
+          "source": "The Register"
+        },
+        {
+          "headline": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+          "summary": "The Canadian government said hackers apparently using AI-enabled tools have been compromising online government services and sites for several weeks, and it warned some services could be suspended.",
+          "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Japan's largest power company JERA hacked, operations unaffected",
+          "summary": "JERA, Japan's largest power generation company, disclosed over the weekend that attackers breached its systems and stole data. Operations were unaffected.",
+          "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+          "source": "BleepingComputer"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
+          "summary": "DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, caching and provider fallbacks, and cut search costs by more than 98% with comparable accuracy.",
+          "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "whyItMatters": "Separating retrieval from reasoning behind a gateway is a reusable pattern for controlling agent cost and provider lock-in."
+        },
+        {
+          "headline": "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes",
+          "summary": "Hugging Face released a reproducible recipe and open LoRA adapters that train a frozen base model, with reinforcement learning, inside the coding agent it will actually run in.",
+          "url": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "CNCF Accepts KubeRay as a Sandbox Project",
+          "summary": "CNCF accepted KubeRay, the Kubernetes operator that manages Ray clusters, batch jobs and serving workloads, as a sandbox project.",
+          "url": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "QCon San Francisco 2026: Kent Beck on Features With Futures",
+          "summary": "At QCon San Francisco 2026, Kent Beck argued that AI coding tools consume future development options faster than earlier methods and recommended alternating delivery with refactoring.",
+          "url": "https://www.infoq.com/news/2026/12/qcon-sf-kent-beck-features/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Deterministic Simulation Testing",
+          "summary": "Unmesh Joshi describes how deterministic simulation testing addresses the difficulty of testing distributed systems, where partial failures overlap with live traffic and the same fault can produce different traces.",
+          "url": "https://martinfowler.com/articles/deterministic-simulation-testing.html",
+          "source": "Martin Fowler"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "DEA final rule creates special registration for telemedicine prescribing of controlled substances",
+          "summary": "The DEA issued a final rule on Monday that creates a permanent pathway for qualified clinicians to prescribe controlled substances via telemedicine without a prior in-person visit.",
+          "url": "https://www.fiercehealthcare.com/health-tech/dea-final-rule-creates-special-registration-telemedicine-prescribing-controlled",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner",
+          "summary": "Sara Brenner, a MAHA-backed physician who previously served as acting FDA commissioner, has been tapped to return to the role, replacing Kyle Diamantas.",
+          "url": "https://www.fiercehealthcare.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "VillageMD enters agreement to sell ‘substantially’ all operations to strategic partners, including Harbor Health",
+          "summary": "VillageMD has agreed to sell substantially all of its operations to strategic partners including Harbor Health. Some transactions have closed and the rest are expected to close in 2026 or 2027.",
+          "url": "https://www.fiercehealthcare.com/retail/villagemd-enters-agreement-sell-substantially-all-operations-strategic-partners-including",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "STAT+: RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups",
+          "summary": "STAT's newsletter from the RSNA 2026 meeting in Chicago covers AI draft reporting, breast cancer prediction and PowerScribe changes.",
+          "url": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/?utm_campaign=rss",
+          "source": "STAT"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Stripe acquires ArchAstro, a Seattle AI startup led by a former exec at the payments giant",
+          "summary": "Stripe acquired ArchAstro, a Seattle startup that built AI tools to help software teams review and ship code written by coding agents. It emerged from stealth in June with $6.2 million.",
+          "url": "https://www.geekwire.com/2026/stripe-acquires-archastro-a-seattle-ai-startup-led-by-a-former-exec-at-the-payments-giant/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Wash. Gov. Ferguson vows ‘most comprehensive data center regulations in the country’",
+          "summary": "Washington Gov. Bob Ferguson wants the state to pass the country's toughest data center rules and end the last tax break for the facilities. A bill stalled last session, and lawmakers return in January with a stricter version.",
+          "url": "https://www.geekwire.com/2026/wash-gov-ferguson-vows-most-comprehensive-data-center-regulations-in-the-country/",
+          "source": "GeekWire",
+          "whyItMatters": "State rules on power and tax treatment will shape where Pacific Northwest capacity gets built."
+        },
+        {
+          "headline": "Amazon’s Eero Wi-Fi unit expands into enterprise networks, starting with its own warehouses",
+          "summary": "Amazon's Eero launched Eero Enterprise, a cloud-managed Wi-Fi and networking system sold with a per-device subscription. A dozen Amazon fulfillment centers already run it.",
+          "url": "https://www.geekwire.com/2026/amazons-eero-wi-fi-unit-expands-into-enterprise-networks-starting-with-its-own-warehouses/",
+          "source": "GeekWire",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "Amazon + Blue Origin? What Jeff Bezos said when asked about following Musk’s merger playbook",
+          "summary": "Jeff Bezos said he does not see combining Amazon, Blue Origin and his AI startup Prometheus right now, as SpaceX and Tesla near a merger, the Wall Street Journal reports.",
+          "url": "https://www.geekwire.com/2026/amazon-blue-origin-what-jeff-bezos-said-when-asked-about-following-musks-merger-playbook/",
+          "source": "GeekWire",
+          "tags": [
+            "AMZN",
+            "TSLA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
+          "summary": "Nvidia will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology, The New York Times reports.",
+          "url": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
+          "source": "The New York Times",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "China restricts exports of humanoid robots — and underlying tech",
+          "summary": "China restricted exports of its most powerful humanoid robots and the underlying technology, its latest measure to limit tech leaving the country.",
+          "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+          "summary": "Xi Jinping vowed firm support to Kim Jong Un on the first day of the North Korean leader's state visit to Beijing, their second meeting this year.",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "NATO member Estonia closes road border with Russia, says other countries may follow",
+          "summary": "Estonia closed its road border with Russia. Prime Minister Kristen Michal said he sees little prospect of reopening soon and suggested other countries could follow.",
+          "url": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Russian Strikes in Ukraine Kill Five, Damage Major Bridge",
+          "summary": "Russian strikes in Ukraine killed five and damaged a major bridge. Moscow launched 40 missiles and nearly 100 more projectiles in what the WSJ calls a strategic campaign against Ukraine's infrastructure.",
+          "url": "https://www.wsj.com/world/russian-strikes-in-ukraine-kill-five-damage-major-bridge-0add74f4?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "summary": "The U.N. human rights office says it has reasonable grounds to believe Israel committed war crimes and crimes against humanity in Lebanon since March, NPR reports.",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+          "source": "NPR"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Special Parliament session on delimitation LIVE: Delimitation, Women's Quota Bills passed in Lok Sabha; Ayes 363, Noes 166",
+          "summary": "The Hindu reports that the Delimitation and Women's Quota Bills passed the Lok Sabha with 363 ayes and 166 noes. Mint describes the same tally as a vote to consider an amended bill and says a separate vote is required, so the status is reported differently.",
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Tata Sons throws ₹23,000 cr lifeline to loss-making Air India",
+          "summary": "Tata Sons proposes a ₹23,000 crore investment in loss-making Air India, one of the largest capital commitments by the Tata Group since it reacquired the airline in January 2022.",
+          "url": "https://www.thehindu.com/business/Industry/tata-sons-throws-23000-cr-lifeline-to-loss-making-air-india/article71765346.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Tata Steel scraps ₹28,000-crore business transfer, scales back APL Apollo deal",
+          "summary": "Tata Steel scrapped a ₹28,000-crore business transfer and scaled back its APL Apollo deal, while continuing the open offer for an additional 26% stake at an unchanged price.",
+          "url": "https://www.thehindu.com/business/tata-steel-scraps-28000-crore-business-transfer-scales-back-apl-apollo-deal/article71765935.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "SEBI eyes faster REIT, InvIT listings to accelerate asset monetisation; reduce listing timeline to T+3",
+          "summary": "SEBI is considering cutting REIT and InvIT listing timelines to T+3. India has six REITs and 26 InvITs with combined assets under management of ₹10.5 lakh crore.",
+          "url": "https://www.thehindu.com/business/sebi-eyes-faster-reit-invit-listings-to-accelerate-asset-monetisation-reduce-listing-timeline-to-t3/article71765535.ece",
+          "source": "The Hindu"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "AI agents have production access but no manager",
+          "summary": "LeadDev argues that AI agents now have production access but no manager, and that teams should treat them like new hires.",
+          "url": "https://leaddev.com/management/ai-agents-have-production-access-but-no-manager?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "Engineering leaders can’t prove AI is paying off",
+          "summary": "LeadDev reports what 165 engineering leaders said at LeadDev Berlin 2026 about being unable to prove that AI is paying off.",
+          "url": "https://leaddev.com/leadership/engineering-leaders-cant-prove-ai-is-paying-off?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "How Anthropic builds software in 2026 with Katelyn Lesse",
+          "summary": "Katelyn Lesse explains how Anthropic rewrote Claude's API in Rust and how AI agents are changing engineering at the company.",
+          "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+          "source": "The Pragmatic Engineer"
+        },
+        {
+          "headline": "Fragments: November 20",
+          "summary": "Martin Fowler relays an experiment by Marcus Borg on whether healthy code is cheaper for agents to review. Between a typical unhealthy pull request and a typical healthy one the cost difference was 22 to 35%.",
+          "url": "https://martinfowler.com/fragments/2026-11-20.html",
+          "source": "Martin Fowler"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Security",
+    "format": "explainer",
+    "title": "Third-party scripts as a supply-chain surface",
+    "body": "Most supply-chain discussion is about packages: a malicious release lands in a registry and flows into builds. Third-party JavaScript is the same problem delivered at a different layer, and it is easier to overlook because nothing in your repository changes.\n\nWhen a page loads a script from a vendor's domain, that vendor's deployment pipeline becomes part of your production path. A compromise of the vendor's build or hosting lets an attacker alter code that runs inside your origin, with the same access as your own scripts: the DOM, form fields, cookies that are not HttpOnly, and any API the page can call. Your own review process never sees the change. The InfoQ report linked here describes attackers compromising JavaScript delivered through Optimizely's Web Experimentation platform so that visitors to many large brands' sites were exposed to malware.\n\nThree controls are worth knowing, and each has limits. Subresource Integrity pins a script to a hash, so a changed file fails to load. It only works for files that never change, which rules out most vendor tags that are updated server-side by design. A Content Security Policy restricts which origins may run scripts and where data may be sent; a strict policy shrinks the blast radius, but a vendor you have already allowed can still serve hostile code. Self-hosting a vendored copy restores your review and release process, at the cost of staleness and of breaking the vendor's remote-configuration model.\n\nThe design lesson is to treat every remote script as a dependency with an owner, a purpose and an exit. Inventory what loads on high-value pages such as login and checkout. Load vendor tags on pages that do not handle credentials or payments, or isolate them in sandboxed frames. Monitor for changes in the scripts you load, not only in your own deploys. And decide ahead of time who can remove a tag within minutes when a vendor reports an incident.",
+    "url": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  },
+  "liveWell": {
+    "productivity": {
+      "tip": "If you feel spread thin, say yes to fewer commitments so each one you keep gets real attention, instead of giving everything a thin layer of it.",
+      "url": "https://zenhabits.net/less-more/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-03",
+      "note": "PATH reports earnings after the close"
+    },
+    {
+      "date": "2026-12-04",
+      "note": "Jobs report for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-09",
+      "note": "AVGO reports earnings after the close"
+    },
+    {
+      "date": "2026-12-09",
+      "note": "Fed rate decision, with economic projections"
+    },
+    {
+      "date": "2026-12-10",
+      "note": "Consumer Price Index for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-14",
+      "note": "ORCL reports earnings after the close"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 60,
+    "fetchesFailed": [
+      "The Seattle Times",
+      "The Indian Express",
+      "InfoQ"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
