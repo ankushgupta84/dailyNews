@@ -1,0 +1,551 @@
+{
+  "date": "2026-12-02",
+  "kind": "weekday",
+  "generatedAt": "2026-12-02T15:27:22Z",
+  "frontPage": [
+    {
+      "headline": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+      "summary": "After about a dozen hours of closed-door questioning, one House member said Nvidia CEO Jensen Huang admitted that chips were smuggled to China, and another accused him of willful blindness. Rep. Ro Khanna said Congress needs to know whether Nvidia broke export control laws and whether the administration turned a blind eye.",
+      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+      "source": "CNBC",
+      "whyItMatters": "The export-control question now sits with Congress and could shape which accelerators reach which customers, and under what compliance regime.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Amazon shifts AI strategy with new open-weights Ergo model and faster Trainium3SR system",
+      "summary": "Amazon released Ergo, a free open-weights model for coding agents and other complex work, alongside Trainium3SR, a chip system it says runs the model about five times faster than its existing Trainium3 chips.",
+      "url": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/",
+      "source": "GeekWire",
+      "whyItMatters": "AWS is pairing an open model with its own silicon, which gives architects a cheaper, self-hostable option and tests how far custom chips can displace GPUs for agent workloads.",
+      "tags": [
+        "AMZN"
+      ]
+    },
+    {
+      "headline": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+      "summary": "Cerebras and Nvidia announced a partnership to combine both companies' hardware through Nvidia's Dynamo software system. CNBC reports Cerebras stock rose 17% on the news.",
+      "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+      "source": "CNBC",
+      "whyItMatters": "Mixing wafer-scale and GPU hardware under one inference scheduler suggests serving stacks are becoming heterogeneous, which complicates capacity planning.",
+      "tags": [
+        "NVDA",
+        "CBRS"
+      ]
+    },
+    {
+      "headline": "Risky Bulletin: AI-powered campaign steals 50k secrets from 400 orgs",
+      "summary": "Risky Bulletin leads with an AI-powered campaign that stole 50k secrets from 400 organizations. The same edition notes AI-driven attacks on Canadian government networks and a CISA investigation into AI-related hacks at federal agencies.",
+      "url": "https://news.risky.biz/risky-bulletin-ai-powered-campaign-steals-50k-secrets-from-400-orgs/",
+      "source": "Risky Business",
+      "whyItMatters": "Stolen secrets at that scale argue for short-lived credentials and secret scanning that assumes automated, high-volume attackers."
+    },
+    {
+      "headline": "US House passes bill to overhaul federal permitting and make data centers cover generation and transmission costs",
+      "summary": "The US House passed a bill to overhaul federal permitting and to make data centers cover generation and transmission costs. Data Center Dynamics reports President Trump has pledged to sign it into law.",
+      "url": "https://www.datacenterdynamics.com/en/news/us-house-passes-bill-to-overhaul-federal-permitting-and-make-data-centers-cover-generation-and-transmission-costs/",
+      "source": "Data Center Dynamics",
+      "whyItMatters": "If enacted, power procurement becomes a direct line item for large AI sites, which favors operators that can bring their own generation.",
+      "tags": [
+        "VST"
+      ]
+    },
+    {
+      "headline": "Sam Altman makes AWS cameo as Amazon and OpenAI expand cybersecurity partnership",
+      "summary": "OpenAI and AWS expanded their partnership at re:Invent, bringing OpenAI's GPT-6 Cyber model to approved Amazon Bedrock customers and pairing engineers with customers. Sam Altman said OpenAI aims to release future cyber models on Bedrock the same day they launch.",
+      "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/",
+      "source": "GeekWire",
+      "whyItMatters": "Gated access to a security-tuned model through a hyperscaler is a template for how dual-use capabilities will reach enterprises.",
+      "tags": [
+        "AMZN"
+      ]
+    }
+  ],
+  "watchlist": {
+    "asOf": "Dec 1 close",
+    "openAsOf": "Dec 2, 2026 10:16 AM ET",
+    "movers": [
+      {
+        "ticker": "RBRK",
+        "changePct": -13.6,
+        "openPct": -1.6,
+        "reason": "Yesterday's session. The Motley Fool's headline is \"Why Rubrik Stock Fell 16% Today\"; the headline itself does not state a cause.",
+        "url": "https://www.nasdaq.com/articles/why-rubrik-stock-fell-16-today"
+      },
+      {
+        "ticker": "INFQ",
+        "changePct": 10.7,
+        "openPct": 1.9,
+        "reason": "Yesterday's session. The Motley Fool ran \"Why Infleqtion Stock Soared 10.7% Today\"; the headline does not state a cause.",
+        "url": "https://www.nasdaq.com/articles/why-infleqtion-stock-soared-107-today"
+      },
+      {
+        "ticker": "APLD",
+        "changePct": 10.2,
+        "openPct": -1.4,
+        "reason": "Yesterday's session. The Motley Fool's headline says the stock skyrocketed but does not name a cause.",
+        "url": "https://www.nasdaq.com/articles/why-applied-digital-stock-skyrocketed-today"
+      },
+      {
+        "ticker": "AMD",
+        "changePct": 8.4,
+        "openPct": -0.7,
+        "reason": "Yesterday's session. A headline reports an expanded AI infrastructure partnership with HPE; it does not tie the news to the move.",
+        "url": "https://www.nasdaq.com/articles/amd-expands-ai-infrastructure-partnership-hpe"
+      },
+      {
+        "ticker": "SMCI",
+        "changePct": 7.8,
+        "openPct": -2.0,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "ANET",
+        "changePct": 7.5,
+        "openPct": 0.4,
+        "reason": "Yesterday's session. A Barchart market wrap is headlined \"Stocks Finish Higher on Resurgence of the AI Trade\"; this is a market-wide description, not specific to Arista.",
+        "url": "https://www.nasdaq.com/articles/stocks-finish-higher-resurgence-ai-trade"
+      },
+      {
+        "ticker": "PLTR",
+        "changePct": 7.2,
+        "openPct": 1.1,
+        "reason": "Yesterday's session. The Motley Fool's headline says the stock \"popped\" but does not state a cause.",
+        "url": "https://www.nasdaq.com/articles/why-palantir-stock-just-popped"
+      },
+      {
+        "ticker": "MARA",
+        "changePct": 6.9,
+        "openPct": 2.4,
+        "reason": "Yesterday's session. A Barchart market wrap is headlined \"Stocks Finish Higher on Resurgence of the AI Trade\"; this is market-wide, not specific to Marathon Digital.",
+        "url": "https://www.nasdaq.com/articles/stocks-finish-higher-resurgence-ai-trade"
+      },
+      {
+        "ticker": "OKLO",
+        "changePct": 6.6,
+        "openPct": -1.8,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "HOOD",
+        "changePct": 6.5,
+        "openPct": 0.7,
+        "reason": "Yesterday's session. A Barchart market wrap is headlined \"Stocks Finish Higher on Resurgence of the AI Trade\"; this is market-wide, not specific to Robinhood.",
+        "url": "https://www.nasdaq.com/articles/stocks-finish-higher-resurgence-ai-trade"
+      },
+      {
+        "ticker": "IONQ",
+        "changePct": 6.2,
+        "openPct": -0.4,
+        "reason": "Yesterday's session. A Motley Fool piece refers to a record quarter at IonQ; the headline does not tie it to the move.",
+        "url": "https://www.nasdaq.com/articles/why-im-not-going-all-ionq-after-record-quarter"
+      },
+      {
+        "ticker": "MU",
+        "changePct": 6.0,
+        "openPct": 0.3,
+        "reason": "Yesterday's session. A headline reports Micron's CEO saying the memory supply shortage will last into 2028; it does not tie the remark to the move.",
+        "url": "https://www.nasdaq.com/articles/micron-ceo-memory-supply-shortage-last-2028"
+      },
+      {
+        "ticker": "IMSR",
+        "changePct": 5.6,
+        "openPct": 1.3,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "ONDS",
+        "changePct": 5.6,
+        "openPct": 1.1,
+        "reason": "Yesterday's session. A headline says Ondas plans to moderate acquisitions; it does not tie the plan to the move.",
+        "url": "https://www.nasdaq.com/articles/ondas-plans-moderate-acquisitions-can-organic-growth-fill-gap"
+      },
+      {
+        "ticker": "AVGO",
+        "changePct": 5.4,
+        "openPct": -1.2,
+        "reason": "Yesterday's session. A Barchart market wrap is headlined \"Stocks Finish Higher on Resurgence of the AI Trade\"; this is market-wide, not specific to Broadcom.",
+        "url": "https://www.nasdaq.com/articles/stocks-finish-higher-resurgence-ai-trade"
+      },
+      {
+        "ticker": "DRAM",
+        "changePct": 4.8,
+        "openPct": -1.2,
+        "reason": "No headline found."
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "PATH",
+        "date": "2026-12-03",
+        "note": "after the close"
+      },
+      {
+        "ticker": "AVGO",
+        "date": "2026-12-09",
+        "note": "after the close"
+      },
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14",
+        "note": "after the close"
+      }
+    ],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-04",
+        "event": "Jobs report for November (8:30 a.m. ET)",
+        "note": "Payrolls follow the ADP private-sector report."
+      },
+      {
+        "date": "2026-12-09",
+        "event": "Fed rate decision, with economic projections",
+        "note": "Rate path is the main risk for tech multiples."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Consumer Price Index for November (8:30 a.m. ET)",
+        "note": "Inflation print ahead of rate expectations."
+      },
+      {
+        "date": "2026-12-16",
+        "event": "Retail sales for November (8:30 a.m. ET)",
+        "note": ""
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Tech Rebound Stalls After Jensen Huang’s Testimony",
+          "summary": "The Wall Street Journal reports tech stocks opened lower after lawmakers expressed dissatisfaction with Nvidia CEO Jensen Huang's closed-door testimony.",
+          "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Private companies added 76,000 jobs in November, close to expectations",
+          "summary": "CNBC reports private companies added 76,000 jobs in November, close to expectations. The ADP report precedes the Bureau of Labor Statistics payrolls count due Friday.",
+          "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up",
+          "summary": "The Wall Street Journal reports the dollar rose to its highest level since March 2025 against a basket of currencies, on expectations of faster Federal Reserve rate increases.",
+          "url": "https://www.wsj.com/finance/currencies/japan-may-opt-to-save-firepower-despite-yen-slide-eff1467d?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
+          "summary": "The New York Times, citing new data, reports AI agents bought about $20 million of items for their human owners over the busiest shopping week of the year.",
+          "url": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+          "summary": "A tax filing shows the OpenAI Foundation, the nonprofit that holds a stake in the AI lab, with assets valued at $167 billion, making it the largest US charity, the New York Times reports.",
+          "url": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
+          "summary": "AWS's Strands team open-sourced Strands Factory, a reference architecture for an autonomous agent system that handles daily engineering work such as triaging issues, reproducing bugs, writing fixes, reviewing pull requests and scheduled codebase hygiene.",
+          "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents",
+          "summary": "Cloudflare published Kitesurf, its Rust and WebAssembly browser engine for AI agents, under Apache 2.0. It speaks the Chrome DevTools Protocol and deploys to Workers with no authentication of its own, according to InfoQ.",
+          "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Amazon’s DuckDB bet takes shape as AWS rebuilds Athena data service around the popular database",
+          "summary": "AWS previewed Amazon Athena powered by DuckDB, whose creators joined AWS through the DuckLabs acquisition. An add-on, DuckDB Scales, lets Athena split large queries across many computers.",
+          "url": "https://www.geekwire.com/2026/amazons-duckdb-bet-takes-shape-as-aws-rebuilds-athena-data-service-around-the-popular-database/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Microsoft will now sell you Copilot without the 365 baggage",
+          "summary": "Microsoft now sells Copilot as a standalone business plan at $18 per user per month, billed annually, with Google Workspace plugins included, The Register reports.",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973",
+          "source": "The Register"
+        },
+        {
+          "headline": "US data center companies struggling to fill technician vacancies - report",
+          "summary": "Data Center Dynamics reports that more than a third of data center job listings in the US remain live for 100 days or more, pointing to a technician shortage.",
+          "url": "https://www.datacenterdynamics.com/en/news/us-data-center-companies-struggling-to-fill-technician-vacancies-report/",
+          "source": "Data Center Dynamics"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands",
+          "summary": "InfoQ reports attackers compromised JavaScript delivered through Optimizely's Web Experimentation platform, so some large organizations unknowingly served malware to website visitors.",
+          "url": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "whyItMatters": "Third-party scripts run with the host page's privileges, so a vendor compromise becomes your compromise."
+        },
+        {
+          "headline": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+          "summary": "BleepingComputer reports a vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolation, could leak developers' API keys to an attacker who distributes malicious updates to third-party agent kits.",
+          "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "AI cyberattacks are getting more capable, warns UK security institute",
+          "summary": "The Record reports Britain's AI Security Institute tested OpenAI's GPT-6 Astra and GPT-6.2 Astra in its cyber range, and that they solved the challenge in every completed run.",
+          "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
+          "source": "The Record"
+        },
+        {
+          "headline": "Anthropic cryptography disclosure draws backlash after RSA panic",
+          "summary": "BleepingComputer reports Anthropic is facing criticism over how it disclosed AI-assisted cryptography research, after days of speculation that a frontier model had cracked RSA-2048 encryption.",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "HPE warns of hardcoded credentials in Networking COP platform",
+          "summary": "HPE released updates for 21 vulnerabilities in its Networking Central On-Premises platform, including two maximum-severity hardcoded credentials flaws, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "source": "BleepingComputer"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets",
+          "summary": "Uber redesigned its ads marketplace to separate supply, orchestration and demand providers, using AdSpec and request extensions to keep product context out of the core marketplace. It added provider failure isolation and separate production fleets while keeping a shared codebase.",
+          "url": "https://www.infoq.com/news/2026/12/uber-generalized-ads-marketplace/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Lessons Learned from Migrating Unit Tests from XCTest to Swift Testing",
+          "summary": "Depop migrated roughly 10,000 unit tests from XCTest to Swift Testing, with partial help from coding agents, and substantially reduced CI runtime, according to InfoQ.",
+          "url": "https://www.infoq.com/news/2026/12/xctest-swift-testing-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Varlock is joining Cloudflare",
+          "summary": "Varlock is joining Cloudflare to bring schema validation and security guardrails to environment variables, with open standards for protecting secrets across development, production and AI workflows.",
+          "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+          "source": "Cloudflare Blog"
+        },
+        {
+          "headline": "Article: Cost and Latency Budgets for Mobile AI Features: What Runs On-Device and What You Pay For",
+          "summary": "An InfoQ article argues that metered AI inference makes serving cost dominant and puts latency outside a team's control. It recommends setting a cost limit per interaction and a wait limit per response in advance.",
+          "url": "https://www.infoq.com/articles/mobile-ai-cost-latency-budgets/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Morning Headlines 12/2/26",
+          "summary": "HIStalk's morning roundup relays a Bloomberg report that Assort Health, which sells AI voice agents to healthcare providers, is investigating what data an intruder accessed on November 9 and which customers were affected.",
+          "url": "https://histalk2.com/2026/12/01/morning-headlines-12-2-26/",
+          "source": "HIStalk"
+        },
+        {
+          "headline": "HHS OIG: Hospitals likely taking advantage of Medicare's loose sepsis definition for higher payments",
+          "summary": "A government review of inpatient sepsis stays billed to Medicare found $2.2 billion the program could have repurposed with a more precise, widely adopted sepsis definition, according to Fierce Healthcare.",
+          "url": "https://www.fiercehealthcare.com/providers/hhs-oig-hospitals-likely-taking-advantage-medicares-loose-sepsis-definition-higher",
+          "source": "Fierce Healthcare"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Amazon cuts hundreds more corporate jobs in HR and retail",
+          "summary": "Amazon laid off a few hundred corporate employees Tuesday in its retail business and HR organization. Reuters reported that teams in books, Kindle and Amazon Business were affected.",
+          "url": "https://www.geekwire.com/2026/amazon-cuts-hundreds-more-corporate-jobs-in-hr-and-retail/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Stoke Space’s latest funding round nears $1.13B, SEC filing shows",
+          "summary": "Seattle-area rocket startup Stoke Space has raised about $1.13 billion of a roughly $1.3 billion round, per an SEC filing, to bring its reusable Nova rocket to a first launch planned for early 2027.",
+          "url": "https://www.geekwire.com/2026/stoke-spaces-latest-funding-round-nears-1-13b-sec-filing-shows/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Security tech company LVT opens Bellevue office with plans to grow engineering team by 50%",
+          "summary": "Security company LVT opened a Bellevue office and plans to grow its engineering team by 50%, hiring in machine learning, cloud and product.",
+          "url": "https://www.geekwire.com/2026/security-tech-company-lvt-opens-bellevue-office-with-plans-to-grow-engineering-team-by-50/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Seattle startup Talus Bio lands $14M for AI that targets floppy, hard-to-drug proteins",
+          "summary": "Seattle startup Talus Bio raised $14 million for an AI model aimed at the roughly 40% of human proteins too floppy for most drug-design tools. It predicts binding from amino acid sequence alone.",
+          "url": "https://www.geekwire.com/2026/seattle-startup-talus-bio-lands-14m-for-ai-that-targets-floppy-hard-to-drug-proteins/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
+          "summary": "The Wall Street Journal reports NATO is split on countering Russian hybrid attacks, as Secretary of State Marco Rubio endorsed a Polish bid to intercept Russian missiles or drones over Ukraine before they reach alliance territory.",
+          "url": "https://www.wsj.com/world/europe/nato-split-on-countering-russian-hybrid-attacks-as-war-creeps-toward-its-borders-bbc1f1dc?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "China tested a new space-based weapon, Pentagon says",
+          "summary": "The Pentagon says China tested a new space-based weapon and is developing weapons that threaten US national security interests, the BBC reports.",
+          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+          "summary": "NPR reports China and North Korea praised deepening cooperation on the second day of Kim Jong Un's first state visit to China.",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+          "source": "NPR"
+        },
+        {
+          "headline": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+          "summary": "Hezbollah supporters blocked roads and clashed with police in Beirut after the Lebanese government escalated efforts to disarm the group, the New York Times reports.",
+          "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+          "summary": "Corporate filings show nearly 400 servers with some of Nvidia's most powerful AI chips ended up at companies tied to Alice Huang and her family, according to the New York Times.",
+          "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Accenture, Jio to invest $480 million in 50:50 AI joint venture",
+          "summary": "Accenture and Jio will invest $480 million in a 50:50 AI joint venture, each committing $240 million. The company is expected to start operating in mid-to-late 2027 and will first target US and European customers.",
+          "url": "https://www.thehindu.com/business/Industry/accenture-jio-to-invest-480-million-in-5050-ai-joint-venture/article71768926.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Stock markets fall for second day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears",
+          "summary": "The Hindu reports Indian stock markets fell for a second day, with the Sensex down 852 points amid rising oil prices and fears of an RBI rate hike.",
+          "url": "https://www.thehindu.com/business/markets/stock-markets-fall-for-second-day-sensex-dives-852-points-amid-rising-oil-prices-rbi-rate-hike-fears/article71769065.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Honda launches first India-made electric SUV, says a variety of powertrains on anvil",
+          "summary": "Honda launched its first India-made electric SUV and says a variety of powertrains are on the way. It is also developing a sub-four-metre car for launch in 2028, signalling a return to the mass market.",
+          "url": "https://www.thehindu.com/business/Industry/honda-launches-first-india-made-electric-suv-says-a-variety-of-powertrains-on-anvil/article71769519.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+          "summary": "NPR reports on Prime Minister Modi's plan for a bigger Parliament and redrawn districts, which could shift political influence toward populous northern states and raises concerns about unequal representation.",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+          "source": "NPR"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Inside Ramp's AI Transformation",
+          "summary": "The Pragmatic Engineer's deep dive covers seven key decisions that turned finance company Ramp \"AI-native\" within two years.",
+          "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+          "source": "The Pragmatic Engineer"
+        },
+        {
+          "headline": "Your AI speed has no direction",
+          "summary": "LeadDev reports that only 6% of engineering leaders can prove AI's return on investment.",
+          "url": "https://leaddev.com/technical-direction/your-ai-speed-has-no-direction?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "Code ownership is eroding",
+          "summary": "A LeadDev piece says code ownership is eroding, with less experienced developers trusting AI more.",
+          "url": "https://leaddev.com/software-quality/code-ownership-is-eroding?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "Shaping the industry through independent reproduction of results within our companies",
+          "summary": "Irrational Exuberance writes that some pre-seed startups are considering shutting down, partly because founders doubt there is still a need for software given how capable a good harness has become.",
+          "url": "https://lethain.com/independent-reproduction-of-results/",
+          "source": "Irrational Exuberance"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "AI and agents",
+    "format": "explainer",
+    "title": "Moving an agent's rules out of the prompt and into a checker",
+    "body": "Most advice for keeping an AI agent safe is written as instructions to the model: do not delete data, do not touch production. An instruction is a request, and a model can ignore it, misread it or be talked out of it. The more durable pattern is to move the rule out of the model and into a checker that sits between the agent and the world.\n\nAWS's new preview, Greenlight, is an example. According to GeekWire, it uses automated reasoning, a branch of mathematics, to check whether an agent can break its rules, and it blocks the agent if it tries. The interesting part is the split of responsibilities. The model proposes actions. A separate component, written as logic rather than prose, decides whether an action is allowed.\n\nHere is a concrete case. Suppose the rule is that an agent may read customer records but may never copy them outside the company's network. In prose, that rule is easy to state and hard to enforce, because an agent can chain harmless-looking steps: read a record, write it to a scratch file, upload the file to a public bucket. A formal rule treats data as something that carries a label. Reading produces labelled data, writing preserves the label, and the upload action is forbidden for labelled data. Automated reasoning can then examine the possible sequences of tool calls and show that no allowed sequence ends in a leak, or find the sequence that does.\n\nThree ideas carry over to your own designs, whether or not you use this product.\n\nFirst, enforce at the tool boundary. The checker should see every action the agent takes, with the arguments, before it runs. Anything the checker cannot see, it cannot govern.\n\nSecond, default to deny. A rule list that names forbidden actions fails the first time an agent finds a new one. A list of permitted actions fails safe.\n\nThird, you cannot protect what you cannot find. GeekWire notes AWS is also expanding its Continuum security service to find agents across a company's systems. Inventory of agents, their identities and their permissions comes before any policy.\n\nA formal check is only as good as the rules written into it, and it covers only the actions it is wired to. Treat it as one layer beside least-privilege credentials and sandboxing, not as a replacement for them.",
+    "url": "https://www.geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue/"
+  },
+  "liveWell": {
+    "productivity": {
+      "tip": "Instead of saying yes to everything and giving each commitment a thin slice of attention, choose fewer things to care about so the ones you keep get real focus.",
+      "url": "https://zenhabits.net/less-more/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-03",
+      "note": "UiPath (PATH) reports earnings after the close."
+    },
+    {
+      "date": "2026-12-04",
+      "note": "Jobs report for November (8:30 a.m. ET)."
+    },
+    {
+      "date": "2026-12-09",
+      "note": "Broadcom (AVGO) reports earnings after the close."
+    },
+    {
+      "date": "2026-12-09",
+      "note": "Fed rate decision, with economic projections."
+    },
+    {
+      "date": "2026-12-10",
+      "note": "Consumer Price Index for November (8:30 a.m. ET)."
+    },
+    {
+      "date": "2026-12-14",
+      "note": "Oracle (ORCL) reports earnings after the close."
+    },
+    {
+      "date": "2026-12-16",
+      "note": "Retail sales for November (8:30 a.m. ET)."
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 60,
+    "fetchesFailed": [
+      "Import AI",
+      "The Seattle Times",
+      "The Indian Express",
+      "GeekWire"
+    ],
+    "sectionsShort": [
+      "health-tech"
+    ],
+    "fullReads": 0
+  }
+}
