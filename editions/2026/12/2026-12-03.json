@@ -1,0 +1,616 @@
+{
+  "date": "2026-12-03",
+  "kind": "weekday",
+  "generatedAt": "2026-12-03T15:27:18Z",
+  "frontPage": [
+    {
+      "headline": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "summary": "Tech giants issued a call on Thursday for firms to adopt stronger encryption that can resist quantum computers. CNBC ties the call to a breakthrough in cryptographic discoveries.",
+      "whyItMatters": "Post-quantum migration is now a dated, industry-wide ask, which puts key exchange, certificates and long-lived data on the architecture backlog.",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "source": "CNBC"
+    },
+    {
+      "headline": "Bitcoin Plunges to Two-Year Low on Mounting Cryptography Security Fears",
+      "summary": "Bitcoin slid as much as 14% to its lowest price in over two years, WSJ reports. The drop followed a U.S. government warning about weaknesses in present-day encryption systems.",
+      "whyItMatters": "Markets are pricing a cryptography risk as a real event, which shows how far the encryption story has moved from a niche concern.",
+      "url": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main",
+      "source": "The Wall Street Journal"
+    },
+    {
+      "headline": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+      "summary": "Nvidia chief executive Jensen Huang and general counsel Tim Teter gave contradicting information, lawmakers say. Both were questioned for hours by two House committees this week.",
+      "whyItMatters": "Conflicting accounts at the top raise the stakes of the export-control inquiry for the chip supplier at the center of AI infrastructure.",
+      "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+      "source": "The New York Times",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "summary": "Salesforce beat on revenue and earnings but gave a forecast for the current quarter that disappointed, and its stock sank 10%, CNBC reports.",
+      "whyItMatters": "The reaction shows investors weighing enterprise software on forward guidance as AI spending shifts budgets.",
+      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+      "source": "CNBC"
+    },
+    {
+      "headline": "AWS brings Claude on-premises, racing Microsoft and Google for customers that can’t use the cloud",
+      "summary": "Amazon Web Services will run Anthropic's Claude models inside customers' own data centers, aimed at banks, government agencies and others that must keep data on site. AWS also released a preview of Claude Managed Agents for Amazon Bedrock, GeekWire reports.",
+      "whyItMatters": "On-premises model hosting widens where regulated workloads can use frontier models and sharpens the cloud-versus-sovereign competition.",
+      "url": "https://www.geekwire.com/2026/aws-brings-claude-on-premises-racing-microsoft-and-google-for-customers-that-cant-use-the-cloud/",
+      "source": "GeekWire",
+      "tags": [
+        "AMZN"
+      ]
+    },
+    {
+      "headline": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "summary": "BleepingComputer reports three zero-click attacks, collectively called ReLeak, that bypass prompt injection protections in Microsoft 365 Copilot. They could let an attacker extract confidential information from internal emails without any interaction from the target.",
+      "whyItMatters": "Zero-click exfiltration from an assistant with mailbox access is the threat class to design around when agents read untrusted content.",
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "source": "BleepingComputer",
+      "tags": [
+        "MSFT"
+      ]
+    },
+    {
+      "headline": "Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity – report",
+      "summary": "Meta is negotiating a deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity, according to a report cited by DatacenterDynamics. The proposed five-year agreement is thought to be worth tens of billions of dollars.",
+      "whyItMatters": "A hyperscaler renting accelerator capacity from a neocloud suggests demand for compute is outrunning what any one buyer can build.",
+      "url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
+      "source": "Data Center Dynamics",
+      "tags": [
+        "META"
+      ]
+    }
+  ],
+  "watchlist": {
+    "asOf": "Dec 2 close",
+    "openAsOf": "Dec 3, 2026 10:16 AM ET",
+    "movers": [
+      {
+        "ticker": "PANW",
+        "changePct": 1.8,
+        "openPct": 15.3,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "IONQ",
+        "changePct": 3.2,
+        "openPct": 15.0,
+        "reason": "A headline reports IonQ expanding its Superion 256 commercial reach through global deals; the headline does not tie it to the move.",
+        "url": "https://www.nasdaq.com/articles/ionq-expands-superion-256s-commercial-reach-global-deals"
+      },
+      {
+        "ticker": "INFQ",
+        "changePct": 13.9,
+        "openPct": 10.7,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "NET",
+        "changePct": -0.8,
+        "openPct": 12.9,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "CRWD",
+        "changePct": 2.7,
+        "openPct": 12.0,
+        "reason": "A headline reports CrowdStrike's earnings call detailing a Zscaler deal; the headline does not tie it to the move.",
+        "url": "https://www.nasdaq.com/articles/crowdstrike-q3-earnings-call-details-439-billion-zscaler-deal"
+      },
+      {
+        "ticker": "RBRK",
+        "changePct": 1.2,
+        "openPct": 11.1,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "MARA",
+        "changePct": 3.6,
+        "openPct": -8.7,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/marathon-digital-holdings-inc-mara-trending-stock-facts-know-betting-it"
+      },
+      {
+        "ticker": "AMD",
+        "changePct": -1.3,
+        "openPct": 4.5,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/chip-chip-hooray-3-reasons-buy-amd-december"
+      },
+      {
+        "ticker": "MU",
+        "changePct": -1.6,
+        "openPct": 4.5,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/micron-stock-gained-more-20-3-trading-days-history-says-what-usually-comes-next"
+      },
+      {
+        "ticker": "SMCI",
+        "changePct": -0.2,
+        "openPct": 4.3,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/super-micro-computer-tackling-major-ai-bottleneck-its-stock-too-cheap"
+      },
+      {
+        "ticker": "WDC",
+        "changePct": -4.2,
+        "openPct": 2.0,
+        "reason": "A market wrap describes investors rotating out of tech on yesterday's session; that is sector-wide, not specific to Western Digital.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-mixed-rotation-out-tech"
+      },
+      {
+        "ticker": "DRAM",
+        "changePct": -2.1,
+        "openPct": 4.1,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "HOOD",
+        "changePct": 2.2,
+        "openPct": -4.0,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/2-fintech-stocks-buy-after-falling-more-20-stock-market-peaked-october"
+      },
+      {
+        "ticker": "IMSR",
+        "changePct": 1.9,
+        "openPct": 3.4,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "PATH",
+        "changePct": -3.0,
+        "openPct": -3.4,
+        "reason": "A market note says UiPath slid ahead of its earnings as analysts cut price targets; the move described is yesterday's session.",
+        "url": "https://www.nasdaq.com/articles/stock-market-today-dec-2-uipath-slides-ahead-earnings-analysts-cut-price-targets"
+      },
+      {
+        "ticker": "NVDA",
+        "changePct": -3.2,
+        "openPct": -1.4,
+        "reason": "A market wrap describes investors rotating out of tech on yesterday's session; that is sector-wide, not specific to Nvidia.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-mixed-rotation-out-tech"
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "PATH",
+        "date": "2026-12-03",
+        "note": "after the close"
+      },
+      {
+        "ticker": "AVGO",
+        "date": "2026-12-09",
+        "note": "after the close"
+      },
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14",
+        "note": "after the close"
+      },
+      {
+        "ticker": "MU",
+        "date": "2026-12-17",
+        "note": "after the close"
+      }
+    ],
+    "analystAndInsider": [
+      {
+        "ticker": "MU",
+        "note": "A Goldman Sachs analyst believes Micron's stock has been unfairly beaten down, while taking a more cautious view of Seagate shares, MarketWatch reports.",
+        "url": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories"
+      }
+    ],
+    "macro": [
+      {
+        "date": "2026-12-04",
+        "event": "Jobs report for November (8:30 a.m. ET)",
+        "note": "Watch whether the report gives the Fed room to stay focused on inflation."
+      },
+      {
+        "date": "2026-12-09",
+        "event": "Fed rate decision, with economic projections",
+        "note": ""
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Consumer Price Index for November (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-16",
+        "event": "Retail sales for November (8:30 a.m. ET)",
+        "note": ""
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+          "summary": "MarketWatch says the stock market has rebounded after a large selloff and the economy is growing faster than expected. The Fed would like a 'Goldilocks' November jobs report that lets it keep focusing on inflation.",
+          "url": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
+          "summary": "Crypto-linked equities fell sharply as bitcoin touched its realized price for the first time since March 2023, amid cryptography concerns, The Block reports.",
+          "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
+          "source": "The Block"
+        },
+        {
+          "headline": "Why Salesforce stopped reporting AI revenue",
+          "summary": "Semafor says Salesforce has stopped reporting AI revenue and notes that companies often retire a reporting category when the figure is not trending up, citing Apple's 2018 decision on iPhone sales.",
+          "url": "https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue",
+          "source": "Semafor"
+        },
+        {
+          "headline": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
+          "summary": "The Alberta electricity producer agreed to a takeover by Apollo and CPP Investments. It says access to reliable capital should give it more flexibility to invest in Canada and the U.S.",
+          "url": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Core & Main to Acquire Harrington Process Solutions for $2.05 Billion",
+          "summary": "Core & Main said the deal aims to expand its capabilities to cover infrastructure inside industrial facilities, with more exposure to markets such as data centers.",
+          "url": "https://www.wsj.com/business/energy-oil/core-main-to-acquire-harrington-process-solutions-for-2-05-billion-c524f35c?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report",
+          "summary": "DatacenterDynamics, citing a report, says OpenAI is in talks with SB Energy for a 300MW Jalapeño chip deployment at the 'Freebird' data center in Texas. SB Energy is in talks to borrow billions of dollars to support the build-out.",
+          "url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Former Google Cloud networking lead named Groq CEO amid post-Nvidia rebuilding",
+          "summary": "Sachin Gupta, a former Google Cloud networking lead, is named Groq CEO and will pick up the pieces following a $20 billion 'licensing' deal, DatacenterDynamics reports.",
+          "url": "https://www.datacenterdynamics.com/en/news/former-google-cloud-networking-lead-named-groq-ceo-amid-post-nvidia-rebuilding/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Cloud switching fees to be prohibited in the EU from January 2027",
+          "summary": "DatacenterDynamics reports that cloud switching fees will be prohibited in the EU from January 2027. Normal leaving costs will still apply.",
+          "url": "https://www.datacenterdynamics.com/en/news/cloud-switching-fees-to-be-prohibited-in-the-eu-from-january-2027/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Google Cloud cleared for NATO restricted workloads",
+          "summary": "Google Cloud has been cleared for NATO restricted workloads, joining Microsoft and AWS, DatacenterDynamics reports.",
+          "url": "https://www.datacenterdynamics.com/en/news/google-cloud-cleared-for-nato-restricted-workloads/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines",
+          "summary": "InfoQ reports DigitalOcean MicroVMs are now generally available: fast, isolated, on-demand virtual machines for AI agents and coding platforms that can be paused and resumed without incurring idle compute charges.",
+          "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+          "summary": "BleepingComputer reports an ongoing device-code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.",
+          "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+          "summary": "BleepingComputer reports Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would give access to advanced AI models through Amazon Bedrock.",
+          "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+          "summary": "Britain's National Cyber Security Centre said a new threat to encryption affects algorithms 'currently in use' and is independent of the theoretical attack on next-generation cryptography that Anthropic warned about this week.",
+          "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+          "source": "The Record"
+        },
+        {
+          "headline": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+          "summary": "Foxconn and Accenture each confirmed separate cybersecurity breaches after two ransomware gangs claimed attacks and stolen data, The Record reports.",
+          "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+          "source": "The Record"
+        },
+        {
+          "headline": "UK announces ransomware payment ban for public sector orgs",
+          "summary": "The UK has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms after ransomware attacks, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Lawmakers Probe Data Security at ID Verification Firms",
+          "summary": "Lawmakers in the House and Senate are investigating ID verification companies after the IDScan.net breach exposed scans of more than 153 million driver's licenses, Krebs on Security reports.",
+          "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+          "source": "Krebs on Security"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Varlock is joining Cloudflare",
+          "summary": "Cloudflare says Varlock is joining it to bring structured schema validation and security guardrails to environment variables, and to build open standards for protecting secrets across development, production and AI workflows.",
+          "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+          "source": "Cloudflare Blog"
+        },
+        {
+          "headline": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
+          "summary": "InfoQ reports AWS Context is generally available. It builds a shared context graph of how an organization's data, terms and rules relate so agents can query it instead of relying only on hand-written prompts.",
+          "url": "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+          "summary": "A Kubernetes blog post argues CPU utilization alone does not show whether workloads are waiting for CPU time, and looks at Linux Pressure Stall Information as a way to diagnose resource contention.",
+          "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+          "source": "Kubernetes Blog"
+        },
+        {
+          "headline": "Deterministic Simulation Testing",
+          "summary": "Unmesh Joshi describes how deterministic simulation testing replaces real clocks, networks and storage with simulated components driven by a single-threaded loop, so hard failures and routine slowdowns can be reproduced.",
+          "url": "https://martinfowler.com/articles/deterministic-simulation-testing.html",
+          "source": "Martin Fowler"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "House passes bill aimed at reforming prior auth in Medicare Advantage",
+          "summary": "Provider groups are cheering a House vote on Wednesday to pass legislation that would streamline prior authorization in Medicare Advantage, Fierce Healthcare reports.",
+          "url": "https://www.fiercehealthcare.com/regulatory/house-passes-bill-aimed-reforming-prior-auth-medicare-advantage",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "Morning Headlines 12/3/26",
+          "summary": "HIStalk's morning headlines say the House Veterans Affairs' Committee released monetary details of the VA's Oracle Health EHR contract, including a breakdown of the $17 billion ceiling increase.",
+          "url": "https://histalk2.com/2026/12/02/morning-headlines-12-3-26/",
+          "source": "HIStalk",
+          "tags": [
+            "ORCL"
+          ]
+        },
+        {
+          "headline": "Fierce Health Payer Summit 2026: Oura pitches wearables to payers as tools for early detection",
+          "summary": "At a Fierce Health event, Oura pitched wearables to payers as an always-on layer of primary care that could help identify health risks earlier and engage patients between encounters.",
+          "url": "https://www.fiercehealthcare.com/payers/fierce-health-payer-summit-2026-oura-pitches-wearables-payers-tools-early-detection",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "43 senators push leadership for another physician pay extension",
+          "summary": "Dozens of bipartisan senators are pushing leadership to again delay statutory cuts to doctors' Medicare payments that take effect with the new year, Fierce Healthcare reports.",
+          "url": "https://www.fiercehealthcare.com/providers/43-senators-push-leadership-another-physician-pay-extension",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "Novo Nordisk, Noom collaborate to bring Wegovy to integrated care platform",
+          "summary": "Eligible Noom members will get streamlined Wegovy access through the platform's integrated pharmacy experience under a collaboration with Novo Nordisk.",
+          "url": "https://www.fiercehealthcare.com/digital-health/novo-nordisk-noom-collaborate-bring-wegovy-integrated-care-platform",
+          "source": "Fierce Healthcare"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Amazon plans nearly $2B expansion of its Leo satellite business with new HQ and factory in Seattle region",
+          "summary": "GeekWire reports Amazon unveiled a nearly $2 billion plan to grow its Leo satellite internet business in the Seattle region, with a new headquarters on a former Boeing campus in Bellevue and a Port of Seattle factory that will more than triple production capacity.",
+          "url": "https://www.geekwire.com/2026/amazon-plans-nearly-2b-expansion-of-its-leo-satellite-business-with-new-hq-and-factory-in-seattle-region/",
+          "source": "GeekWire",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+          "summary": "CNBC says the deadline for Microsoft's 60,000-worker buyout offer is near, and that corporate employees should expect more frequent buyout offers as AI rebalances workforce economics.",
+          "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+          "source": "CNBC",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "Ex-AWS leaders raise $2M for Blunom, a Seattle-area startup aiming to rein in corporate AI",
+          "summary": "Two former AWS leaders launched Blunom to help large companies track the AI tools and agents their employees use, including what they do and what they cost. It raised $2 million, GeekWire reports.",
+          "url": "https://www.geekwire.com/2026/ex-aws-leaders-raise-2m-for-blunom-a-seattle-area-startup-aiming-to-rein-in-corporate-ai/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Microsoft names new comms chief: Chris Manzini, PepsiCo exec and Edelman vet",
+          "summary": "Microsoft hired PepsiCo's Chris Manzini as chief communications officer. He starts Jan. 4 and reports to President Brad Smith, GeekWire reports.",
+          "url": "https://www.geekwire.com/2026/microsoft-names-new-comms-chief-chris-manzini-pepsico-exec-and-edelman-vet/",
+          "source": "GeekWire",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "Security tech company LVT opens Bellevue office with plans to grow engineering team by 50%",
+          "summary": "Security company LVT opened a Bellevue office and plans to grow its engineering team by 50%, hiring in machine learning, cloud and product, GeekWire reports.",
+          "url": "https://www.geekwire.com/2026/security-tech-company-lvt-opens-bellevue-office-with-plans-to-grow-engineering-team-by-50/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "summary": "BBC reports the volume of Russian drones and missiles overwhelmed air defences in Kyiv, with a shopping centre among the places struck.",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Race to form new Israeli governing coalition hit by ultimatum",
+          "summary": "BBC reports Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox parties to join.",
+          "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Iran is testing the limits of Trump’s blockade, but struggling to break through",
+          "summary": "The Washington Post reports Iran, which is attacking shipping and U.S. bases, says it is ready to break Trump's blockade of its ports but in practice has done little more than sneak around the edges.",
+          "url": "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/",
+          "source": "The Washington Post"
+        },
+        {
+          "headline": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
+          "summary": "CNBC reports new U.S. rules restrict remote access to advanced Nvidia computing power by Chinese companies.",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+          "source": "CNBC",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+          "summary": "The nine justices are hearing arguments over whether bans on rifles like the AR-15 are constitutional, BBC reports.",
+          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+          "summary": "BBC reports lawmakers cleared Modi's bills to expand parliament; the delimitation bill is considered one of India's most significant electoral reforms in decades.",
+          "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Stock markets fall for 3rd day; Sensex declines 263 points",
+          "summary": "The BSE Sensex dropped 263.32 points, or 0.31%, to settle at 83,367.37, its third straight fall, The Hindu reports.",
+          "url": "https://www.thehindu.com/business/markets/stock-markets-fall-for-3rd-day-sensex-declines-263-points/article71773104.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Tech Mahindra to deploy Google’s Gemini AI across 50,000 employees",
+          "summary": "Tech Mahindra and Google will initially focus on deploying AI agents across enterprise support, business operations and IT service management, The Hindu reports.",
+          "url": "https://www.thehindu.com/business/Industry/tech-mahindra-to-deploy-googles-gemini-ai-across-50000-employees/article71773027.ece",
+          "source": "The Hindu",
+          "tags": [
+            "GOOGL"
+          ]
+        },
+        {
+          "headline": "India’s Russian oil imports rose again in October, coinciding with Trump pausing 100% tariff plan",
+          "summary": "The Hindu reports India's Russian oil imports rose again in October, and that its oil import bill rose 20% even though it imported less oil, reflecting the fiscal impact of the war in West Asia.",
+          "url": "https://www.thehindu.com/business/Economy/indias-russian-oil-imports-rose-again-in-october-coinciding-with-trump-pausing-100-tariff-plan/article71772555.ece",
+          "source": "The Hindu"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "One engineer, 50 agents: Inside AWS’s Kiro team",
+          "summary": "LeadDev looks at how engineering work shifts in the agentic AI era, through the AWS Kiro team.",
+          "url": "https://leaddev.com/ai/one-engineer-50-agents-inside-awss-kiro-team?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "How Ramp builds with AI",
+          "summary": "The Pragmatic Engineer reports Ramp's CTO and Head of Applied AI explaining how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+          "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+          "source": "The Pragmatic Engineer"
+        },
+        {
+          "headline": "AI agents have production access but no manager",
+          "summary": "LeadDev's piece argues AI agents with production access need managing, and says to treat them like new hires.",
+          "url": "https://leaddev.com/management/ai-agents-have-production-access-but-no-manager?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "Shaping the industry through independent reproduction of results within our companies",
+          "summary": "The Irrational Exuberance blog writes that pre-seed startups are losing confidence because they are unsure software is still needed given how rapidly a good harness can change things, and argues for independent reproduction of results within companies.",
+          "url": "https://lethain.com/independent-reproduction-of-results/",
+          "source": "Irrational Exuberance"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "System design",
+    "format": "explainer",
+    "title": "Keeping product context out of a shared core",
+    "body": "When a platform serves many product lines, the pull is to teach the core about each one. Every new ad format, supply source or buying model then adds a branch to the shared code, and the core slowly turns into a record of every team's special cases. InfoQ's account of Uber's redesign of its ads marketplace shows a way out.\n\nUber's ads run across Eats, Rider and offsite channels. According to the report, the redesign splits the system into supply, orchestration and demand providers. Product context, meaning what a given format or buyer needs, is kept out of the core marketplace and carried instead by an AdSpec and by request extensions. The core handles a request without needing to understand what is inside the extension; the provider that cares about it does.\n\nTwo further choices matter for reliability. First, Uber adds provider failure isolation, so one misbehaving provider does not take the shared path down with it. Second, it runs separate production fleets while keeping a shared codebase. The code is written once, but a surge or fault in one product's traffic is contained to the machines serving it.\n\nThe pattern is worth taking into your own designs. Define a narrow contract the core owns, such as a spec plus an extension slot, and push everything product-specific behind it. Treat each provider as a failure domain with its own timeouts and fallbacks. Separate deployment from code: share the repository, not the blast radius.\n\nThe trade-offs are real. Extension fields can become an untyped dumping ground unless they are versioned and validated at the edge. Separate fleets cost more to run and need their own capacity planning. And a single codebase still means a shared release train, so changes to the core contract need careful rollout.\n\nA useful test when reviewing a design like this: pick a new product, and ask how many files in the core must change to launch it. If the answer is zero, the boundary is doing its job. If it is more than a few, product context has leaked inward, and the next outage will probably cross product lines.\n\nNote: this piece is written from InfoQ's summary excerpt; the full article could not be opened this run.",
+    "url": "https://www.infoq.com/news/2026/12/uber-generalized-ads-marketplace/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "Wearables do not make people healthier on their own, but they can help you notice the daily patterns that support a healthy lifestyle, so use them to spot trends rather than chase single numbers.",
+      "url": "https://theconversation.com/i-study-wearables-here-are-the-health-metrics-i-track-and-the-ones-i-treat-cautiously-297133"
+    },
+    "productivity": {
+      "tip": "If you feel spread too thin, simplify what you commit to so that you can give real attention to the few things you choose to care about.",
+      "url": "https://zenhabits.net/less-more/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-03",
+      "note": "PATH reports earnings after the close"
+    },
+    {
+      "date": "2026-12-04",
+      "note": "Jobs report for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-09",
+      "note": "AVGO reports earnings after the close"
+    },
+    {
+      "date": "2026-12-09",
+      "note": "Fed rate decision, with economic projections"
+    },
+    {
+      "date": "2026-12-10",
+      "note": "Consumer Price Index for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-14",
+      "note": "ORCL reports earnings after the close"
+    },
+    {
+      "date": "2026-12-16",
+      "note": "Retail sales for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-17",
+      "note": "MU reports earnings after the close"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 62,
+    "fetchesFailed": [
+      "The Chip Letter",
+      "The Seattle Times",
+      "The Indian Express",
+      "InfoQ"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
