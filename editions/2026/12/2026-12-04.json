@@ -1,0 +1,561 @@
+{
+  "date": "2026-12-04",
+  "kind": "weekday",
+  "generatedAt": "2026-12-04T15:27:35Z",
+  "frontPage": [
+    {
+      "headline": "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+      "summary": "The Wall Street Journal reports that OpenAI ended November with $50 billion in a measure of annualized revenue, roughly where it stood two months earlier. The report says the company is trailing its internal targets for a year-end push.",
+      "whyItMatters": "A flat revenue run-rate at the largest AI lab tests the demand assumptions behind data-center build-outs that cloud and chip vendors are financing.",
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?mod=rss_Technology",
+      "source": "The Wall Street Journal"
+    },
+    {
+      "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+      "summary": "CNBC reports that the pressure on Nvidia is set to continue after Jensen Huang's congressional hearing. Commerce Secretary Howard Lutnick is due to testify under oath before the Senate Banking Committee on Dec. 17.",
+      "whyItMatters": "Export-control scrutiny of the leading AI chip supplier is a live supply and policy risk for anyone planning GPU capacity.",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+      "source": "CNBC",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+      "summary": "Cloudflare says it has moved its deadline to be fully post-quantum from 2029 to 2027. It cites AI-accelerated research that has made the migration more urgent.",
+      "whyItMatters": "A large infrastructure provider pulling its deadline forward by two years is a concrete planning signal for key exchange and certificate work.",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "source": "Cloudflare Blog",
+      "tags": [
+        "NET"
+      ]
+    },
+    {
+      "headline": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "summary": "CNBC reports that nonfarm payrolls fell by 6,000 in November, against a Dow Jones consensus of 86,000 growth. The consensus had the unemployment rate holding at 4.1%.",
+      "whyItMatters": "A negative payrolls print lands days before the Fed's rate decision and sharpens the debate over what rates do to technology valuations.",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "source": "CNBC"
+    },
+    {
+      "headline": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "summary": "BleepingComputer reports that DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach its systems and steal customer information.",
+      "whyItMatters": "Attacks that use AI tooling compress the time defenders have between initial access and data loss, which argues for tighter detection and egress controls.",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "source": "BleepingComputer"
+    },
+    {
+      "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+      "summary": "CNBC reports that bitcoin flirted with falling below $50,000 after what data platform Glassnode called its largest capitulation day ever on Thursday. Holders realized $4 billion in losses.",
+      "whyItMatters": "Crypto stress has been feeding into broader risk appetite this week, so it is worth watching as a driver of technology-stock volatility.",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "source": "CNBC"
+    }
+  ],
+  "watchlist": {
+    "asOf": "Dec 3 close",
+    "openAsOf": "Dec 4, 2026 10:16 AM ET",
+    "movers": [
+      {
+        "ticker": "IONQ",
+        "changePct": 20.3,
+        "openPct": 0.6,
+        "reason": "A Motley Fool market report says IonQ jumped on Dec. 3 on a U.S. agency push for faster post-quantum encryption upgrades.",
+        "url": "https://www.nasdaq.com/articles/stock-market-today-dec-3-ionq-jumps-us-agency-push-faster-post-quantum-encryption-upgrades"
+      },
+      {
+        "ticker": "RBRK",
+        "changePct": 16.4,
+        "openPct": 2.5,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "PANW",
+        "changePct": 14.2,
+        "openPct": 0.7,
+        "reason": "Sector-wide: a Nasdaq market wrap says cybersecurity stocks and chipmakers rallied as stocks recovered from a bitcoin selloff. The headline does not name the company, and it does not explain this morning's open.",
+        "url": "https://www.nasdaq.com/articles/stocks-recover-bitcoin-selloff-cybersecurity-stocks-and-chipmakers-rally"
+      },
+      {
+        "ticker": "CRWD",
+        "changePct": 13.5,
+        "openPct": -1.5,
+        "reason": "Sector-wide: a Nasdaq market wrap says cybersecurity stocks and chipmakers rallied as stocks recovered from a bitcoin selloff. The headline does not name the company, and it does not explain this morning's open.",
+        "url": "https://www.nasdaq.com/articles/stocks-recover-bitcoin-selloff-cybersecurity-stocks-and-chipmakers-rally"
+      },
+      {
+        "ticker": "NET",
+        "changePct": 13.2,
+        "openPct": -1.5,
+        "reason": "Sector-wide: a Nasdaq market wrap says cybersecurity stocks and chipmakers rallied as stocks recovered from a bitcoin selloff. The headline does not name the company, and it does not explain this morning's open.",
+        "url": "https://www.nasdaq.com/articles/stocks-recover-bitcoin-selloff-cybersecurity-stocks-and-chipmakers-rally"
+      },
+      {
+        "ticker": "INFQ",
+        "changePct": 10.0,
+        "openPct": -2.6,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "APLD",
+        "changePct": 3.1,
+        "openPct": -9.3,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "MARA",
+        "changePct": -8.9,
+        "openPct": -7.7,
+        "reason": "Sector-wide: a market wrap says a bitcoin rout spurred risk-off trading in asset markets. The headline does not name the company.",
+        "url": "https://www.nasdaq.com/articles/stocks-pressured-bitcoin-rout-spurs-risk-asset-markets"
+      },
+      {
+        "ticker": "AMD",
+        "changePct": 7.1,
+        "openPct": -8.5,
+        "reason": "Sector-wide: a market wrap says chipmakers rallied in the prior session as stocks recovered from a bitcoin selloff. It does not explain this morning's drop at the open.",
+        "url": "https://www.nasdaq.com/articles/stocks-recover-bitcoin-selloff-cybersecurity-stocks-and-chipmakers-rally"
+      },
+      {
+        "ticker": "AVGO",
+        "changePct": 1.1,
+        "openPct": -8.1,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "NVDA",
+        "changePct": -0.8,
+        "openPct": -8.1,
+        "reason": "A Motley Fool headline names Jensen Huang's testimony before Congress. It does not tie the testimony to either move.",
+        "url": "https://www.nasdaq.com/articles/after-jensen-huangs-testimony-congress-nvidia-bargain-buy-or-stock-avoid"
+      },
+      {
+        "ticker": "SMCI",
+        "changePct": 1.4,
+        "openPct": -7.0,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "WDC",
+        "changePct": 2.0,
+        "openPct": -6.8,
+        "reason": "Sector-wide: a market wrap says stocks settled mixed on a rotation out of tech. The headline does not name the company.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-mixed-rotation-out-tech"
+      },
+      {
+        "ticker": "DRAM",
+        "changePct": 6.2,
+        "openPct": -6.6,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "MU",
+        "changePct": 5.8,
+        "openPct": -6.6,
+        "reason": "Sector-wide: a market wrap says chipmakers rallied in the prior session as stocks recovered from a bitcoin selloff. It does not explain this morning's drop at the open.",
+        "url": "https://www.nasdaq.com/articles/stocks-recover-bitcoin-selloff-cybersecurity-stocks-and-chipmakers-rally"
+      },
+      {
+        "ticker": "ORCL",
+        "changePct": 0.5,
+        "openPct": -6.6,
+        "reason": "Sector-wide: a market wrap says AI risk warnings weighed on stocks. The headline does not name the company.",
+        "url": "https://www.nasdaq.com/articles/ai-risk-warnings-weigh-stocks"
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "AVGO",
+        "date": "2026-12-09",
+        "note": "after the close"
+      },
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14",
+        "note": "after the close"
+      },
+      {
+        "ticker": "MU",
+        "date": "2026-12-17",
+        "note": "after the close"
+      }
+    ],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-04",
+        "event": "Jobs report for November (8:30 a.m. ET)",
+        "note": "Payrolls fell in the report; watch revisions and wage growth."
+      },
+      {
+        "date": "2026-12-09",
+        "event": "Fed rate decision, with economic projections",
+        "note": "The statement and projections set the rate path."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Consumer Price Index for November (8:30 a.m. ET)",
+        "note": "Inflation reading ahead of the following session."
+      },
+      {
+        "date": "2026-12-16",
+        "event": "Retail sales for November (8:30 a.m. ET)",
+        "note": "Consumer-spending check."
+      }
+    ],
+    "earningsDeepDive": {
+      "ticker": "PATH",
+      "results": "UiPath reported third-quarter results. Earnings per share were 0.13 against a consensus forecast of 0.1, a surprise of 30%, according to Nasdaq's posted results.",
+      "guidance": "Guidance is not stated in the brief's material.",
+      "quotes": [],
+      "url": "https://www.nasdaq.com/articles/uipath-path-beats-q3-earnings-and-revenue-estimates"
+    }
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+          "summary": "MarketWatch reports that Nvidia's stock slid on a report that the company may miss its 10-Q filing deadline. The article says SEC rules let the company delay the filing, though an expert says doing so could increase scrutiny of its accounting.",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
+          "summary": "The New York Times reports that the Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.",
+          "whyItMatters": "Despite weak job gains the paper's framing is that inflation remains the Fed's focus, so higher rates stay on the table for growth stocks.",
+          "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+          "summary": "CNBC reports that the OECD raised its global growth forecast on Friday, but warned that inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+          "summary": "CNBC reports that Nasdaq said Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies.",
+          "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+          "summary": "CNBC reports that bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan.",
+          "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "ERock to supply natural gas generators for 486MW bridge-to-grid project planned at Texas data center",
+          "summary": "Data Center Dynamics reports that ERock will supply natural gas generators for a 486MW bridge-to-grid project planned at a Texas data center. The project is part of a joint venture between Vistra, Diamondback Energy and Helix.",
+          "whyItMatters": "On-site gas generation is becoming a standard way to bring AI capacity online before grid connections arrive.",
+          "url": "https://www.datacenterdynamics.com/en/news/erock-to-supply-natural-gas-generators-for-486mw-bridge-to-grid-project-planned-at-texas-data-center/",
+          "source": "Data Center Dynamics",
+          "tags": [
+            "VST"
+          ]
+        },
+        {
+          "headline": "Not every planned data center is a reliable infrastructure investment: NextEra business manager",
+          "summary": "Utility Dive publishes an essay by a NextEra business manager arguing that not every planned data center is a reliable infrastructure investment. The author says utilities must become more sophisticated in judging the commercial durability of demand.",
+          "url": "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/",
+          "source": "Utility Dive"
+        },
+        {
+          "headline": "GE Vernova sees 5-10 year window for getting SMR costs down: CEO",
+          "summary": "Utility Dive reports that GE Vernova's CEO sees a 5-10 year window for getting small modular reactor costs down. He says only about 10% of the costs of its 1.2-GW project near Toronto come from factory production, and that reaching 50% would create an industry.",
+          "url": "https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/",
+          "source": "Utility Dive"
+        },
+        {
+          "headline": "HPE Hybrid Cloud biz burns through quarterly AI budget in a month",
+          "summary": "The Register reports that HPE's Hybrid Cloud business burned through its quarterly AI budget in a month. The piece says it joins a growing list of large companies, including Uber and Walmart, learning about token costs.",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
+          "source": "The Register"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+          "summary": "The Record reports that Google said Chrome will stop trusting certificates issued with one of the internet's most widely used cryptographic algorithms. The move comes amid broader concern about new, unconfirmed cryptographic vulnerabilities.",
+          "whyItMatters": "Browser trust changes arrive on the browser vendor's schedule, so certificate inventories and signing algorithms need checking now.",
+          "url": "https://therecord.media/cryptography-google-chrome-security",
+          "source": "The Record"
+        },
+        {
+          "headline": "Hackers now exploiting critical Veeam flaws patched in August",
+          "summary": "BleepingComputer reports that two critical Veeam vulnerabilities patched in August are now being actively exploited, according to the Canadian Centre for Cyber Security.",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Hackers exploit new Acronis Backup vulnerability in the wild",
+          "summary": "BleepingComputer reports that Acronis has released hotfixes for an actively exploited vulnerability in its backup extension for cPanel, WebHost Manager and Plesk.",
+          "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "OpenEMR healthcare software bugs exploited for credential theft",
+          "summary": "BleepingComputer reports that threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure.",
+          "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Woolworths discloses data breach affecting up to 14 million Australians",
+          "summary": "BleepingComputer reports that Woolworths Group, the largest supermarket chain in Australia and New Zealand, said attackers accessed a customer database containing personal information of up to 14 million Australians.",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+          "summary": "BleepingComputer reports that the European Commission warned Meta it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from scam advertisements.",
+          "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+          "source": "BleepingComputer",
+          "tags": [
+            "META"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags",
+          "summary": "InfoQ reports that Uber's AutoClean system has removed more than 16,000 stale feature flags and over 1 million lines of code across its monorepositories. The workflow combines AI agents, structural transformations, CI repair and independent validation before changes reach owning teams for human review.",
+          "whyItMatters": "Pairing agent-written changes with an independent validator and human review is a reusable pattern for risky bulk edits.",
+          "url": "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
+          "summary": "InfoQ reports that AWS has put Greenlight into preview. The service drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved policies outside the agent.",
+          "whyItMatters": "Enforcing policy outside the agent matches the direction of agent-security design: the agent proposes, a separate checker decides.",
+          "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines",
+          "summary": "InfoQ reports that DigitalOcean MicroVMs are now generally available. They provide fast, isolated, on-demand virtual machines for AI agents and coding platforms that can be paused and resumed without incurring idle compute charges.",
+          "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+          "summary": "InfoQ reports that Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions. The release adds in-database AI functions and hybrid search, while several operational features remain missing.",
+          "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "Presentation: The Hidden Power of Boring Problems",
+          "summary": "InfoQ publishes a presentation by Yinka Omole on why predictions of programming's demise miss the mark. Drawing on Postgres, WhatsApp and Netscape, he argues for investing in durable problem layers such as state machines and idempotency.",
+          "url": "https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "OpenEvidence makes enterprise AI free to integrate for health systems, practices",
+          "summary": "Fierce Healthcare reports that OpenEvidence is making its enterprise AI platform available to health systems and practices nationwide. It is compatible with any certified electronic health record system and free of license and integration fees.",
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-expands-ehr-integrated-ai-platform-health-systems-practices",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "Humana, Ochsner Health team up for prior authorization pilot",
+          "summary": "Fierce Healthcare reports that Humana is teaming up with Ochsner Health on a pilot that aims to simplify prior authorization.",
+          "url": "https://www.fiercehealthcare.com/payers/humana-ochsner-health-team-prior-authorization-pilot",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "STAT+: Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
+          "summary": "STAT's Pharmalittle reports that Roche activated its incident response procedures after becoming the latest firm to be hit by a possible cyberattack.",
+          "url": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss",
+          "source": "STAT"
+        },
+        {
+          "headline": "Verily Health chief executive hits the exit as CTO Scott Burke takes reins",
+          "summary": "Fierce Healthcare reports that Verily Health's CEO Stephen Gillett is stepping down for another opportunity outside the company, and CTO Scott Burke takes over.",
+          "url": "https://www.fiercehealthcare.com/medtech/verily-health-chief-executive-hits-exit-cto-scott-burke-picks-reins",
+          "source": "Fierce Healthcare"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Amazon Leo signs 120-launch deal with Blue Origin to deploy thousands of its next-gen satellites",
+          "summary": "GeekWire reports that Amazon signed a new launch contract with Blue Origin, a day after unveiling a nearly $2 billion plan to expand its Leo satellite internet business in the Seattle region.",
+          "url": "https://www.geekwire.com/2026/amazon-leo-signs-120-launch-deal-with-blue-origin-to-deploy-thousands-of-its-next-gen-satellites/",
+          "source": "GeekWire",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "As Amazon plans $2B Leo expansion, Gov. Ferguson warns aerospace lead isn’t guaranteed",
+          "summary": "GeekWire reports that Gov. Bob Ferguson said Washington cannot take its aerospace lead for granted, in an interview alongside Amazon's David Zapolsky. The two also discussed data centers, days after Ferguson called for tough new rules.",
+          "url": "https://www.geekwire.com/2026/after-amazons-2b-leo-expansion-gov-ferguson-warns-aerospace-lead-isnt-guaranteed/",
+          "source": "GeekWire",
+          "tags": [
+            "AMZN"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "What we know about deadly accident at Russian nuclear centre",
+          "summary": "BBC News reports that five people were killed in an accident at a nuclear research facility in the Russian town of Sarov, according to local emergency officials.",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Moscow Threatens the West Over a Call the U.K. and France Say Didn’t Happen",
+          "summary": "The Wall Street Journal reports that French and British officials say a purported transcript of a call, which prompted threats from the Kremlin, is fake.",
+          "url": "https://www.wsj.com/world/russia/moscow-threatens-the-west-over-a-call-the-u-k-and-france-say-didnt-happen-2fdfb24c?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "U.S.-led force to enter Gaza in small step for Trump’s peace plan",
+          "summary": "The Washington Post reports that an international force led by the U.S. is set to enter Gaza, a small step for the peace plan. For months, interim Prime Minister Benjamin Netanyahu had blocked its entry.",
+          "url": "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/",
+          "source": "The Washington Post"
+        },
+        {
+          "headline": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
+          "summary": "NPR reports that senators, unsatisfied with Nvidia CEO Jensen Huang's testimony, have decided to ramp up investigations into what the company knew. It also reports that the Iran war could expand after Syrian officers were killed.",
+          "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+          "source": "NPR"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "8th Pay Commission may cost Centre ₹3.8 lakh crore in FY28-FY29, says Axis Bank report",
+          "summary": "Mint reports that the 8th Pay Commission could add ₹3.8 lakh crore to central salary and pension costs in FY28-FY29 under Axis Bank Research's base case, reaching 0.8% of GDP. The report says the burden may not derail debt-reduction goals.",
+          "url": "https://www.livemint.com/news/india/8th-pay-commission-may-cost-centre-3-8-lakh-crore-in-fy28-fy29-says-axis-bank-report-11796386015095.html",
+          "source": "Mint"
+        },
+        {
+          "headline": "SpiceJet’s financial woes deepen as London court awards lessor over $100 million",
+          "summary": "Mint reports that the UK High Court rejected SpiceJet's arguments that the Boeing 737 MAX grounding, the pandemic and engine defects absolved it of rental obligations. It ordered the airline to pay lessors over $100 million.",
+          "url": "https://www.livemint.com/news/spicejets-financial-woes-deepen-as-london-court-awards-lessor-over-100-million-11796385811726.html",
+          "source": "Mint"
+        },
+        {
+          "headline": "Sebi starts criminal prosecution against Avadhut Sathe, academy over failure to deposit ₹100 crore",
+          "summary": "Mint reports that the market regulator Sebi has launched criminal proceedings against stock market educator Avadhut Sathe and his trading academy for failing to deposit ₹100 crore ordered by an appellate tribunal. A special court in Mumbai has issued summons.",
+          "url": "https://www.livemint.com/news/sebi-starts-criminal-prosecution-against-avadhut-sathe-academy-over-failure-to-deposit-100-crore-11796386901387.html",
+          "source": "Mint"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "AI agents have production access but no manager",
+          "summary": "LeadDev argues that AI agents with production access need the same oversight as new hires.",
+          "whyItMatters": "Treating agent permissions as an onboarding and review problem is a practical framing for architects writing access policy.",
+          "url": "https://leaddev.com/management/ai-agents-have-production-access-but-no-manager?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "Engineering leaders can’t prove AI is paying off",
+          "summary": "LeadDev reports what 165 engineering leaders said at LeadDev Berlin 2026 about being unable to prove that AI is paying off.",
+          "url": "https://leaddev.com/leadership/engineering-leaders-cant-prove-ai-is-paying-off?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "One engineer, 50 agents: Inside AWS’s Kiro team",
+          "summary": "LeadDev looks inside AWS's Kiro team at how engineering work shifts in the agentic AI era, under the headline of one engineer working with 50 agents.",
+          "url": "https://leaddev.com/ai/one-engineer-50-agents-inside-awss-kiro-team?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+          "summary": "The Pragmatic Engineer's weekly Pulse covers a new gig offering developers $150-$250p/h to train AI models, and asks whether the IDE is ending as a mainstream developer tool.",
+          "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+          "source": "The Pragmatic Engineer"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Leadership",
+    "format": "explainer",
+    "title": "Reproduce a claim inside your own walls before you plan on it",
+    "body": "A frequent leadership failure is acting on a result nobody inside the company has reproduced. Will Larson's post, written about a different setting, notes that some early-stage startups are losing confidence because they doubt there is still a need for software, given how quickly a good harness around a model can do the work. That doubt is a claim about the world, and it is cheap to test inside your own walls.\n\nIndependent reproduction means a second team re-derives an impressive result using only the written description, not the original author's help. If the second team gets the same answer, you have a result. If it does not, you have found a hidden dependency: a private dataset, a tuned prompt, a person who quietly fixed things by hand.\n\nA concrete example: a platform team reports that an agent cuts review time in half. Before that number reaches a planning deck, ask a different team to run the same workflow on their own repositories for two weeks. Agree in advance what counts as the same: the metric, the sample, the baseline. Write it down, then compare.\n\nThree habits follow. First, separate the claimant from the checker, because the person who built the thing is the worst person to find its limits. Second, make the reproduction cheap and routine, so it reads as normal practice and not as an accusation. Third, publish the disagreement. A failed reproduction that is written up teaches more than a success that is only announced.\n\nFor an architect, this is a design-review habit. When a proposal rests on a measured claim about speed, cost or reliability, ask who else has measured it, and how they did so. Strategy built on one team's numbers inherits that team's blind spots.\n\nThis note is written from the post's opening excerpt only, because the full page could not be opened in this run.",
+    "url": "https://lethain.com/independent-reproduction-of-results/"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "Treat a wearable as a way to notice daily patterns, not as a fix in itself. It helps only if you act on what the patterns show.",
+      "url": "https://theconversation.com/i-study-wearables-here-are-the-health-metrics-i-track-and-the-ones-i-treat-cautiously-297133"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-04",
+      "note": "Jobs report for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-09",
+      "note": "Fed rate decision, with economic projections"
+    },
+    {
+      "date": "2026-12-09",
+      "note": "AVGO reports after the close"
+    },
+    {
+      "date": "2026-12-10",
+      "note": "Consumer Price Index for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-14",
+      "note": "ORCL reports after the close"
+    },
+    {
+      "date": "2026-12-16",
+      "note": "Retail sales for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-17",
+      "note": "MU reports after the close"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 59,
+    "fetchesFailed": [
+      "The Seattle Times",
+      "The Indian Express",
+      "lethain.com",
+      "leaddev.com"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
