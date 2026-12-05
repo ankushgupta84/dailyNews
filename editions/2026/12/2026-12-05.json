@@ -1,0 +1,562 @@
+{
+ "date": "2026-12-05",
+ "kind": "saturday",
+ "generatedAt": "2026-12-05T15:27:17Z",
+ "frontPage": [
+  {
+   "headline": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+   "summary": "Nvidia said in a filing that it cannot submit its quarterly report to the SEC on time. CNBC's headline adds that the company is investigating its former sales chief over a relationship with a customer.",
+   "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+   "source": "CNBC",
+   "whyItMatters": "A late filing and disclosed control failures put the books of a core AI chip supplier in question for anyone planning GPU capacity around it.",
+   "tags": [
+    "NVDA"
+   ]
+  },
+  {
+   "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+   "summary": "The Wall Street Journal reported that OpenAI is falling behind its internal revenue targets for the fourth quarter, CNBC says. The report could weigh on a potential 2027 IPO.",
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "source": "CNBC",
+   "whyItMatters": "Neocloud and chip demand has leaned on OpenAI's growth, so a miss tests the capacity assumptions behind data-center buildouts."
+  },
+  {
+   "headline": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+   "summary": "According to transcripts of closed-door testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times and \"I don't know\" more than 120 times.",
+   "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+   "source": "CNBC",
+   "whyItMatters": "Export-control scrutiny of Nvidia is bipartisan and continuing, which bears on China-linked demand and supply planning.",
+   "tags": [
+    "NVDA"
+   ]
+  },
+  {
+   "headline": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+   "summary": "Bitcoin fell below $50,000 for the first time in 2 years on fears that AI will crack its encryption. Glassnode called Thursday its largest capitulation day ever, with holders realizing $4 billion in losses.",
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+   "source": "CNBC",
+   "whyItMatters": "Worries about AI-assisted cryptanalysis have reached prices, a sign of how seriously post-quantum migration is being weighed."
+  },
+  {
+   "headline": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "summary": "Google said Chrome will stop trusting certificates from certificate authorities that use ECDSA P-256 keys in March 2027, as it accelerates its move to post-quantum cryptography.",
+   "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "source": "BleepingComputer",
+   "whyItMatters": "P-256 is embedded across TLS and signing infrastructure, so teams should inventory where it is hard-coded well before the deadline."
+  },
+  {
+   "headline": "Seattle’s F5 to buy AI agent security startup Zenity for $700M as it raises revenue outlook",
+   "summary": "F5 plans to buy AI agent security startup Zenity for $700M and raised its revenue outlook, GeekWire reports. Zenity's software tracks the AI agents a company uses and builds, including what each can access, and blocks actions that stray from its job.",
+   "url": "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/",
+   "source": "GeekWire",
+   "whyItMatters": "Agent inventory and runtime enforcement are turning into a product category that incumbents buy rather than build."
+  },
+  {
+   "headline": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+   "summary": "TSMC increased its Arizona investment by $100 billion, bringing it to $265 billion, ahead of a speech by President Trump. Trump and Commerce Secretary Howard Lutnick spoke at the groundbreaking.",
+   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+   "source": "CNBC",
+   "whyItMatters": "More leading-edge capacity on US soil gradually changes supply and geopolitical risk for AI chip buyers."
+  }
+ ],
+ "watchlist": {
+  "asOf": "Dec 4 close",
+  "movers": [
+   {
+    "ticker": "OKLO",
+    "changePct": -13.0,
+    "url": "https://www.nasdaq.com/articles/oklo-has-31-billion-bank-heres-how-fast-it-will-dry",
+    "reason": "No clear catalyst reported."
+   },
+   {
+    "ticker": "MARA",
+    "changePct": -12.8,
+    "url": "https://www.nasdaq.com/articles/stocks-slump-rout-tech-and-bitcoin-deepens",
+    "reason": "Barchart's market wrap for the session describes a deepening rout in tech and bitcoin; the move is sector-wide, not company-specific."
+   },
+   {
+    "ticker": "IONQ",
+    "changePct": -10.5,
+    "url": "https://www.nasdaq.com/articles/ionq-best-quantum-computing-stock-hold-10-years",
+    "reason": "No clear catalyst reported."
+   },
+   {
+    "ticker": "APLD",
+    "changePct": -10.4,
+    "url": "https://www.nasdaq.com/articles/why-applied-digital-stock-down-today",
+    "reason": "The headline says the stock was down on the day without naming the cause; Barchart's wraps for the session point to a sell-off in tech and AI stocks."
+   },
+   {
+    "ticker": "ORCL",
+    "changePct": -9.4,
+    "url": "https://www.nasdaq.com/articles/openai-missing-its-growth-target-could-be-terrible-news-oracle-stock",
+    "reason": "The linked Motley Fool headline ties Oracle to OpenAI missing its growth target, a concern that spread to AI infrastructure names in the session."
+   },
+   {
+    "ticker": "INFQ",
+    "changePct": -9.0,
+    "reason": "No headline found."
+   },
+   {
+    "ticker": "PATH",
+    "changePct": -8.5,
+    "url": "https://www.nasdaq.com/articles/stock-market-today-dec-4-uipath-falls-after-fourth-quarter-revenue-guidance-misses",
+    "reason": "Stock Market Today reports UiPath fell after fourth-quarter revenue guidance missed expectations."
+   },
+   {
+    "ticker": "AMD",
+    "changePct": -8.0,
+    "url": "https://www.nasdaq.com/articles/stocks-retreat-concerns-over-profitability-ai-trade",
+    "reason": "Barchart's wrap says stocks retreated on concerns over the profitability of the AI trade; the move is sector-wide."
+   },
+   {
+    "ticker": "AVGO",
+    "changePct": -7.8,
+    "url": "https://www.nasdaq.com/articles/broadcom-stock-buy-after-openai-reportedly-fell-short-its-sales-target",
+    "reason": "The Motley Fool headline links Broadcom to a report that OpenAI fell short of its sales target; it does not itself state the cause of the move."
+   },
+   {
+    "ticker": "NVDA",
+    "changePct": -7.8,
+    "url": "https://www.nasdaq.com/articles/nvidia-delays-quarterly-filing-following-internal-review",
+    "reason": "A headline reports Nvidia delayed its quarterly filing following an internal review."
+   },
+   {
+    "ticker": "HOOD",
+    "changePct": -5.7,
+    "url": "https://www.nasdaq.com/articles/stocks-slump-rout-tech-and-bitcoin-deepens",
+    "reason": "Barchart's market wrap cites a rout in tech and bitcoin; the move is sector-wide, not company-specific."
+   },
+   {
+    "ticker": "SMCI",
+    "changePct": -5.4,
+    "reason": "No headline found."
+   },
+   {
+    "ticker": "DRAM",
+    "changePct": -5.3,
+    "reason": "No headline found."
+   },
+   {
+    "ticker": "MU",
+    "changePct": -4.5,
+    "url": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls",
+    "reason": "Barchart's wrap says stocks ended sharply lower on tech worries and weak US payrolls; the move is market-wide."
+   },
+   {
+    "ticker": "WDC",
+    "changePct": -4.3,
+    "url": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls",
+    "reason": "Barchart's wrap says stocks ended sharply lower on tech worries and weak US payrolls; the move is market-wide."
+   },
+   {
+    "ticker": "SOFI",
+    "changePct": -4.0,
+    "reason": "No headline found."
+   }
+  ],
+  "earnings": [
+   {
+    "ticker": "AVGO",
+    "date": "2026-12-09",
+    "note": "After the close"
+   },
+   {
+    "ticker": "ORCL",
+    "date": "2026-12-14",
+    "note": "After the close"
+   },
+   {
+    "ticker": "MU",
+    "date": "2026-12-17",
+    "note": "After the close"
+   }
+  ],
+  "analystAndInsider": [],
+  "macro": [
+   {
+    "date": "2026-12-09",
+    "event": "Fed rate decision, with economic projections",
+    "note": "Watch the projections as well as the rate."
+   },
+   {
+    "date": "2026-12-10",
+    "event": "Consumer Price Index for November (8:30 a.m. ET)",
+    "note": "Inflation reading ahead of the next Fed meeting."
+   },
+   {
+    "date": "2026-12-16",
+    "event": "Retail sales for November (8:30 a.m. ET)",
+    "note": ""
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "markets",
+   "items": [
+    {
+     "headline": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+     "summary": "Strategy shares closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000, The Block reports.",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+     "source": "The Block"
+    },
+    {
+     "headline": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+     "summary": "Trump Media sent $25 million to cover a margin call on its bitcoin-backed loan from Blockchain.com, according to Reuters as reported by The Block.",
+     "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+     "source": "The Block"
+    },
+    {
+     "headline": "Wall Street’s AI Revival Is Running on Fumes",
+     "summary": "The Wall Street Journal says Nvidia and other AI stocks slumped after sharp questions from lawmakers and a slowdown scare from OpenAI.",
+     "url": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
+     "source": "The Wall Street Journal"
+    }
+   ]
+  },
+  {
+   "id": "ai-datacenter",
+   "items": [
+    {
+     "headline": "Texas PUC approves El Paso Electric’s $500M gas plant to serve Meta data center",
+     "summary": "Texas regulators approved El Paso Electric's $500M gas plant to serve a Meta data center, with Meta required to pay all of its costs. It is slated to begin operating as an islanded resource in 2027 and could connect to the grid later.",
+     "url": "https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/",
+     "source": "Utility Dive",
+     "whyItMatters": "Hyperscalers funding dedicated generation is becoming the template for powering data centers."
+    },
+    {
+     "headline": "AI workload platform Baseten secures $3bn in Series G funding round, following recent $1.5bn raise",
+     "summary": "Baseten raised $3bn in a Series G round, after a recent $1.5bn raise. Data Center Dynamics says the money will expand its inference platform and compute footprint.",
+     "url": "https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise/",
+     "source": "Data Center Dynamics"
+    },
+    {
+     "headline": "Cognition’s $3 Billion Fundraising Reflects ‘Massive Market for Intelligence’",
+     "summary": "The Wall Street Journal covers Cognition's $3 billion fundraising, and notes that OpenAI's growth stall has spooked investors.",
+     "url": "https://www.wsj.com/cio-journal/cognitions-3-billion-fundraising-reflects-massive-market-for-intelligence-d74e8409?mod=rss_Technology",
+     "source": "The Wall Street Journal"
+    },
+    {
+     "headline": "Researchers try and pin down exactly how fickle AI is with its changing answers",
+     "summary": "The Register reports on an embedding benchmark that suggests self-hosting a model alone is no guarantee of reproducible answers.",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+     "source": "The Register",
+     "whyItMatters": "Reproducibility depends on pinning model, runtime and hardware, not only on hosting the model yourself."
+    }
+   ]
+  },
+  {
+   "id": "security",
+   "items": [
+    {
+     "headline": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
+     "summary": "AWS has put Greenlight into preview. The service drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved policies outside the agent.",
+     "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+     "source": "InfoQ",
+     "whyItMatters": "Enforcing policy outside the agent is the right trust boundary for tool-using systems."
+    },
+    {
+     "headline": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+     "summary": "Attackers are exploiting a critical JetBrains TeamCity On-Premises flaw, CVE-2026-136858, to hijack build agents, BleepingComputer reports.",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+     "source": "BleepingComputer",
+     "whyItMatters": "Build agents hold deploy credentials, so a hijacked one is a supply-chain foothold."
+    },
+    {
+     "headline": "DoorDash says AI tools used to steal user data",
+     "summary": "DoorDash said criminals used AI tools to steal customer names, phone numbers and addresses. It said they did not get full bank account details, card information or passwords.",
+     "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+     "source": "The Record"
+    },
+    {
+     "headline": "Hackers now exploiting critical Veeam flaws patched in August",
+     "summary": "Two critical Veeam vulnerabilities patched in August are now being actively exploited, according to the Canadian Centre for Cyber Security.",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+     "source": "BleepingComputer"
+    },
+    {
+     "headline": "GL.iNet admits using reverse shells on routers during breach response",
+     "summary": "GL.iNet confirmed it opened reverse-shell connections to customer routers while responding to a November breach, using an IP address researchers had previously flagged as suspicious.",
+     "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+     "source": "BleepingComputer"
+    },
+    {
+     "headline": "G.SKILL website hacked to distribute malware in software downloads",
+     "summary": "The official G.SKILL website was hacked and download links were altered to distribute malware that acts as a backdoor on Windows devices.",
+     "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+     "source": "BleepingComputer"
+    }
+   ]
+  },
+  {
+   "id": "engineering",
+   "items": [
+    {
+     "headline": "Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags",
+     "summary": "Uber's AutoClean removed more than 16,000 stale feature flags and over 1 million lines of code across its monorepositories. It combines AI agents, PolyglotPiranha transformations, CI repair and independent CodeCourt validation before human review.",
+     "url": "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+     "source": "InfoQ",
+     "whyItMatters": "Pairing agent edits with an independent validator is a reusable pattern for risky bulk changes."
+    },
+    {
+     "headline": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
+     "summary": "Google released ABFS (Another Build File Service) on GitHub to speed checkout and build times in large Git repositories. Built for Android, it is being extended to Bazel and Chromium.",
+     "url": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+     "source": "InfoQ"
+    },
+    {
+     "headline": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+     "summary": "Microsoft made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions. It adds in-database AI functions and hybrid search.",
+     "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+     "source": "InfoQ"
+    },
+    {
+     "headline": "Presentation: The Hidden Power of Boring Problems",
+     "summary": "Yinka Omole argues that predictions of programming's demise miss the mark, using lessons from Postgres, WhatsApp and Netscape on innovation tokens and resisting hype-driven rewrites.",
+     "url": "https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+     "source": "InfoQ"
+    }
+   ]
+  },
+  {
+   "id": "health-tech",
+   "items": [
+    {
+     "headline": "Attackers batter open source medical record system a day after bugs disclosed",
+     "summary": "Attackers began exploiting multiple OpenEMR vulnerabilities in unpatched versions to steal database credentials and plant webshells a day after the first disclosure. The Register says the platform serves around 100,000 medical providers and more than 120 million patients.",
+     "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+     "source": "The Register",
+     "whyItMatters": "Open-source clinical systems need patch cadence measured in hours once bugs are public."
+    },
+    {
+     "headline": "STAT+: Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
+     "summary": "STAT's Pharmalittle roundup says Roche activated its incident response procedures after a possible cyberattack.",
+     "url": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss",
+     "source": "STAT"
+    },
+    {
+     "headline": "Industry Voices—Who is accountable when AI states a price?",
+     "summary": "Turquoise Health's Chris O'Dell writes that government has not caught up on who is accountable when AI states a price, leaving the industry to police itself.",
+     "url": "https://www.fiercehealthcare.com/regulatory/industry-voices-who-accountable-when-ai-states-price",
+     "source": "Fierce Healthcare"
+    },
+    {
+     "headline": "Verily Health chief executive hits the exit as CTO Scott Burke takes reins",
+     "summary": "Verily Health's CEO Stephen Gillett is stepping down for another opportunity outside the company, and CTO Scott Burke takes over.",
+     "url": "https://www.fiercehealthcare.com/medtech/verily-health-chief-executive-hits-exit-cto-scott-burke-picks-reins",
+     "source": "Fierce Healthcare"
+    }
+   ]
+  },
+  {
+   "id": "seattle",
+   "items": [
+    {
+     "headline": "Amazon’s Twitch taps ex-Starbucks CIO and Google exec Stephen Gillett as CEO",
+     "summary": "Twitch has named Stephen Gillett, a Verily CEO and former Google executive who was once CIO at Starbucks, as its next CEO. He takes over in January after Dan Clancy's departure.",
+     "url": "https://www.geekwire.com/2026/amazons-twitch-taps-ex-google-exec-and-discord-chair-stephen-gillett-as-ceo/",
+     "source": "GeekWire"
+    },
+    {
+     "headline": "Microsoft’s ‘Halo’ changes hands again, moving to N.C-based Methodical Games under Activision",
+     "summary": "Microsoft subsidiary Activision acquired North Carolina-based Methodical Games and charged it with developing the next Halo game.",
+     "url": "https://www.geekwire.com/2026/microsofts-halo-changes-hands-again-moving-to-n-c-based-methodical-games-under-activision/",
+     "source": "GeekWire"
+    },
+    {
+     "headline": "Eric Trump’s new VC fund is led by a prominent Seattle founder’s son, already backs two Bezos startups",
+     "summary": "Perigon Capital Partners, co-founded by Eric Trump, is led by managing partner Neil Jain, son of Seattle-area entrepreneur Naveen Jain, according to The New York Times. Pitch documents show stakes in Blue Origin and Project Prometheus.",
+     "url": "https://www.geekwire.com/2026/eric-trumps-new-vc-fund-is-led-by-a-prominent-seattle-founders-son-already-backs-two-bezos-startups/",
+     "source": "GeekWire"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "items": [
+    {
+     "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "summary": "Donald Trump says the pilot of the downed US fighter jet is in great shape and that nobody knows exactly what happened to the plane.",
+     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News"
+    },
+    {
+     "headline": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+     "summary": "Authorities said four civilians and one security official were killed in the attack on a mining project in Balochistan, and more than 950 people were brought to safety. Around two dozen were still being held.",
+     "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+     "source": "The New York Times"
+    },
+    {
+     "headline": "The Nvidia Scandal Is Emboldening China Hawks—and Testing Trump’s Truce",
+     "summary": "The Wall Street Journal says Jensen Huang's hearing signaled that lawmakers of both parties want national security back at the center of US-China relations.",
+     "url": "https://www.wsj.com/politics/policy/nvidia-china-us-relationship-ec968e6b?mod=rss_worldnews",
+     "source": "The Wall Street Journal",
+     "whyItMatters": "Chip-export policy may harden regardless of the administration's trade truce."
+    },
+    {
+     "headline": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+     "summary": "The head of MI6 warned that global conflicts are merging and harder to end, singling out Russia and Iran as the most acute threats to peace.",
+     "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+     "source": "The New York Times"
+    },
+    {
+     "headline": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+     "summary": "Trump signed a law that could speed up the federal permitting timeline for energy projects, CNBC reports.",
+     "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+     "source": "CNBC",
+     "whyItMatters": "Faster permitting matters for the power supply behind data-center growth."
+    },
+    {
+     "headline": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+     "summary": "Qatar's energy minister, who is also CEO of QatarEnergy, said key expansions are delayed because equipment cannot be shipped through the Strait of Hormuz.",
+     "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+     "source": "CNBC"
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "items": [
+    {
+     "headline": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
+     "summary": "The Hindu explains the Reserve Bank of India's 50 bps repo rate increase to 6% and what it means for loans, EMIs and savings.",
+     "url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece",
+     "source": "The Hindu"
+    },
+    {
+     "headline": "Regulator revamps insolvency panel rules amid shrinking talent pool",
+     "summary": "Mint reports the insolvency regulator revised panel rules, scrapping repeat empanelment applications but tightening rules on rejecting assignments, as fresh registrations hit a record low.",
+     "url": "https://www.livemint.com/news/india/regulator-revamps-insolvency-panel-rules-amid-shrinking-talent-pool-11796467454277.html",
+     "source": "Mint"
+    }
+   ]
+  },
+  {
+   "id": "career",
+   "items": [
+    {
+     "headline": "AI agents have production access but no manager",
+     "summary": "LeadDev argues that AI agents with production access should be treated like new hires, with a manager.",
+     "url": "https://leaddev.com/management/ai-agents-have-production-access-but-no-manager?utm_source=leaddev&utm_medium=RSS",
+     "source": "LeadDev",
+     "whyItMatters": "Agents with credentials need an owner, a scope and a review cadence like any other engineer."
+    },
+    {
+     "headline": "Engineering leaders can’t prove AI is paying off",
+     "summary": "LeadDev reports on what 165 engineering leaders said at LeadDev Berlin 2026; its headline says they cannot prove AI is paying off.",
+     "url": "https://leaddev.com/leadership/engineering-leaders-cant-prove-ai-is-paying-off?utm_source=leaddev&utm_medium=RSS",
+     "source": "LeadDev"
+    },
+    {
+     "headline": "How Ramp builds with AI",
+     "summary": "Ramp's CTO and head of applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+     "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+     "source": "The Pragmatic Engineer"
+    },
+    {
+     "headline": "One engineer, 50 agents: Inside AWS’s Kiro team",
+     "summary": "LeadDev looks inside AWS's Kiro team to examine how engineering work shifts in the agentic AI era.",
+     "url": "https://leaddev.com/ai/one-engineer-50-agents-inside-awss-kiro-team?utm_source=leaddev&utm_medium=RSS",
+     "source": "LeadDev"
+    }
+   ]
+  }
+ ],
+ "learn": {
+  "track": "Paper or postmortem of the week",
+  "format": "explainer",
+  "title": "Keeping consensus moving when the leader is slow",
+  "body": "Most replicated databases and coordination services run a leader. One node orders writes, the others follow, and when the leader fails the cluster elects a new one before it can make progress again. That pause is the cost of leader-based consensus such as Raft or Multi-Paxos: even a healthy cluster stalls for a stretch while nodes notice the failure, vote and recover.\n\nInfoQ reports that Cloudflare has introduced QuePaxa, a consensus algorithm designed to keep making progress without relying on a stable leader. The pitch, as summarized in the report, is that nodes can proceed despite leader failures, which can cut the delays caused by election and recovery. The summary is brief, so treat the details of the protocol as something to read in the primary paper before relying on them.\n\nHere is the concrete worry the idea addresses. Suppose a three-node cluster has a leader that is slow rather than dead: it answers heartbeats but takes seconds to commit. A timeout-based election either fires too early and causes churn, or fires too late and leaves clients waiting. Leaderless designs aim to make that slow-node case a non-event, because no single node's health gates the next decision.\n\nWhat to take into a design. First, separate availability from correctness. Any consensus protocol must stay safe when timing assumptions break; the question is how fast it recovers liveness. Second, measure tail latency during partial failure, not just throughput in steady state, since that is where leader election hurts. Third, leaderless does not mean free: expect more messages or more complex ordering logic, so test on your own network shapes.\n\nIf you run etcd, ZooKeeper or a home-grown replicated log, the practical step is to inject a slow leader in staging and record how long writes stall. That number tells you how much a design like QuePaxa could be worth to you.",
+  "url": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+ },
+ "liveWell": {
+  "health": {
+   "tip": "Wearables do not make anyone healthier on their own, but tracking a few metrics can help you notice daily patterns that support a healthy lifestyle.",
+   "url": "https://theconversation.com/i-study-wearables-here-are-the-health-metrics-i-track-and-the-ones-i-treat-cautiously-297133"
+  },
+  "productivity": {
+   "tip": "If you feel spread too thin, pick the few things you will care about and say no to the rest, rather than giving everything a thin layer of attention.",
+   "url": "https://zenhabits.net/less-more/"
+  }
+ },
+ "calendar": [
+  {
+   "date": "2026-12-09",
+   "note": "Broadcom (AVGO) reports after the close"
+  },
+  {
+   "date": "2026-12-09",
+   "note": "Fed rate decision, with economic projections"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Consumer Price Index for November (8:30 a.m. ET)"
+  },
+  {
+   "date": "2026-12-14",
+   "note": "Oracle (ORCL) reports after the close"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Retail sales for November (8:30 a.m. ET)"
+  },
+  {
+   "date": "2026-12-17",
+   "note": "Micron (MU) reports after the close"
+  }
+ ],
+ "weekend": {
+  "weekInReview": "The week ended with a sharp sell-off. On Friday, Barchart's wraps cited tech worries, weak US payrolls and concerns over the profitability of the AI trade, and the Wall Street Journal said Nvidia and other AI stocks slumped after sharp questions from lawmakers and a slowdown scare from OpenAI. Nvidia said it would miss its quarterly filing deadline, citing material weaknesses in internal controls, while Jensen Huang's closed-door testimony drew bipartisan scrutiny. A Wall Street Journal report that OpenAI is behind on fourth-quarter revenue targets hit neocloud and chip names. Bitcoin fell below $50,000 for the first time in 2 years on fears that AI will crack its encryption, and Strategy shares were down nearly 20% on the week. The same cryptography worry reached the security world: Google said Chrome will stop trusting P-256 certificate authorities in March 2027. In Seattle, F5 agreed to buy agent-security startup Zenity for $700M. Next week brings the Fed decision with projections on Dec. 9, the same day Broadcom reports after the close, then November CPI on Dec. 10. Oracle reports on Dec. 14, retail sales follow on Dec. 16, and Micron reports on Dec. 17, all after the close where noted. Nvidia's delayed filing and the House Intelligence hearing with Huang, which CNBC says is set for Dec. 10, are the other threads to watch.",
+  "longReads": [
+   {
+    "headline": "Shipping 100+ PRs to production in a week",
+    "summary": "The author describes shipping more than 100 pull requests to production in a week, reaching 115 the week of November 9th.",
+    "url": "https://lethain.com/passing-100-prs-in-a-week/",
+    "source": "Irrational Exuberance"
+   },
+   {
+    "headline": "Fragments: November 20",
+    "summary": "Martin Fowler's fragments cover Marcus Borg's experiment on whether healthy code is cheaper for agents to review, using CodeScene's measures across three LLMs and 465 pull requests.",
+    "url": "https://martinfowler.com/fragments/2026-11-20.html",
+    "source": "Martin Fowler"
+   },
+   {
+    "headline": "Fragments: December 5",
+    "summary": "Fowler, back from vacation in Japan, shares thoughts on the Nvidia saga and points to a linked post that expressed most of them.",
+    "url": "https://martinfowler.com/fragments/2026-12-05.html",
+    "source": "Martin Fowler"
+   },
+   {
+    "headline": "How Anthropic builds software in 2026 with Katelyn Lesse",
+    "summary": "Anthropic's Katelyn Lesse explains how the company rewrote Claude's API in Rust and how AI agents are changing engineering there.",
+    "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+    "source": "The Pragmatic Engineer"
+   },
+   {
+    "headline": "The Anthropic IPO Concerns Me",
+    "summary": "Cal Newport explains his concerns about Anthropic's IPO, described as the largest in American history.",
+    "url": "https://calnewport.com/the-anthropic-ipo-concerns-me/",
+    "source": "Cal Newport"
+   }
+  ],
+  "listen": {
+   "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+   "summary": "The episode features Ege Erdil and Daniel Kokotajlo. The host says they agreed on more than expected, with the main disagreement being how likely AIs more competent than any human expert are before 2029.",
+   "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil"
+  }
+ },
+ "runReport": {
+  "sourcesReached": 60,
+  "fetchesFailed": [
+   "arXiv cs.DC",
+   "Don't Worry About the Vase",
+   "The Transcript",
+   "The Seattle Times",
+   "The Indian Express",
+   "InfoQ"
+  ],
+  "sectionsShort": [],
+  "fullReads": 0
+ }
+}
