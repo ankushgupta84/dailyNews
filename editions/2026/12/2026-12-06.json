@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-06",
+  "kind": "sunday",
+  "generatedAt": "2026-12-06T15:29:20Z",
+  "frontPage": [
+    {
+      "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "Both labs say they found flaws in some of the cryptography now used across the internet, and they urge quicker rollout of NIST’s post-quantum standards, which the statement says are not affected.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "whyItMatters": "Post-quantum migration and crypto-agility now read as scheduled engineering work, and the labs themselves point to NIST’s standards as the safe path."
+    },
+    {
+      "headline": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
+      "summary": "The Journal reports investors want assurances that Nvidia’s historical numbers are still solid and that its auditor stands behind them, as the Huang affair becomes an accounting question.",
+      "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main",
+      "source": "The Wall Street Journal",
+      "whyItMatters": "A governance and reporting question at the largest AI-chip supplier matters to anyone planning GPU capacity around it.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "summary": "CNBC reports bitcoin traded below $41,000, half its level a month earlier, as fears that AI could crack its encryption kept the selling going over the weekend.",
+      "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "source": "CNBC",
+      "whyItMatters": "The cryptography question driving this selloff is the same one security teams face for their own long-lived keys and signatures."
+    },
+    {
+      "headline": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as venues compete for liquidity.",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "source": "CNBC",
+      "whyItMatters": "Near-continuous trading shrinks the quiet window that market-data and trading systems used for maintenance and batch work."
+    },
+    {
+      "headline": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+      "summary": "MarketWatch says stocks face two problems: fresh doubts about AI and the Fed’s next rate decision. It notes that AI’s weight in markets and the economy makes it matter for jobs, inflation and interest rates.",
+      "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "whyItMatters": "The Fed decision and the CPI report this week will help show whether the AI-led selloff is a valuation reset or a macro story."
+    },
+    {
+      "headline": "Israeli strike kills Hamas military chief in Gaza",
+      "summary": "NPR reports an Israeli strike in Gaza killed Hamas’s military chief. It came as the Trump administration’s Board of Peace tries to advance a plan for Hamas to disarm and Israeli forces to withdraw.",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+      "source": "NPR",
+      "whyItMatters": "The strike tests whether the Board of Peace plan for disarmament and withdrawal can hold."
+    }
+  ],
+  "watchlist": {
+    "asOf": "Dec 4 close",
+    "movers": [
+      {
+        "ticker": "OKLO",
+        "changePct": -13.0,
+        "reason": "No clear catalyst reported. The linked headline notes the stock sits far below its high but does not name a cause for this move.",
+        "url": "https://www.nasdaq.com/articles/oklo-down-about-88-its-high-heres-what-5000-invested-today-could-be-worth-2030"
+      },
+      {
+        "ticker": "MARA",
+        "changePct": -12.8,
+        "reason": "Yesterday’s session: a market wrap says stocks slumped as a rout in tech and bitcoin deepened. The headline does not single out MARA.",
+        "url": "https://www.nasdaq.com/articles/stocks-slump-rout-tech-and-bitcoin-deepens"
+      },
+      {
+        "ticker": "IONQ",
+        "changePct": -10.5,
+        "reason": "No clear catalyst reported. The linked headline is a stock commentary and names no event behind the drop.",
+        "url": "https://www.nasdaq.com/articles/where-will-ionq-stock-be-1-year-0"
+      },
+      {
+        "ticker": "APLD",
+        "changePct": -10.4,
+        "reason": "Yesterday’s session: a headline asks why the stock is down but its title gives no cause. No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/why-applied-digital-stock-down-today"
+      },
+      {
+        "ticker": "ORCL",
+        "changePct": -9.4,
+        "reason": "Yesterday’s session: a market wrap says stocks retreated on concerns over the profitability of the AI trade. The move is sector-wide in that headline, not specific to Oracle.",
+        "url": "https://www.nasdaq.com/articles/stocks-retreat-concerns-over-profitability-ai-trade"
+      },
+      {
+        "ticker": "INFQ",
+        "changePct": -9.0,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "PATH",
+        "changePct": -8.5,
+        "reason": "Yesterday’s session: the headline says UiPath fell after its fourth-quarter revenue guidance missed expectations.",
+        "url": "https://www.nasdaq.com/articles/stock-market-today-dec-4-uipath-falls-after-fourth-quarter-revenue-guidance-misses"
+      },
+      {
+        "ticker": "AMD",
+        "changePct": -8.0,
+        "reason": "Yesterday’s session: a market wrap blames tech worries and weak U.S. payrolls for a sharp market decline. It is sector-wide, not about AMD.",
+        "url": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls"
+      },
+      {
+        "ticker": "AVGO",
+        "changePct": -7.8,
+        "reason": "Yesterday’s session: a market wrap blames tech worries and weak U.S. payrolls for a sharp market decline. It is sector-wide, not about Broadcom.",
+        "url": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls"
+      },
+      {
+        "ticker": "NVDA",
+        "changePct": -7.8,
+        "reason": "Yesterday’s session: a market wrap blames tech worries and weak U.S. payrolls for a sharp market decline. It is sector-wide and does not mention Nvidia’s filing delay.",
+        "url": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls"
+      },
+      {
+        "ticker": "HOOD",
+        "changePct": -5.7,
+        "reason": "Yesterday’s session: a market wrap says stocks slumped as a rout in tech and bitcoin deepened. The headline does not single out Robinhood.",
+        "url": "https://www.nasdaq.com/articles/stocks-slump-rout-tech-and-bitcoin-deepens"
+      },
+      {
+        "ticker": "SMCI",
+        "changePct": -5.4,
+        "reason": "No clear catalyst reported. The only headline is a note on Friday option activity and names no event behind the drop.",
+        "url": "https://www.nasdaq.com/articles/noteworthy-friday-option-activity-mara-cava-smci"
+      },
+      {
+        "ticker": "DRAM",
+        "changePct": -5.3,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "MU",
+        "changePct": -4.5,
+        "reason": "Yesterday’s session: a market wrap blames tech worries and weak U.S. payrolls for a sharp market decline. It is sector-wide, not about Micron.",
+        "url": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls"
+      },
+      {
+        "ticker": "WDC",
+        "changePct": -4.3,
+        "reason": "Yesterday’s session: a market wrap says stocks retreated on concerns over the profitability of the AI trade. The move is sector-wide in that headline.",
+        "url": "https://www.nasdaq.com/articles/stocks-retreat-concerns-over-profitability-ai-trade"
+      },
+      {
+        "ticker": "SOFI",
+        "changePct": -4.0,
+        "reason": "The headline reports a $0.90 earnings-per-share forecast for 2027 but does not tie it to the drop.",
+        "url": "https://www.nasdaq.com/articles/sofi-just-forecast-090-earnings-share-2027-heres-what-says-about-stocks-valuation"
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "AVGO",
+        "date": "2026-12-09",
+        "note": "after the close"
+      },
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14",
+        "note": "after the close"
+      },
+      {
+        "ticker": "MU",
+        "date": "2026-12-17",
+        "note": "after the close"
+      }
+    ],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-09",
+        "event": "Fed rate decision, with economic projections",
+        "note": "Rate decision plus the Fed’s projections."
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Consumer Price Index for November (8:30 a.m. ET)",
+        "note": "Inflation read that MarketWatch pairs with the Fed as a test for the dollar and stocks."
+      },
+      {
+        "date": "2026-12-16",
+        "event": "Retail sales for November (8:30 a.m. ET)",
+        "note": "Consumer spending check."
+      }
+    ],
+    "bearCase": {
+      "subject": "US stock valuations",
+      "summary": "The Wall Street Journal argues the market’s favorite barometer is wrong and stocks are still too expensive. Its standfirst says next-year earnings are perhaps less relevant to tech stock prices than they have been since 2000.",
+      "url": "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main",
+      "source": "The Wall Street Journal"
+    }
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+          "summary": "MarketWatch reports the U.S. dollar is at its highest level since March 2025 and asks whether the rally can continue as the Fed and a key inflation report approach.",
+          "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "whyItMatters": "A firm dollar adds to the tightening that rate-sensitive tech valuations already face."
+        },
+        {
+          "headline": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+          "summary": "MarketWatch notes analysts expect record S&P 500 earnings next year, though history shows they tend to overestimate growth. Adobe and Broadcom report this week.",
+          "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "whyItMatters": "Broadcom’s report this week is the main read on AI-chip demand against those expectations.",
+          "tags": [
+            "AVGO"
+          ]
+        },
+        {
+          "headline": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+          "summary": "Kraken parent Payward won conditional OCC approval for a national trust bank. The Bank Policy Institute, which represents leading banks, opposed the application in a June comment letter.",
+          "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+          "source": "The Block"
+        },
+        {
+          "headline": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+          "summary": "The Block reports $414 million of the earliest bitcoin ever mined began moving for the first time this week. Experts attribute most of the transfers to a single early miner, not to Satoshi Nakamoto.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+          "source": "The Block"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "MPs probe the price of Britain's AI infrastructure ambitions",
+          "summary": "A UK parliamentary committee wants to know what very large data centers will mean for energy bills and communities, The Register reports.",
+          "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
+          "source": "The Register"
+        },
+        {
+          "headline": "Why every CFO in the data center industry is suddenly worried about energy",
+          "summary": "A Data Center Dynamics opinion piece argues that energy has become a sudden worry for finance chiefs across the data center industry.",
+          "url": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/",
+          "source": "Data Center Dynamics",
+          "whyItMatters": "Power cost and availability now sit in the capacity model next to chip supply."
+        },
+        {
+          "headline": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
+          "summary": "The UK government announced funding for eleven firms to share £140 million to build and test quantum computers, according to a release carried by The Quantum Insider.",
+          "url": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+          "source": "The Quantum Insider"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "Mixpanel discloses new security breach impacting customers",
+          "summary": "Analytics provider Mixpanel disclosed a new security incident in which attackers exploited a vulnerability in third-party software to gain access to its systems.",
+          "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+          "source": "BleepingComputer",
+          "whyItMatters": "Analytics vendors sit inside many products’ data flows, so third-party software in their own stack is a supply-chain risk for customers."
+        },
+        {
+          "headline": "Monash IVF data breach exposes fertility, patient data",
+          "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some patients.",
+          "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+          "summary": "A write-up on noc.org dissects exploits seen in the wild against the WP Rocket WordPress plugin, tracked as CVE-2026-125812.",
+          "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+          "source": "Hacker News"
+        },
+        {
+          "headline": "Intel confirms Hyper-Threading flaw in several CPUs",
+          "summary": "A news item shared on Hacker News says Intel has confirmed a Hyper-Threading flaw in several of its CPUs. The title is all the brief gives on scope.",
+          "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+          "source": "Hacker News"
+        },
+        {
+          "headline": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+          "summary": "A commit to OpenSSH adds support for a composite signature that pairs ML-DSA 87 with ECDSA p384.",
+          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+          "source": "Hacker News",
+          "whyItMatters": "Composite signatures let deployments add post-quantum protection without dropping the classical algorithm."
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
+          "summary": "Cloudflare has introduced QuePaxa, a consensus algorithm built to keep making progress without a stable leader, which could cut delays from leader election and recovery.",
+          "url": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+          "source": "InfoQ",
+          "whyItMatters": "Leaderless designs trade protocol complexity for fewer stalls during leader failure, a trade worth weighing for control-plane storage."
+        },
+        {
+          "headline": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
+          "summary": "Google released ABFS (Another Build File Service) on GitHub to speed checkouts and builds in large Git repositories. It began as an Android build tool and is being extended to Bazel and Chromium.",
+          "url": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Minisign 2 Is Here",
+          "summary": "The author of the signing tool Minisign has posted that version 2 is out.",
+          "url": "https://00f.net/2026/12/04/minisign2/",
+          "source": "Hacker News"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+          "summary": "CNBC says a growing list of healthcare breaches this year shows how often sensitive patient records reach hackers, even when operations keep running.",
+          "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+          "source": "CNBC",
+          "whyItMatters": "Resilience planning that stops at uptime misses the confidentiality failure mode these incidents show."
+        },
+        {
+          "headline": "Monday Morning Update 12/7/26",
+          "summary": "HIStalk’s roundup reports Flo Health is acquiring Elektra Health on undisclosed terms and plans to offer virtual menopause care in its app in early 2027.",
+          "url": "https://histalk2.com/2026/12/06/monday-morning-update-12-7-26/",
+          "source": "HIStalk"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "‘Dungeons & Dragons’ and ‘Magic’ teams at Wizards of the Coast officially vote to unionize",
+          "summary": "Workers on the Dungeons & Dragons and Magic: The Gathering teams at Wizards of the Coast voted to unionize under the Communications Workers of America, the union announced Friday.",
+          "url": "https://www.geekwire.com/2026/dungeons-dragons-and-magic-teams-at-wizards-of-the-coast-officially-vote-to-unionize/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Amazon’s new ‘customer’ isn’t human, a $2B satellite bet on Seattle, and Maveron’s last fund",
+          "summary": "On its podcast, GeekWire covers Amazon telling AWS re:Invent attendees that AI agents are now its customers, Amazon Leo’s $2 billion Seattle-area expansion, and Maveron ending fundraising after 28 years.",
+          "url": "https://www.geekwire.com/2026/amazons-new-customer-isnt-human-a-2b-satellite-bet-on-seattle-and-maverons-last-fund/",
+          "source": "GeekWire",
+          "tags": [
+            "AMZN"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "U.S. Investigating Whether Friendly Fire Brought Down F-16 Near Iran",
+          "summary": "The U.S. is investigating whether friendly fire brought down an F-16 near Iran, the Journal reports. Iran says it recovered the drone boat that rescued the American pilot.",
+          "url": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+          "summary": "Barrick suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans, NPR reports.",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+          "source": "NPR"
+        },
+        {
+          "headline": "C.I.A. Chief Broadly Confirms Alice Huang’s Ties to Chinese Intelligence",
+          "summary": "CIA Director John Ratcliffe broadly confirmed Alice Huang’s ties to Chinese intelligence, the Times reports. He said it was good China’s efforts to obtain Nvidia chips were under public scrutiny while the U.S. still leads in AI.",
+          "url": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html",
+          "source": "The New York Times",
+          "whyItMatters": "Export-control scrutiny of Nvidia’s China dealings is turning into a bipartisan security matter, not only a trade one.",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "China Tested a Space-Based Weapon, U.S. Official Says",
+          "summary": "A U.S. official says China tested a space-based weapon, the Times reports. Military experts read the test as a warning that space may be weaponized quickly.",
+          "url": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Witkoff and Kushner tout ‘progress’ on Ukraine. Critics say they’re out of their depth.",
+          "summary": "The Post reports that European, Ukrainian and U.S. officials have voiced growing alarm over the envoys’ flattery of Russian leaders, even as Witkoff and Kushner tout progress on Ukraine.",
+          "url": "https://www.washingtonpost.com/world/2026/12/06/witkoff-kushner-tout-progress-ukraine-critics-say-theyre-out-their-depth/",
+          "source": "The Washington Post"
+        },
+        {
+          "headline": "Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run",
+          "summary": "Senate Democratic leader Chuck Schumer will retire in 2028, ending nearly half a century in Congress. The Times reports he declined to commit to leaving until he had secured the post of majority leader for the next Congress.",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "FPIs invest ₹12,733 crore in Indian equities in first four trading days of December",
+          "summary": "The Hindu reports foreign portfolio investors made a net investment of ₹12,733 crore in Indian equities between December 1 and 4.",
+          "url": "https://www.thehindu.com/business/Industry/fpis-invest-12733-crore-in-indian-equities-in-first-four-trading-days-of-december/article71783426.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Indian Oil approves projects worth ₹16,649 crore for green ammonia, petrochemicals",
+          "summary": "Indian Oil approved projects worth ₹16,649 crore for green ammonia and petrochemicals. The green ammonia project would be the first of its kind built by an oil-marketing company.",
+          "url": "https://www.thehindu.com/business/Industry/indian-oil-approves-projects-worth-16649-crore-for-green-ammonia-petrochemicals/article71783573.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "PM Modi calls upon States to prepare 10-year road map for modern policing",
+          "summary": "Prime Minister Modi asked states to prepare a 10-year road map for modern policing, saying growth in infrastructure, tourism and the digital economy needs an interconnected police system.",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-calls-upon-states-to-prepare-10-year-road-map-for-modern-policing/article71784186.ece",
+          "source": "The Hindu"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Shipping 100+ PRs to production in a week",
+          "summary": "The author reports shipping more than 100 pull requests to production in a week, reaching 115 in the week of November 9.",
+          "url": "https://lethain.com/passing-100-prs-in-a-week/",
+          "source": "Irrational Exuberance"
+        },
+        {
+          "headline": "Your AI speed has no direction",
+          "summary": "LeadDev argues that faster output from AI needs technical direction. Its subhead puts the share of teams that can prove AI’s return at 6%.",
+          "url": "https://leaddev.com/technical-direction/your-ai-speed-has-no-direction?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev",
+          "whyItMatters": "Speed without a stated target is hard to defend at planning time."
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "The long view",
+    "format": "explainer",
+    "title": "Deleting dead flags with agents, and proving each deletion",
+    "body": "This summary of Uber’s AutoClean is drawn from InfoQ’s short report; I could not open the full write-up, so details beyond it are left out.\n\nFeature flags are cheap to add and rarely removed. A flag meant to last a week survives for years, and every survivor is a branch no one tests, a config no one owns and a code path that confuses the next reader. Uber’s AutoClean, per InfoQ, has removed more than 16,000 stale flags and over 1 million lines of code across its monorepositories.\n\nThe interesting part is the shape of the pipeline. InfoQ says it combines AI agents, structural transformations from PolyglotPiranha, CI repair, and an independent validator called CodeCourt, and only then do changes reach the owning teams for human review. Each stage has a different job, and none is asked to vouch for itself.\n\nTake the lessons for your own design in three parts.\n\nFirst, give the mechanical part to a deterministic tool. Removing a flag is a syntax-tree rewrite: replace the check with the winning branch and delete the loser. A structural transformer does that the same way every time. An agent is better kept for the messy leftovers, such as tests that still reference the dead path.\n\nSecond, separate the generator from the judge. A change that an agent wrote should be checked by something that did not write it. The name CodeCourt suggests this split. The point holds for any agent that edits production code: verification must not share the generator’s assumptions.\n\nThird, keep humans at the end, but make their job small. Owners see a finished, passing change in their own code and decide yes or no. They are not asked to find the flags, write the patch or fix the build.\n\nThe lasting idea is that cleanup is a pipeline with a failure budget, not a heroic sprint. When removal is cheap, safe and routine, flags can be treated as short-lived by design. Ask of any agent workflow you build: which stage is deterministic, which stage is independent of the author, and where does a person look last?",
+    "url": "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "Use wearables to spot patterns in sleep, movement and routine rather than to chase single numbers; the tools do not improve health on their own.",
+      "url": "https://theconversation.com/i-study-wearables-here-are-the-health-metrics-i-track-and-the-ones-i-treat-cautiously-297133"
+    },
+    "productivity": {
+      "tip": "Pick a few things to care about deeply and decline the rest, since spreading attention across everything leaves people stretched thin.",
+      "url": "https://zenhabits.net/less-more/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-09",
+      "note": "AVGO reports earnings, after the close."
+    },
+    {
+      "date": "2026-12-09",
+      "note": "Fed rate decision, with economic projections"
+    },
+    {
+      "date": "2026-12-10",
+      "note": "Consumer Price Index for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-14",
+      "note": "ORCL reports earnings, after the close."
+    },
+    {
+      "date": "2026-12-16",
+      "note": "Retail sales for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-17",
+      "note": "MU reports earnings, after the close."
+    }
+  ],
+  "weekend": {
+    "weekInReview": "The Dec 4 close was a sharp sell-off in tech, with a market wrap pointing to AI-profitability worries and weak payrolls. Oracle fell 9.4% and Nvidia fell 7.8%. Bitcoin traded below $41,000 over the weekend on fears about encryption, and Nvidia’s delayed 10-Q and the House testimony kept pressure on the AI trade.\n\nThe coming week has three anchors. On Dec 9 the Fed announces its rate decision with economic projections, and Broadcom reports after the close that day. On Dec 10 the November Consumer Price Index arrives at 8:30 a.m. ET, and Fibe’s IPO opens the same day in India. Oracle reports after the close on Dec 14, retail sales for November follow on Dec 16 at 8:30 a.m. ET, and Micron reports after the close on Dec 17.\n\nWatch two threads. First, whether Broadcom’s numbers calm or deepen the doubts about AI-chip demand. Second, whether the Fed and CPI shift the rate story that tech valuations lean on. Overnight trading in U.S. equities also begins on Nasdaq and NYSE Arca under the new 23/5 schedule, so liquidity at odd hours is worth watching.",
+    "longReads": [
+      {
+        "headline": "Inside Ramp's AI Transformation",
+        "summary": "The Pragmatic Engineer reviews seven key decisions that it says turned Ramp from a finance company into an “AI-native” one within two years, and asks whether the path is a blueprint.",
+        "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+        "source": "The Pragmatic Engineer",
+        "whyItMatters": "A concrete case study of organization-level AI adoption, useful for judging your own plan."
+      },
+      {
+        "headline": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+        "summary": "The Times says much of the world is left on the outside as two superpowers remake the economic order, dividing countries into camps.",
+        "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+        "source": "The New York Times",
+        "whyItMatters": "Camp-forming around AI and chips will shape where cloud capacity and customers can sit."
+      }
+    ]
+  },
+  "runReport": {
+    "sourcesReached": 56,
+    "fetchesFailed": [
+      "00f.net",
+      "InfoQ"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
