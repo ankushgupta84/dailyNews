@@ -1,0 +1,528 @@
+{
+  "date": "2026-12-07",
+  "kind": "weekday",
+  "generatedAt": "2026-12-07T15:26:25Z",
+  "frontPage": [
+    {
+      "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation, CNBC reports.",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "source": "CNBC",
+      "whyItMatters": "A deal of that scale would have reshaped how investors value both companies; its collapse removes one source of uncertainty for Tesla shareholders and leaves the valuation gap in view.",
+      "tags": [
+        "TSLA"
+      ]
+    },
+    {
+      "headline": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus",
+      "summary": "The Wall Street Journal reports that Nvidia shares extended their losses as investors scrutinized the company's accounts and the congressional appearances of its chief executive, Jensen Huang.",
+      "url": "https://www.wsj.com/finance/stocks/nvidia-shares-extend-losses-as-accounts-huang-future-in-focus-902697d6?mod=rss_markets_main",
+      "source": "The Wall Street Journal",
+      "whyItMatters": "Questions about accounting and leadership at the largest AI-chip supplier feed straight into confidence in the data-center build-out that depends on it.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "summary": "OpenAI and Anthropic said they are speeding up efforts to prevent cryptography attacks. Their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models, CNBC reports.",
+      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "source": "CNBC",
+      "whyItMatters": "Model-found cryptographic weaknesses shorten the planning horizon for key rotation and algorithm agility in any system that relies on public-key primitives."
+    },
+    {
+      "headline": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+      "summary": "MarketWatch reports Micron's stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary, ahead of the company's earnings next week.",
+      "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "whyItMatters": "Memory demand is a direct read on AI infrastructure spending, so the report is likely to be watched as a signal for the whole supply chain.",
+      "tags": [
+        "MU"
+      ]
+    },
+    {
+      "headline": "DoorDash hack allegedly exposed 274 million email addresses",
+      "summary": "Have I Been Pwned received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week, BleepingComputer reports.",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "source": "BleepingComputer",
+      "whyItMatters": "A breach of this size tied to one company's systems is a reminder to treat email addresses as already-public identifiers in account-recovery and fraud design."
+    },
+    {
+      "headline": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+      "summary": "The New York Times reports the Federal Reserve is preparing to raise rates again, with debate deepening over the pace in 2027. Chairman Kevin M. Warsh has been averse to sharing his policy preferences, which the paper says is stoking uncertainty about the strategy to tame inflation.",
+      "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+      "source": "The New York Times",
+      "whyItMatters": "The rate path sets the discount rate for long-duration technology stocks, and the decision this week arrives with the market already under pressure."
+    }
+  ],
+  "watchlist": {
+    "asOf": "Dec 4 close",
+    "movers": [
+      {
+        "ticker": "OKLO",
+        "changePct": -13.0,
+        "reason": "No clear catalyst reported. The linked Motley Fool headline only notes the stock is far below its high.",
+        "url": "https://www.nasdaq.com/articles/oklo-down-about-88-its-high-heres-what-5000-invested-today-could-be-worth-2030"
+      },
+      {
+        "ticker": "MARA",
+        "changePct": -12.8,
+        "reason": "A Barchart wrap headline describes a rout in tech and bitcoin; it is sector-wide and not specific to MARA.",
+        "url": "https://www.nasdaq.com/articles/stocks-slump-rout-tech-and-bitcoin-deepens"
+      },
+      {
+        "ticker": "IONQ",
+        "changePct": -10.5,
+        "reason": "A Motley Fool headline asks whether the NSA's encryption warning is good news for IonQ; it does not tie the warning to Friday's decline.",
+        "url": "https://www.nasdaq.com/articles/nsas-encryption-warning-really-good-news-ionq-stock"
+      },
+      {
+        "ticker": "APLD",
+        "changePct": -10.4,
+        "reason": "A Motley Fool headline says the stock is down but states no cause.",
+        "url": "https://www.nasdaq.com/articles/why-applied-digital-stock-down-today"
+      },
+      {
+        "ticker": "ORCL",
+        "changePct": -9.4,
+        "reason": "A Barchart wrap headline cites concerns over profitability of the AI trade; it is sector-wide and not specific to Oracle.",
+        "url": "https://www.nasdaq.com/articles/stocks-retreat-concerns-over-profitability-ai-trade"
+      },
+      {
+        "ticker": "INFQ",
+        "changePct": -9.0,
+        "reason": "A headline reports Infleqtion won a £14 Mln UK contract to build a 1,000-qubit quantum computer; it does not tie the news to the move.",
+        "url": "https://www.nasdaq.com/articles/infleqtion-wins-ps14-mln-uk-contract-build-next-generation-1000-qubit-quantum-computer"
+      },
+      {
+        "ticker": "PATH",
+        "changePct": -8.5,
+        "reason": "A Motley Fool headline says UiPath fell after fourth-quarter revenue guidance missed expectations.",
+        "url": "https://www.nasdaq.com/articles/stock-market-today-dec-4-uipath-falls-after-fourth-quarter-revenue-guidance-misses"
+      },
+      {
+        "ticker": "AMD",
+        "changePct": -8.0,
+        "reason": "A Barchart wrap headline cites tech worries and weak US payrolls; it is sector-wide and not specific to AMD.",
+        "url": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls"
+      },
+      {
+        "ticker": "AVGO",
+        "changePct": -7.8,
+        "reason": "A Barchart wrap headline cites tech worries and weak US payrolls; it is sector-wide and not specific to Broadcom.",
+        "url": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls"
+      },
+      {
+        "ticker": "NVDA",
+        "changePct": -7.8,
+        "reason": "A Barchart wrap headline cites tech worries and weak US payrolls; it is sector-wide and not specific to Nvidia.",
+        "url": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls"
+      },
+      {
+        "ticker": "HOOD",
+        "changePct": -5.7,
+        "reason": "A Barchart wrap headline cites concerns over profitability of the AI trade; it is sector-wide and not specific to Robinhood.",
+        "url": "https://www.nasdaq.com/articles/stocks-retreat-concerns-over-profitability-ai-trade"
+      },
+      {
+        "ticker": "SMCI",
+        "changePct": -5.4,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "DRAM",
+        "changePct": -5.3,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "MU",
+        "changePct": -4.5,
+        "reason": "A Barchart wrap headline cites tech worries and weak US payrolls; it is sector-wide and not specific to Micron.",
+        "url": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls"
+      },
+      {
+        "ticker": "WDC",
+        "changePct": -4.3,
+        "reason": "A Barchart wrap headline describes a rout in tech and bitcoin; it is sector-wide and not specific to Western Digital.",
+        "url": "https://www.nasdaq.com/articles/stocks-slump-rout-tech-and-bitcoin-deepens"
+      },
+      {
+        "ticker": "SOFI",
+        "changePct": -4.0,
+        "reason": "A Motley Fool headline says SoFi forecast $0.90 in earnings per share in 2027; it does not tie the forecast to the move.",
+        "url": "https://www.nasdaq.com/articles/sofi-just-forecast-090-earnings-share-2027-heres-what-says-about-stocks-valuation"
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "AVGO",
+        "date": "2026-12-09",
+        "note": "After the close"
+      },
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14",
+        "note": "After the close"
+      },
+      {
+        "ticker": "MU",
+        "date": "2026-12-17",
+        "note": "After the close"
+      }
+    ],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-09",
+        "event": "Fed rate decision, with economic projections",
+        "note": "Rate decision and updated projections"
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Consumer Price Index for November (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-16",
+        "event": "Retail sales for November (8:30 a.m. ET)",
+        "note": ""
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "CoreWeave Secures Financing to Fund Backlog Through 2027",
+          "summary": "CoreWeave said it would sell 7 million shares of its Class A common stock and 43 million prefunded warrants for $60 apiece, according to the Wall Street Journal. The headline says the money is meant to fund its backlog through 2027.",
+          "url": "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Bloomberg Intelligence revises neocloud spending forecasts down by 40%",
+          "summary": "Data Center Dynamics reports Bloomberg Intelligence now expects neocloud spending in 2027-2030 to reach $754.8bn, down from $1.27tn.",
+          "url": "https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
+          "summary": "MarketWatch reports Blue Origin has pulled in over $10 billion from Nvidia, OpenAI and others, completing its first round of external financing.",
+          "url": "https://www.marketwatch.com/story/blue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex-dcf6285b?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+          "summary": "Nasdaq and NYSE Arca started 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+          "summary": "Spot bitcoin ETFs shed $1.8 billion in the second-largest weekly outflow on record, The Block reports. Only $2.6 billion in net outflows in the final week of February 2025 was larger.",
+          "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+          "source": "The Block"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
+          "summary": "InfoQ reports OpenAI detailed ChatGPT Ads, which combine a custom LLM orchestrator, semantic retrieval and a separate auction service. The design separates advertising from response generation so ChatGPT can answer on its own when ad serving is unavailable or slow. The platform reached a $1 billion annualized revenue run rate in under 200 days.",
+          "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes",
+          "summary": "In an InfoQ podcast, Ariadne Conill and Kavitha Daula of Edera describe object-capability authority, which attaches permissions to transferable capability objects instead of granting broad ambient permissions. They say this prevents credential leaks such as OAuth 2 tokens caused by prompt injection in agentic workloads.",
+          "url": "https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+          "summary": "Google released version 1.0 of A2UI, an open protocol that lets AI agents return interactive interfaces instead of text, InfoQ reports. It adds bidirectional function calls, mixed component catalogs and accessibility support; critics raise security concerns.",
+          "url": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Airbus builds a 'Plan B' for the day AI stops being cheap",
+          "summary": "The Register reports Airbus builds disaster recovery into every AI agent, with human staff as the fallback, as a plan for the day AI stops being cheap.",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655",
+          "source": "The Register"
+        },
+        {
+          "headline": "Norwegian state administrator voids environmental permit for GreenScale's €2.4bn Tonstad data center",
+          "summary": "Data Center Dynamics reports that a Norwegian state administrator voided the environmental permit for GreenScale's €2.4bn Tonstad data center, leaving the plans for a 300MW site up in the air.",
+          "url": "https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/",
+          "source": "Data Center Dynamics"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "TeamViewer urges customers to patch max severity RCE chain",
+          "summary": "TeamViewer warned customers on Monday to patch immediately a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "CISA warns of actively exploited Microsoft Azure vulnerability",
+          "summary": "CISA ordered US government agencies to mitigate a Microsoft Azure API Management flaw that has been exploited to steal API credentials, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+          "summary": "Microsoft shared mitigations on Sunday for a critical-severity Exchange Server zero-day exploited in cross-site scripting attacks against Outlook Web Access users, according to BleepingComputer.",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+          "summary": "The Register reports HashiCorp's keys were allegedly stolen in a GitHub raid, and researchers urge Terraform and Vault users to hold off upgrading amid software supply chain fears. The claim is described as alleged.",
+          "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
+          "source": "The Register"
+        },
+        {
+          "headline": "Privacy Violations in LLMs",
+          "summary": "Schneier on Security highlights research that sent nearly two million prompts containing unique trackable secrets to AI providers and watched where they surfaced, reporting security breaches, prompt theft and failures to protect customer data.",
+          "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+          "source": "Schneier on Security"
+        },
+        {
+          "headline": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+          "summary": "LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced it to halt manufacturing worldwide, The Record reports.",
+          "url": "https://therecord.media/lg-energy-cyberattack-factories",
+          "source": "The Record"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
+          "summary": "Datadog open-sourced PG Proxy, a PostgreSQL proxy and transaction-level connection pooler written in Go that handles pooling, routing and destinations in one tool. InfoQ reports it runs in front of thousands of PostgreSQL hosts and hundreds of logical clusters.",
+          "url": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+          "summary": "AWS relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication and a PostgREST-compatible Data API on flat monthly plans, InfoQ reports. It is aimed at developers and coding agents and adds per-branch databases.",
+          "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "TLA+'s sudden rise to stardom",
+          "summary": "Murat Demirbas writes that TLA+, after more than 30 years, has suddenly become something everyone is talking about, and describes how he noticed the shift.",
+          "url": "https://muratbuffalo.blogspot.com/2026/12/tlas-sudden-rise-to-stardom.html",
+          "source": "Murat Demirbas"
+        },
+        {
+          "headline": "Getting Heard When Reporting Bugs to Make an Impact",
+          "summary": "InfoQ summarizes a talk on bug reporting built around a glucose app that switched between mmol/L and mg/dL without showing the unit; the bug was closed as 'works as designed' and a user collapsed.",
+          "url": "https://www.infoq.com/news/2026/12/reporting-bugs-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+          "summary": "InfoQ summarizes the AWS re:Invent week in Las Vegas, where AI featured prominently, with new foundation models, previews of services to build and manage AI agents, and new infrastructure for AI workloads.",
+          "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+          "summary": "MarketWatch reports Eli Lilly's newest weight-loss shot, retatrutide, helped patients lose more weight than Zepbound, and the company plans to submit it to US regulators early next year.",
+          "url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+          "summary": "CNBC reports that a growing list of healthcare cyber breaches this year shows how often sensitive patient records end up in hackers' hands, even when operations keep running.",
+          "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
+          "summary": "STAT reports that clinicians say two well-known GLP-1 telehealth companies, Ro and Weight Watchers, have cut costs and loosened clinical standards.",
+          "url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss",
+          "source": "STAT"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Microsoft swore it didn’t overpay for Facebook, then sold too soon",
+          "summary": "GeekWire recounts that in 2007 Microsoft defended its $240 million bet on Facebook at a $15 billion valuation. In November, Bloomberg reported that OpenAI, a later Microsoft bet, raised $11 billion at a valuation more than 80 times as high.",
+          "url": "https://www.geekwire.com/2026/microsoft-swore-it-didnt-overpay-for-facebook-then-sold-too-soon/",
+          "source": "GeekWire",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "Etzioni on AI: RAND’s top AI cyber expert loses sleep over bioweapons, and wants you to check your router",
+          "summary": "GeekWire reports RAND's Sella Nevo telling Oren Etzioni that AI gives attackers a near-term edge and that the US leads China by only a few months.",
+          "url": "https://www.geekwire.com/2026/etzioni-on-ai-rands-top-ai-cyber-expert-loses-sleep-over-bioweapons-and-wants-you-to-check-your-router/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Nvidia Chips and Wall Street Money: How Southeast Asia Became an A.I. Hub for China",
+          "summary": "A New York Times analysis found dozens of data center projects in Southeast Asia with deep ties to China, including many backed by billions in American investment, using Nvidia chips.",
+          "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+          "source": "The New York Times",
+          "whyItMatters": "The finding bears on how effective export controls on AI chips are in practice.",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+          "summary": "The BBC reports Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks, ahead of a vote that would unseat Netanyahu as Israel's prime minister.",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.",
+          "summary": "The Wall Street Journal reports that a third of everything is now made in China, which it says is squeezing factories around the world.",
+          "url": "https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "U.S. Says Friendly Fire Brought Down F-16 Near Strait of Hormuz",
+          "summary": "The Pentagon says 'incorrect targeting' by another US plane brought down an F-16 near the Strait of Hormuz, the Wall Street Journal reports.",
+          "url": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Markets rally for 2nd day on buying in IT stocks; Sensex jumps 681 points",
+          "summary": "The Hindu reports Indian markets rallied for a second day on buying in IT stocks, with the Sensex up 681 points.",
+          "url": "https://www.thehindu.com/business/markets/markets-rally-for-2nd-day-on-buying-in-it-stocks-sensex-jumps-681-points/article71786718.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "RBI flags systemic risks from banks’ dependence on common tech providers",
+          "summary": "The Reserve Bank of India's Swaminathan said a financial institution could look sound on its own yet remain vulnerable to technology infrastructure shared by several other institutions, Mint reports.",
+          "url": "https://www.livemint.com/news/rbi-systemic-risks-from-banks-dependence-on-tech-ai-deputy-governor-swaminathan-11796641167598.html",
+          "source": "Mint"
+        },
+        {
+          "headline": "US may take longer to process H-1B, green card applications even after extra fees: What is changing? Check details",
+          "summary": "Mint reports the White House has reportedly cleared a proposal that could lengthen USCIS premium processing deadlines for H-1B and green card applicants. Details have not been released and public consultation is expected before any change.",
+          "url": "https://www.livemint.com/news/world/us-may-take-longer-to-process-h-1b-green-card-applications-even-after-extra-fees-what-is-changing-check-details-11796636416221.html",
+          "source": "Mint"
+        },
+        {
+          "headline": "Did Indian companies betray the government?",
+          "summary": "Finshots explains why the Prime Minister is disappointed that corporate tax cuts failed to create jobs.",
+          "url": "https://finshots.in/archive/did-indian-companies-betray-the-government/",
+          "source": "Finshots"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Approaching security as risks accelerate.",
+          "summary": "Will Larson argues that the rate of security findings will keep accelerating over the next several years and that every engineering organization needs a strategy for it, prompted by the NSA's advisory and a writeup by Filippo Valsorda.",
+          "url": "https://lethain.com/security-strategy/",
+          "source": "Irrational Exuberance"
+        },
+        {
+          "headline": "AI agents have production access but no manager",
+          "summary": "LeadDev argues that AI agents with production access need managing, and suggests treating them like new hires.",
+          "url": "https://leaddev.com/management/ai-agents-have-production-access-but-no-manager?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "You’re measuring the wrong velocity",
+          "summary": "LeadDev argues that faster shipping is not the same as business value, and that teams are measuring the wrong velocity.",
+          "url": "https://leaddev.com/velocity/youre-measuring-the-wrong-velocity?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Distributed systems",
+    "format": "explainer",
+    "title": "What stays yours when the consumer loop goes managed",
+    "body": "A Kafka consumer loop looks simple: poll, process, commit. In production it grows into a small distributed system of its own, with code for claiming work, retrying failures, parking poison messages and scaling consumers. The AWS Architecture Blog post on retiring that loop in favor of Amazon MSK and AWS Lambda describes moving polling, work claiming, retries and dead-lettering out of code you operate and into configuration you set.\n\nThat is a good trade, but the useful question is what stays yours. Managed polling does not make your handler safe to run twice. Delivery is at-least-once, so a retry, a rebalance or a redelivered batch will eventually run the same record again. The handler therefore needs an idempotency key, usually the topic, partition and offset, checked against durable state before any side effect. Without it, the platform's retries turn a transient failure into duplicate charges or duplicate emails.\n\nOrdering is the second thing that stays yours. Kafka orders records within a partition, not across them. If a handler for one record fails and the platform retries the batch, you must decide whether later records in that partition may proceed. The choice between blocking a partition and skipping ahead to a dead-letter queue is a business decision, not a configuration default. The post notes three event source mapping behaviors that are easy to get wrong; this is the kind of detail to check in your own settings rather than assume.\n\nThird, a dead-letter queue is only half a design. Something must watch it, alert on its depth, and replay messages once the cause is fixed. A queue nobody reads is just a slower way to lose data.\n\nTake-away for a design review: when you replace operated code with configuration, write down the contract that code used to enforce, namely idempotency, ordering and replay, and name where each one now lives. If the answer is 'the platform handles it,' ask which setting, and what happens when it is set wrong.",
+    "url": "https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "Wearables do not improve health by themselves, but tracking a few metrics can help you notice the daily patterns that support healthy habits.",
+      "url": "https://theconversation.com/i-study-wearables-here-are-the-health-metrics-i-track-and-the-ones-i-treat-cautiously-297133"
+    },
+    "eating": {
+      "tip": "Before reaching for a supplement for holiday bloating, be skeptical of influencer and ad claims about gut health, and check with a gastroenterologist or doctor first.",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research"
+    },
+    "productivity": {
+      "tip": "To explain a complex idea with confidence, use an 'object lesson': anchor it in a concrete, familiar example, as communication expert Dorie Clark describes.",
+      "url": "https://www.cnbc.com/make-it/2026/12/07/warren-buffett-object-lesson-communication.html"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-09",
+      "note": "AVGO reports after the close"
+    },
+    {
+      "date": "2026-12-09",
+      "note": "Fed rate decision, with economic projections"
+    },
+    {
+      "date": "2026-12-10",
+      "note": "Consumer Price Index for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-14",
+      "note": "ORCL reports after the close"
+    },
+    {
+      "date": "2026-12-16",
+      "note": "Retail sales for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-17",
+      "note": "MU reports after the close"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 61,
+    "fetchesFailed": [
+      "The Seattle Times",
+      "The Indian Express",
+      "All Things Distributed"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
