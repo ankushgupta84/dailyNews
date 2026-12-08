@@ -1,0 +1,535 @@
+{
+  "date": "2026-12-08",
+  "kind": "weekday",
+  "generatedAt": "2026-12-08T15:26:37Z",
+  "frontPage": [
+    {
+      "headline": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+      "summary": "Nvidia general counsel Tim Teter told two House committees that the company looked into who would buy servers and blocked several deals involving Supermicro. Per CNBC's headline, the earliest China chip-diversion concern he recalls likely involved Supermicro.",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+      "source": "CNBC",
+      "whyItMatters": "Export-control scrutiny now reaches the server makers that build and sell Nvidia systems, not only Nvidia itself.",
+      "tags": [
+        "NVDA",
+        "SMCI"
+      ]
+    },
+    {
+      "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation, CNBC reports.",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "source": "CNBC",
+      "whyItMatters": "With the deal off, Tesla's valuation has to rest on its own business, which is the argument behind yesterday's sharp drop.",
+      "tags": [
+        "TSLA"
+      ]
+    },
+    {
+      "headline": "Stocks Stage Tentative Rebound",
+      "summary": "The Wall Street Journal says U.S. markets moved higher as tech stocks staged a tentative recovery after a two-day selloff. Nvidia was in focus ahead of a deadline to file its delayed quarterly report.",
+      "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?mod=rss_markets_main",
+      "source": "The Wall Street Journal",
+      "whyItMatters": "The AI-hardware trade is trading on headlines about Nvidia's filing and the Fed decision, so expect wide swings through Wednesday.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Brussels slaps AWS and Azure with cloud gatekeeper status",
+      "summary": "The Register reports that Brussels has given AWS and Azure cloud gatekeeper status under the Digital Markets Act. The hyperscalers have six months to comply, and the EU is targeting vendor lock-in.",
+      "url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
+      "source": "The Register",
+      "whyItMatters": "Portability and egress terms for cloud contracts in Europe are likely to change, which affects multi-cloud architecture choices.",
+      "tags": [
+        "AMZN",
+        "MSFT"
+      ]
+    },
+    {
+      "headline": "Microsoft calls for AI safety law that would let the government halt dangerous model releases",
+      "summary": "Microsoft wants Congress to pass an AI safety law in the first half of 2027. It would require government evaluations of frontier AI models and let the government halt releases it deems too dangerous, GeekWire reports.",
+      "url": "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/",
+      "source": "GeekWire",
+      "whyItMatters": "A pre-release evaluation regime would add a gating step to frontier-model deployment and shape how cloud providers host those models.",
+      "tags": [
+        "MSFT"
+      ]
+    },
+    {
+      "headline": "Meta Ends Confidentiality Agreements for Data Center Projects",
+      "summary": "The New York Times reports that Meta is ending confidentiality agreements for data center projects, joining Amazon and Microsoft in dropping them as the companies face a backlash over the AI computing sites.",
+      "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+      "source": "The New York Times",
+      "whyItMatters": "Public scrutiny of siting, power and water is becoming a cost of building AI capacity that planners must now price in.",
+      "tags": [
+        "META",
+        "AMZN",
+        "MSFT"
+      ]
+    }
+  ],
+  "watchlist": {
+    "asOf": "Dec 7 close",
+    "movers": [
+      {
+        "ticker": "TSLA",
+        "changePct": -10.4,
+        "reason": "The Motley Fool headline says the stock plunged after the SpaceX merger talks ended.",
+        "url": "https://www.nasdaq.com/articles/tesla-stock-plunged-after-spacex-merger-talks-ended-history-says-what-usually-follows-drop"
+      },
+      {
+        "ticker": "RBRK",
+        "changePct": -9.9,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "APLD",
+        "changePct": -9.0,
+        "reason": "Sector-wide: Barchart's market wrap says stocks settled sharply lower as tech weakness weighed.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-tech-weakness-weighs"
+      },
+      {
+        "ticker": "CRWD",
+        "changePct": -8.2,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "MU",
+        "changePct": -6.7,
+        "reason": "Sector-wide: Barchart's market wrap says stocks settled sharply lower as tech weakness weighed.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-tech-weakness-weighs"
+      },
+      {
+        "ticker": "MARA",
+        "changePct": -6.4,
+        "reason": "Sector-wide: Barchart's market wrap says stocks ended sharply lower on tech worries and weak U.S. payrolls.",
+        "url": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls"
+      },
+      {
+        "ticker": "DRAM",
+        "changePct": -6.3,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "OKLO",
+        "changePct": -6.3,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "ONDS",
+        "changePct": -6.2,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "SMCI",
+        "changePct": -5.9,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/smci-plunges-31-year-should-you-buy-sell-or-hold-stock"
+      },
+      {
+        "ticker": "NET",
+        "changePct": -5.7,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "NVDA",
+        "changePct": -5.7,
+        "reason": "Sector-wide: Barchart's market wrap says stocks settled sharply lower as tech weakness weighed.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-tech-weakness-weighs"
+      },
+      {
+        "ticker": "WDC",
+        "changePct": -5.3,
+        "reason": "Sector-wide: Barchart says stocks fell as Nvidia turmoil pressured the AI trade.",
+        "url": "https://www.nasdaq.com/articles/stocks-fall-nvidia-turmoil-pressures-ai-trade"
+      },
+      {
+        "ticker": "AMD",
+        "changePct": -5.0,
+        "reason": "Sector-wide: Barchart says stocks were pressured as Nvidia woes weighed on tech stocks.",
+        "url": "https://www.nasdaq.com/articles/stocks-pressured-nvidia-woes-weigh-tech-stocks"
+      },
+      {
+        "ticker": "META",
+        "changePct": 4.0,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/buckle-wall-streets-blockbuster-stock-split-2027-right-around-corner"
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "AVGO",
+        "date": "2026-12-09",
+        "note": "after the close"
+      },
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14",
+        "note": "after the close"
+      },
+      {
+        "ticker": "MU",
+        "date": "2026-12-17",
+        "note": "after the close"
+      }
+    ],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-09",
+        "event": "Fed rate decision, with economic projections",
+        "note": ""
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Consumer Price Index for November (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-16",
+        "event": "Retail sales for November (8:30 a.m. ET)",
+        "note": ""
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
+          "summary": "A Fed survey reported by CNBC finds most respondents convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy. The headline says a December hike would be followed by worry pointing to another by spring.",
+          "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+          "summary": "CNBC describes Micron as a battleground stock, with opposing analyst notes underscoring Wall Street's deep divide over the staying power of the AI-fueled memory boom.",
+          "url": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
+          "source": "CNBC",
+          "tags": [
+            "MU"
+          ]
+        },
+        {
+          "headline": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+          "summary": "CNBC reports that Binance moved $15 billion in bitcoin to fresh wallets as quantum-computing concerns put older bitcoin addresses under scrutiny.",
+          "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+          "summary": "The Block reports that Ionic Digital sold its entire remaining bitcoin treasury for $175 million to fund a shift toward AI data center infrastructure.",
+          "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+          "source": "The Block"
+        },
+        {
+          "headline": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
+          "summary": "MarketWatch quotes a strategist who says a roughly 5% yearly gain for the S&P 500 would be a disappointment if that is all the index manages to hold, ahead of the Fed decision.",
+          "url": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model",
+          "summary": "InfoQ reports that Amazon has released Ergo, an open-weight agentic reasoning model. It is a 1.1T parameter mixture-of-experts model that outperforms other U.S. open-weight models on seven coding benchmarks and beats all open-weight models on four.",
+          "url": "https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast",
+          "summary": "OpenAI has built an autonomous performance engineering system that uses Codex agents to investigate and help resolve performance regressions across ChatGPT, InfoQ reports.",
+          "url": "https://www.infoq.com/news/2026/12/openai-performance-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+          "summary": "CNBC's sources say Nvidia chip sellers favor U.S. data center deals as China curbs hit. The AI infrastructure industry is racing to adjust to new U.S. rules on remote access to advanced computing.",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+          "source": "CNBC",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
+          "summary": "A New York Times analysis finds that dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment.",
+          "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+          "source": "The New York Times",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Texas has a plan to commercialize advanced nuclear",
+          "summary": "The Texas Advanced Nuclear Energy Office received applications requesting a total of $1.66 billion for advanced nuclear development, far beyond its initial $350 million grant funding, Utility Dive reports.",
+          "url": "https://www.utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569/",
+          "source": "Utility Dive"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+          "summary": "BleepingComputer reports that CISA ordered federal agencies on Monday to mitigate an actively exploited Exchange Server flaw, with a Thursday deadline.",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+          "source": "BleepingComputer",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+          "summary": "Fortra took the Cobalt Strike download server offline and revoked all license keys after what it called an AI-driven cybersecurity event, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+          "summary": "NHN Cloud confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers, according to BleepingComputer.",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+          "source": "BleepingComputer",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Australia Post discloses data breach affecting 5 million customers",
+          "summary": "Australia Post disclosed a data breach in which attackers stole data on 5 million customers and 335,000 current and former employees, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "U.S. energy utilities in crosshairs of Iran-linked hackers",
+          "summary": "Utility Dive reports that Palo Alto Networks says the CyberAv3ngers group is growing bolder and more destructive as it launches a new campaign targeting the energy sector.",
+          "url": "https://www.utilitydive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-utilities/876574/",
+          "source": "Utility Dive",
+          "tags": [
+            "PANW"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Deterministic Simulation Testing",
+          "summary": "Unmesh Joshi describes how deterministic simulation testing replaces real clocks, networks and storage with simulated components driven by a single-threaded loop, so partial failures can be reproduced and tested.",
+          "url": "https://martinfowler.com/articles/deterministic-simulation-testing.html",
+          "source": "Martin Fowler"
+        },
+        {
+          "headline": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
+          "summary": "OpenAI details ChatGPT Ads, which combines a custom LLM orchestrator, semantic retrieval and a separate auction service. The design separates advertising from response generation so answers can still be delivered if ad serving is unavailable or slow, InfoQ reports.",
+          "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+          "source": "InfoQ Architecture"
+        },
+        {
+          "headline": "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
+          "summary": "AWS has launched the API Portal in Amazon API Gateway, which builds an organization-wide inventory of APIs behind API Gateway, InfoQ reports.",
+          "url": "https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "JEP 546 Lets ZGC Size Its Own Heap in JDK 28, Behind an Opt-In Flag",
+          "summary": "JEP 546 adds opt-in adaptive heap sizing to ZGC in JDK 28, behind a flag, so the collector can size the heap itself, InfoQ reports.",
+          "url": "https://www.infoq.com/news/2026/12/jep-546-jdk-28/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Epic opens the door to third-party AI agents as competition over clinical workflows grows",
+          "summary": "Epic is expanding its AI interoperability strategy with bidirectional connectors that let outside AI agents access clinical data while Epic's own AI tools work across third-party applications, Fierce Healthcare reports.",
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
+          "source": "Fierce Healthcare",
+          "whyItMatters": "Opening an EHR to third-party agents makes access control and audit of agent actions a design problem for health systems."
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Blue Origin raises $10B in its first outside funding round, with Amazon among the investors",
+          "summary": "Blue Origin raised more than $10 billion in its first outside funding round, valuing Jeff Bezos' space company at more than $140 billion. Amazon, Nvidia and OpenAI invested, GeekWire reports.",
+          "url": "https://www.geekwire.com/2026/blue-origin-raises-10b-in-its-first-outside-funding-round-with-amazon-among-the-investors/",
+          "source": "GeekWire",
+          "tags": [
+            "AMZN",
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Is Amazon’s grocery business finally ripe? Same-day delivery reaches more than 3,000 cities",
+          "summary": "Amazon says same-day delivery of fresh groceries now reaches more than 3,000 U.S. cities and towns, up from 2,300 a year ago, GeekWire reports.",
+          "url": "https://www.geekwire.com/2026/is-amazons-grocery-business-finally-ripe-same-day-delivery-reaches-more-than-3000-cities/",
+          "source": "GeekWire",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "Amazon confirms it’s testing rolling delivery robots that climb stairs, after sightings in Austin",
+          "summary": "Amazon confirmed Monday that it is testing four-legged, wheeled robots that carry packages from delivery vans to doorsteps in Austin, GeekWire reports.",
+          "url": "https://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/",
+          "source": "GeekWire",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "From proteins to RNA: Nobel laureate David Baker’s UW institute expands its AI design toolkit",
+          "summary": "GeekWire reports that the University of Washington protein design lab led by Nobel laureate David Baker has made an advance in RNA design, building new AI tools.",
+          "url": "https://www.geekwire.com/2026/from-proteins-to-rna-nobel-laureate-david-bakers-uw-institute-expands-its-ai-design-toolkit/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
+          "summary": "Lawmakers in a state in eastern Germany elected a premier from the Alternative for Germany party, breaking a firewall against far-right parties that had held since the end of the Nazi era, The New York Times reports.",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "summary": "The BBC reports that the Pentagon is preparing to pull troops from Europe and halt Ukraine aid if the U.S. government shuts down, to pressure lawmakers to agree a budget by the 11 December deadline.",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "China’s Export Machine Roared On in November",
+          "summary": "Chinese exports jumped more than 30% from a year earlier in November, putting the country on track to surpass its $1.19 trillion trade surplus last year, The Wall Street Journal reports.",
+          "url": "https://www.wsj.com/economy/trade/chinas-export-machine-roared-on-in-november-8671a9b0?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "New Images of Attack Satellite Highlight China’s Rapid Space Advances",
+          "summary": "The New York Times reports that China used an attack satellite to intercept a ballistic missile, as Beijing catches up with the United States in space.",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "India-Canada trade deal talks may miss Modi visit deadline",
+          "summary": "PM Narendra Modi is set to visit Canada on December 11-12. Officials said negotiations on a trade deal are still under way and the deal will be signed once all issues have been sorted, The Hindu reports.",
+          "url": "https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "UPL scraps demerger plan after shareholder backlash, opts for simpler restructuring",
+          "summary": "The Hindu reports that UPL scrapped its demerger plan after shareholder backlash. Under the alternative, it will consolidate the holdings of private equity investor Upswing Trust in its India and international crop protection businesses at the listed parent.",
+          "url": "https://www.thehindu.com/business/upl-scraps-demerger-plan-after-shareholder-backlash-opts-for-simpler-restructuring/article71792024.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Sensex drops 71 points on profit taking in banking, pharma shares ahead of U.S. Fed decision",
+          "summary": "The Hindu reports that the Sensex dropped 71 points on profit taking in banking and pharma shares ahead of the U.S. Fed decision, while the Nifty closed higher at 25,935.35.",
+          "url": "https://www.thehindu.com/business/markets/sensex-drops-71-points-on-profit-taking-in-banking-pharma-shares-ahead-of-us-fed-decision/article71791097.ece",
+          "source": "The Hindu"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "How Anthropic builds software in 2026 with Katelyn Lesse",
+          "summary": "Katelyn Lesse explains how Anthropic rewrote Claude's API in Rust and how AI agents are changing engineering at the company, The Pragmatic Engineer reports.",
+          "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+          "source": "The Pragmatic Engineer",
+          "whyItMatters": "A first-hand account of agent-assisted engineering at a model lab is a useful benchmark for review and ownership practices."
+        },
+        {
+          "headline": "You’re measuring the wrong velocity",
+          "summary": "LeadDev argues that faster shipping is not the same as business value.",
+          "url": "https://leaddev.com/velocity/youre-measuring-the-wrong-velocity?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev",
+          "whyItMatters": "Teams adopting AI coding tools need a delivery metric tied to outcomes, or throughput gains will be misread."
+        },
+        {
+          "headline": "AI coding tools broke the engineering career ladder",
+          "summary": "LeadDev asks where senior engineers will come from after AI coding tools broke the engineering career ladder.",
+          "url": "https://leaddev.com/ai/ai-coding-tools-broke-the-engineering-career-ladder?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev",
+          "whyItMatters": "Architects who mentor will need new ways to build junior judgment when routine tasks are automated."
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Security",
+    "format": "postmortem",
+    "title": "When a build bot holds the release keys",
+    "body": "Two bot accounts at HashiCorp were compromised, and the attackers used them to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers. BleepingComputer reports that the likely loot was release-signing credentials, the keys that tell users a build is genuine.\n\nThe pattern matters more than the vendor. A CI bot account is a non-human identity with write access to repositories and workflow files. Nobody logs in as it, no one notices odd hours, and its token often outlives the person who created it. If an attacker obtains that token, they can edit a workflow so it prints or exfiltrates every secret the job can see. The malicious change then looks like routine automation.\n\nThe second lesson is where signing keys live. If the key is available to any workflow in the repository, then whoever can change a workflow can sign a release. Users downstream verify the signature and trust it, so the compromise spreads to everyone who updates.\n\nWhat to take into a design: first, treat bot accounts as insiders. Give each one the narrowest repository scope, a short-lived token and an owner who reviews its activity. Second, separate the right to edit workflows from the right to use secrets. Require review for any workflow change, and bind secrets to protected branches and named environments with approval. Third, keep signing keys out of general CI. Use a hardware-backed or keyless signing service that issues a signature only for a build from a reviewed commit, and log every signing event. Fourth, plan the rotation. If a signing key is exposed, you need to know every artifact it signed and be able to revoke it quickly.\n\nA useful drill: ask which of your bots could, today, publish a release, and who would notice if one did at 3 a.m.",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "Wearables do not improve health on their own, but they can help you notice daily patterns. Track a small number of metrics for what they show about your habits, and treat the rest cautiously.",
+      "url": "https://theconversation.com/i-study-wearables-here-are-the-health-metrics-i-track-and-the-ones-i-treat-cautiously-297133"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-09",
+      "note": "AVGO reports earnings, after the close."
+    },
+    {
+      "date": "2026-12-09",
+      "note": "Fed rate decision, with economic projections"
+    },
+    {
+      "date": "2026-12-10",
+      "note": "Consumer Price Index for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-14",
+      "note": "ORCL reports earnings, after the close."
+    },
+    {
+      "date": "2026-12-16",
+      "note": "Retail sales for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-17",
+      "note": "MU reports earnings, after the close."
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 60,
+    "fetchesFailed": [
+      "The Seattle Times",
+      "The Indian Express",
+      "BleepingComputer"
+    ],
+    "sectionsShort": [
+      "health-tech"
+    ],
+    "fullReads": 0
+  }
+}
