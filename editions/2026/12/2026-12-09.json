@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-09",
+  "kind": "weekday",
+  "generatedAt": "2026-12-09T18:30:00Z",
+  "frontPage": [
+    {
+      "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "summary": "CNBC reports that federal prosecutors in the Southern District of New York have charged a Chinese chief executive with conspiracy to divert Nvidia technology to China. It is the first known prosecution tied to the diversion of Nvidia's GPUs.",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "source": "CNBC",
+      "whyItMatters": "Export-control enforcement is now reaching individual executives, which raises the compliance bar for anyone reselling or hosting GPU capacity.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Nvidia Lays Out Internal Failures in Communications and Controls",
+      "summary": "In a corporate filing, Nvidia said it would miss the deadline for its quarterly report after identifying a series of \"material weaknesses\" inside the company, according to the New York Times.",
+      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+      "source": "The New York Times",
+      "whyItMatters": "Weak internal controls at the largest AI-chip supplier are a governance risk that customers and investors will watch through the delayed filing.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "summary": "Anthropic has updated its usage policy and added safeguards to stop its Claude models from developing new ways to break widely used cryptography. BleepingComputer links the move to concern over a reported weakness in elliptic curve cryptography.",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "source": "BleepingComputer",
+      "whyItMatters": "If elliptic-curve assumptions are in doubt, crypto-agility and post-quantum migration plans move from roadmap items to near-term work."
+    },
+    {
+      "headline": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+      "summary": "Britain's AI Security Institute found that a Chinese open-weight model that anyone can download performed as well as one of the most tightly controlled American systems in tests of hacking into simulated corporate networks, The Record reports.",
+      "url": "https://therecord.media/china-anthropic-mythos-kimi",
+      "source": "The Record",
+      "whyItMatters": "Offensive capability that ships as downloadable weights cannot be gated by a vendor's policy, so defenders have to assume it is available to attackers."
+    },
+    {
+      "headline": "What to Watch at the Federal Reserve’s December Meeting",
+      "summary": "The New York Times says the Federal Reserve is widely expected to raise interest rates again at its final meeting of the year.",
+      "url": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
+      "source": "The New York Times",
+      "whyItMatters": "Rate decisions set the discount rate for long-duration technology valuations, and the meeting lands one day before the November inflation report."
+    },
+    {
+      "headline": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "summary": "Microsoft released updates for more than 1,300 security holes, the second-largest Patch Tuesday ever, according to Krebs on Security. Microsoft also warned that attackers are exploiting a critical, still unpatched bug in Outlook Web Access to read or send email from Exchange Server mailboxes.",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "source": "Krebs on Security",
+      "whyItMatters": "An unpatched, exploited Exchange flaw means mitigation guidance, not a patch, is the control to apply to internet-facing mail servers today.",
+      "tags": [
+        "MSFT"
+      ]
+    },
+    {
+      "headline": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+      "summary": "The FBI's Cyber Division told CNBC that defenders need to act at machine speed, with a deputy assistant director saying that being able to defend that way is extremely important as AI speeds up attacks.",
+      "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+      "source": "CNBC",
+      "whyItMatters": "Detection and response that depend on a human reading a ticket fall behind attackers that automate; this argues for automated containment in cloud designs."
+    }
+  ],
+  "watchlist": {
+    "asOf": "Dec 8 close",
+    "movers": [
+      {
+        "ticker": "IMSR",
+        "reason": "No headline found.",
+        "changePct": -14.2
+      },
+      {
+        "ticker": "RBRK",
+        "reason": "No headline found.",
+        "changePct": 8.4
+      },
+      {
+        "ticker": "CRWD",
+        "reason": "A Barchart market wrap says indexes rebounded as software and cybersecurity stocks rallied; the move is sector-wide, and the headline names no company-specific cause.",
+        "url": "https://www.nasdaq.com/articles/stock-indexes-rebound-software-and-cybersecurity-stocks-rally",
+        "changePct": 4.8
+      },
+      {
+        "ticker": "MSFT",
+        "reason": "A Barchart market wrap says indexes rebounded as software and cybersecurity stocks rallied; the move is sector-wide, and the headline names no company-specific cause.",
+        "url": "https://www.nasdaq.com/articles/stock-indexes-rebound-software-and-cybersecurity-stocks-rally",
+        "changePct": 4.0
+      },
+      {
+        "ticker": "PLTR",
+        "reason": "A Barchart market wrap says indexes rebounded as software and cybersecurity stocks rallied; the move is sector-wide, and the headline names no company-specific cause.",
+        "url": "https://www.nasdaq.com/articles/stock-indexes-rebound-software-and-cybersecurity-stocks-rally",
+        "changePct": 3.9
+      },
+      {
+        "ticker": "NET",
+        "reason": "A Barchart market wrap says indexes rebounded as software and cybersecurity stocks rallied; the move is sector-wide, and the headline names no company-specific cause.",
+        "url": "https://www.nasdaq.com/articles/stock-indexes-rebound-software-and-cybersecurity-stocks-rally",
+        "changePct": 3.8
+      },
+      {
+        "ticker": "PANW",
+        "reason": "A Barchart market wrap says indexes rebounded as software and cybersecurity stocks rallied; the move is sector-wide, and the headline names no company-specific cause.",
+        "url": "https://www.nasdaq.com/articles/stock-indexes-rebound-software-and-cybersecurity-stocks-rally",
+        "changePct": 3.5
+      },
+      {
+        "ticker": "SMCI",
+        "reason": "RTTNews reports Super Micro responded to the DOJ's indictment and says it is not a target of the probe; the headline does not tie this to the move.",
+        "url": "https://www.nasdaq.com/articles/super-micro-responds-dojs-indictment-says-it-not-target-probe",
+        "changePct": -3.2
+      },
+      {
+        "ticker": "SOFI",
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/sofi-technologies-inc-sofi-outpaces-stock-market-gains-what-you-should-know",
+        "changePct": 3.1
+      },
+      {
+        "ticker": "OKLO",
+        "reason": "Zacks writes about Oklo's Zeno Power deals as a new growth avenue in space energy; the headline does not tie the deals to the move.",
+        "url": "https://www.nasdaq.com/articles/oklos-zeno-power-deals-open-new-growth-avenue-space-energy",
+        "changePct": 3.0
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "AVGO",
+        "date": "2026-12-09",
+        "note": "after the close"
+      },
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14",
+        "note": "after the close"
+      },
+      {
+        "ticker": "MU",
+        "date": "2026-12-17",
+        "note": "after the close"
+      }
+    ],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-09",
+        "event": "Fed rate decision, with economic projections",
+        "note": ""
+      },
+      {
+        "date": "2026-12-10",
+        "event": "Consumer Price Index for November (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-16",
+        "event": "Retail sales for November (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-23",
+        "event": "GDP for the third quarter, third estimate (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)",
+        "note": ""
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Fed's 'peak hawkishness' faces Trump's disapproval",
+          "summary": "CNBC reports that the White House is pressing Federal Reserve policymakers to avoid another interest rate hike, putting political pressure on what the headline calls the Fed's peak hawkishness.",
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-hawks-trump.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "The surprise loser of the Nvidia scandal could be Europe’s most valuable company",
+          "summary": "MarketWatch reports that the Dutch government has pushed back against Washington's MATCH Act, which is designed to pressure allies into aligning their export controls with those of the United States.",
+          "url": "https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "whyItMatters": "The outcome bears on how much of ASML's equipment business sits under U.S. rules.",
+          "tags": [
+            "ASML",
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "November home sales plunge nearly 15%, even as prices finally fall",
+          "summary": "Existing home sales dropped sharply in November, CNBC reports, as mortgage rates stayed elevated and supply stayed lower. Prices, however, finally started to fall.",
+          "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Has inflation peaked? This bond giant says yes.",
+          "summary": "MarketWatch says Pimco has made a contrarian call that inflation has peaked, and sets out what investors should weigh before accepting it.",
+          "url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+          "summary": "US spot bitcoin ETFs took in $418 million, the biggest daily inflow in over a month, with Fidelity's and BlackRock's funds leading, The Block reports.",
+          "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+          "source": "The Block"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+          "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions, CNBC reports. Samsung shares fell after the deal.",
+          "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+          "source": "CNBC",
+          "whyItMatters": "Cooling is becoming a capital-intensive part of AI capacity, as thermal limits increasingly set rack density."
+        },
+        {
+          "headline": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
+          "summary": "The Wall Street Journal reports that key measures show companies and developers shifting the bulk of their AI usage from American frontier labs' models to models from Chinese upstarts.",
+          "url": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b?mod=rss_Technology",
+          "source": "The Wall Street Journal",
+          "whyItMatters": "If price-sensitive workloads move to cheaper models, frontier labs lose volume where margins are most contested."
+        },
+        {
+          "headline": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+          "summary": "Google's Gemini \"minis\" agents work across Microsoft 365 and Slack, and Google will support models from OpenAI and Anthropic alongside its own, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+          "source": "CNBC",
+          "whyItMatters": "Cross-vendor agents make identity and permission boundaries between productivity suites a design problem rather than a vendor feature.",
+          "tags": [
+            "GOOGL",
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "Google signs multi-year deal with MIT to build and operate an on-premise fault tolerant quantum computer",
+          "summary": "Google has signed a multi-year deal with MIT to build and operate an on-premise fault-tolerant quantum computer, Data Center Dynamics reports. Financial terms were not disclosed.",
+          "url": "https://www.datacenterdynamics.com/en/news/google-signs-multi-year-deal-with-mit-to-build-and-operate-an-on-premise-fault-tolerant-quantum-computer/",
+          "source": "Data Center Dynamics",
+          "tags": [
+            "GOOGL"
+          ]
+        },
+        {
+          "headline": "TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",
+          "summary": "TerraFlow Energy has partnered with Dell, Nvidia, WWT and DG Matrix to pilot flow battery power and modular data center infrastructure for AI. Data Center Dynamics describes it as a test case for vanadium redox flow battery systems.",
+          "url": "https://www.datacenterdynamics.com/en/news/terraflow-energy-partners-with-dell-nvidia-wwt-and-dg-matrix-to-pilot-flow-battery-power-and-modular-data-center-infrastructure-for-ai/",
+          "source": "Data Center Dynamics",
+          "tags": [
+            "NVDA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "Ivanti warns of max-severity ITSM remote code execution flaw",
+          "summary": "Ivanti has patched a maximum-severity flaw in its IT Service Management platforms that can be exploited to gain remote code execution on unpatched systems, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+          "summary": "BleepingComputer reports that a critical flaw dubbed NemesIIS (CVE-2026-142748) in Microsoft's IIS web server and ASP.NET can be exploited with a single unauthenticated HTTP request, reaching applications from Exchange email to RD Web Access and Citrix remote access portals.",
+          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+          "source": "BleepingComputer",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+          "summary": "SAP's December security updates fix 24 vulnerabilities, including two maximum-severity issues in Commerce Cloud and the Kyma API Gateway, according to BleepingComputer.",
+          "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+          "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service, an open-source single sign-on system, and stole authentication secrets, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+          "source": "BleepingComputer",
+          "whyItMatters": "Single sign-on servers hold the keys to everything behind them, so their secrets need rotation plans that assume compromise."
+        },
+        {
+          "headline": "Risky Bulletin: Cobalt Strike revokes all licenses after hack",
+          "summary": "Risky Bulletin reports that Cobalt Strike has revoked all licenses after a hack. It also notes a breach of a State Department payment system and a hack of the world's largest reinsurer last week.",
+          "url": "https://news.risky.biz/risky-bulletin-cobalt-strike-revokes-all-licenses-after-hack/",
+          "source": "Risky Business"
+        },
+        {
+          "headline": "Hacks on water facilities more widespread than previously thought, new research finds",
+          "summary": "NPR reports that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two dozen countries, according to cybersecurity experts.",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
+          "source": "NPR"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "How Uber Tests Whether Agent Skills Improve Results",
+          "summary": "Uber Engineering has described how it tests whether an agent skill improves results: the same prompts run with and without the skill in an isolated environment, with a judge picking the better answer without knowing which run used the skill. Uber also tests versions with parts of the skill removed, InfoQ reports.",
+          "url": "https://www.infoq.com/news/2026/12/uber-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "whyItMatters": "Blind A/B evaluation of agent instructions gives teams evidence to prune prompts as models change."
+        },
+        {
+          "headline": "Cloudflare hikes R2 storage prices 23%, keeps egress free",
+          "summary": "Cloudflare is raising R2 storage prices 23% while keeping egress free, The Register reports. It blames hardware costs; new subscribers pay more from January and existing customers from March.",
+          "url": "https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545",
+          "source": "The Register",
+          "whyItMatters": "Storage price moves from an egress-free provider change the break-even point for multi-cloud data placement.",
+          "tags": [
+            "NET"
+          ]
+        },
+        {
+          "headline": "Presentation: Evolving Wise Architecture to Power a Global Account",
+          "summary": "Wise's Andrei Tognolo explains how the company moved from a monolith to a global account platform with 900+ microservices, covering decoupling of domain building blocks, modularization patterns and the trap of premature abstraction, per InfoQ.",
+          "url": "https://www.infoq.com/presentations/wise-microservices-architecture-evolution-modularity/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+          "summary": "Cloudflare RUM now integrates with its tag manager Zaraz, letting teams collect performance data with visitor consent, including in the European Economic Area, the UK and Switzerland. RUM excludes these regions by default on Free plans.",
+          "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+          "source": "Cloudflare Blog",
+          "tags": [
+            "NET"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Medical boards group calls for tighter oversight, accountability for autonomous clinical AI",
+          "summary": "The Federation of State Medical Boards is pushing for tighter oversight and accountability for AI tools that deliver medical services, such as diagnosing a condition or renewing a prescription, Fierce Healthcare reports.",
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/state-medical-boards-call-physician-level-standards-autonomous-clinical-ai",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
+          "summary": "The FDA is ramping up regulation of AI and has named its first deputy commissioner of technology to oversee those efforts, STAT reports.",
+          "url": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss",
+          "source": "STAT"
+        },
+        {
+          "headline": "AI scribes are coming to your hospital bedside, raising questions about privacy, accuracy and consent",
+          "summary": "The Conversation reports that AI scribes are arriving at hospital bedsides, where they capture many conversations as nurses and visitors cycle through a room, creating more chances for errors and raising privacy and consent questions.",
+          "url": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
+          "source": "The Conversation"
+        },
+        {
+          "headline": "STAT+: Oura joins ARPA-H’s heart failure AI moonshot",
+          "summary": "Smart ring maker Oura is the latest company to join a federal ARPA-H moonshot project to develop AI tools to treat heart failure patients, STAT reports.",
+          "url": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss",
+          "source": "STAT"
+        },
+        {
+          "headline": "Knowtex launches AI-powered clinical trials agent to auto-screen and match patients",
+          "summary": "Knowtex has launched an AI-powered clinical trials agent to auto-screen and match patients. Executives say it is the first AI solution for that task, according to Fierce Healthcare.",
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/knowtex-launches-ai-powered-clinical-trials-agent-auto-screen-and-match",
+          "source": "Fierce Healthcare"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Apple grabs the rest of Meta’s former Seattle campus in year’s biggest office deal, report says",
+          "summary": "Apple has subleased the second office building at Seattle's Arbor Blocks campus, CoStar News reported, calling it the city's biggest office deal this year. Apple now has both buildings that Meta once filled, a block from its main Seattle office.",
+          "url": "https://www.geekwire.com/2026/apple-grabs-the-rest-of-metas-former-seattle-campus-in-years-biggest-office-deal-report-says/",
+          "source": "GeekWire",
+          "tags": [
+            "AAPL",
+            "META"
+          ]
+        },
+        {
+          "headline": "Overland AI raises $360M to hit $1.5B valuation as it plans new factory for autonomous military vehicles",
+          "summary": "Seattle-based Overland AI, a UW spinout whose self-driving vehicles are used by the Army and Marine Corps, raised $360M at a $1.5B valuation and plans to more than double its output, GeekWire reports.",
+          "url": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Brex acquires Seattle AI startup Logic to build agents for finance teams",
+          "summary": "Brex has acquired Seattle AI startup Logic, whose CEO Steve Krenzel returns to Brex two years after leaving to start the company, which helps businesses put AI agents into production.",
+          "url": "https://www.geekwire.com/2026/brex-acquires-seattle-ai-startup-logic-to-build-agents-for-finance-teams/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Adobe acquires Madrona-incubated AI memory startup Liminary",
+          "summary": "Adobe has acquired Seattle startup Liminary, which spun out of Madrona Venture Labs two years ago and was founded by Sarah Andrabi, a former head of engineering for machine learning at Dropbox.",
+          "url": "https://www.geekwire.com/2026/seattle-memory-retrieval-startup-liminary-acquired-by-adobe/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+          "summary": "A Houthi attack on Kingdom Tower in Riyadh injured 13, officials said, the latest in a string of Houthi strikes on the Saudi capital. The militia says the strikes retaliate for Saudi attacks in Yemen, according to the New York Times.",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
+          "summary": "Gadi Eisenkot's agreement with an ultra-Orthodox party sets the stage for a parliamentary vote on Thursday on a coalition that would remove Netanyahu, the New York Times reports.",
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports",
+          "summary": "The Wall Street Journal reports that Europe is preparing a \"kill switch\": proposed rules that would let the EU swiftly impose tariffs and other trade barriers on Chinese imports.",
+          "url": "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "In far-right breakthrough, Germany’s AfD wins control of a regional government",
+          "summary": "The Washington Post reports that Ulrich Siegmund of the far-right Alternative for Germany party breached coordinated resistance from other parties to become premier of the state of Saxony-Anhalt.",
+          "url": "https://www.washingtonpost.com/world/2026/12/08/far-right-breakthrough-germanys-afd-wins-control-regional-government/",
+          "source": "The Washington Post"
+        },
+        {
+          "headline": "China, Spies and A.I.",
+          "summary": "The New York Times reports that the C.I.A. is reportedly furnishing U.S. companies with classified intelligence on Chinese A.I. rivals amid a race to dominate the technology.",
+          "url": "https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of U.S. Fed decision",
+          "summary": "The Sensex rose 105.51 points, or 0.13%, to close at 84,512.45, and the Nifty gained 28 points, or 0.11%, to settle at 25,963.35, as investors waited for the U.S. Fed decision, The Hindu reports.",
+          "url": "https://www.thehindu.com/business/markets/sensex-gains-105-points-nifty-ends-above-25950-amid-caution-ahead-of-us-fed-decision/article71795542.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "RBI eyes durable liquidity tools as core surplus seen narrowing to ₹2 trillion",
+          "summary": "The Hindu reports that the Reserve Bank of India is looking at durable liquidity tools as core surplus is seen narrowing to ₹2 trillion. Government spending ahead of the Union Budget could provide some relief.",
+          "url": "https://www.thehindu.com/business/Economy/rbi-eyes-durable-liquidity-tools-as-core-surplus-seen-narrowing-to-2-trillion/article71795758.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Union Cabinet approves Sagarmala 2.0 with ₹8,872.85 crore outlay",
+          "summary": "The Union Cabinet approved Sagarmala 2.0 with an outlay of ₹8,872.85 crore, for a period of ten years covering FY 2026-27 to FY 2035-36, The Hindu reports.",
+          "url": "https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Mindgrove Targets Commercial Chip Shipments By March 2027",
+          "summary": "Chennai-based fabless semiconductor startup Mindgrove Technologies expects to begin commercial shipments of its chips in the January-March quarter of 2027, Inc42 reports.",
+          "url": "https://inc42.com/buzz/mindgrove-targets-commercial-chip-shipments-by-march-2027/",
+          "source": "Inc42"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Engineering has an agent ownership problem",
+          "summary": "LeadDev reports that 59% of organizations have suffered the same agent incident twice, and argues engineering has an agent ownership problem.",
+          "url": "https://leaddev.com/ai/engineering-has-an-agent-ownership-problem?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev",
+          "whyItMatters": "Repeat incidents suggest agents need a named owner and a postmortem path, like any other production service."
+        },
+        {
+          "headline": "One engineer, 50 agents: Inside AWS’s Kiro team",
+          "summary": "LeadDev looks inside AWS's Kiro team, where one engineer works with 50 agents, to show how engineering work shifts in the agentic AI era.",
+          "url": "https://leaddev.com/ai/one-engineer-50-agents-inside-awss-kiro-team?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev",
+          "tags": [
+            "AMZN"
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "AI and agents",
+    "format": "explainer",
+    "title": "One door for many tools: running an MCP gateway",
+    "body": "A gateway is the oldest answer to a problem that agents have made urgent: many callers, many backends, and no single place to say who may do what. InfoQ reports that PayPal built an enterprise Model Context Protocol gateway connecting nearly 200 servers and 3,318 tools, and that it centralizes connectivity, identity, authorization and discovery while preserving caller permissions. The design choices behind that sentence are worth borrowing.\n\nStart with identity. Without a gateway, every MCP server authenticates clients its own way, and an agent ends up holding a pile of long-lived credentials. A gateway terminates the client's identity once, then forwards the request on behalf of that caller. \"Preserving caller permissions\" is the key phrase: the agent acts with the rights of the person or service that invoked it, not with a broad service account. This keeps the confused-deputy problem small, because a tool call can never do more than the human behind it could.\n\nNext, authorization. Putting policy at the gateway gives one place to log, one place to revoke, and one place to answer an auditor's question about which agent called which tool. The cost is that the gateway becomes critical infrastructure. It needs the same availability design as any shared control plane: redundancy, tight latency budgets, and a plan for what agents do when it is unreachable. Failing open defeats the purpose; failing closed stops work. Decide deliberately.\n\nDiscovery is the less obvious benefit. With thousands of tools, listing every definition to a model wastes context and degrades tool choice. The article describes semantic search that reduces the tool definitions exposed to the model, so the agent sees only the handful relevant to the task. One-click installation for clients lowers the pull toward bypassing the gateway.\n\nWhat to take into a design: treat the gateway as an identity and policy boundary first and a convenience layer second; keep tool metadata versioned and owned; measure call volume per tool so dead tools can be retired; and test the failure path before an incident does.",
+    "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  },
+  "liveWell": {
+    "eating": {
+      "tip": "Fiber is not one thing: different types affect health in different ways, so pick fiber sources by the goal you care about rather than chasing a single total.",
+      "url": "https://peterattiamd.com/dietary-fibers-impact-on-health/"
+    },
+    "health": {
+      "tip": "Health trackers do not make anyone healthier on their own, but they can help you notice the daily patterns behind a healthy routine; use them to spot trends, not to chase single readings.",
+      "url": "https://theconversation.com/i-study-wearables-here-are-the-health-metrics-i-track-and-the-ones-i-treat-cautiously-297133"
+    },
+    "productivity": {
+      "tip": "If your attention is spread thin, cut commitments so that the few you keep get real care, rather than giving everything a thin layer of effort.",
+      "url": "https://zenhabits.net/less-more/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-09",
+      "note": "AVGO reports earnings after the close"
+    },
+    {
+      "date": "2026-12-09",
+      "note": "Fed rate decision, with economic projections"
+    },
+    {
+      "date": "2026-12-10",
+      "note": "Consumer Price Index for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-14",
+      "note": "ORCL reports earnings after the close"
+    },
+    {
+      "date": "2026-12-16",
+      "note": "Retail sales for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-17",
+      "note": "MU reports earnings after the close"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "GDP for the third quarter, third estimate (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 60,
+    "fetchesFailed": [
+      "The Seattle Times",
+      "The Indian Express",
+      "Import AI",
+      "InfoQ"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
