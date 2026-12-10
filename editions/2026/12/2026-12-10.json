@@ -1,0 +1,590 @@
+{
+  "date": "2026-12-10",
+  "kind": "weekday",
+  "generatedAt": "2026-12-10T15:26:53Z",
+  "frontPage": [
+    {
+      "headline": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates",
+      "summary": "The New York Times reports that Fed officials sent a decisive message on Wednesday that they are serious about taming inflation. Officials also maintained that they can do so without harming the labor market.",
+      "url": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
+      "source": "The New York Times",
+      "whyItMatters": "A hawkish Fed keeps long-duration tech valuations and cloud capital budgets under rate pressure."
+    },
+    {
+      "headline": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "summary": "CNBC reports that Nvidia's delayed quarterly filing says the SEC, DOJ and Commerce are investigating matters related to Megaspeed and others. A person familiar with the matter told CNBC the finance team worked overnight to meet the filing deadline.",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "source": "CNBC",
+      "whyItMatters": "Export-control and governance risk at the main GPU supplier is now a documented item in its filings, which matters for anyone planning AI capacity around it.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient",
+      "summary": "The Register reports that Broadcom CEO Hock Tan argued on the Q4 earnings call that AI model makers increasingly can't afford general-purpose GPUs. His thesis is that custom silicon pays for itself because GPUs sometimes perform useless operations on some AI workloads.",
+      "url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
+      "source": "The Register",
+      "whyItMatters": "This is a vendor's argument, but it points to accelerator diversity as a design assumption for future AI clusters.",
+      "tags": [
+        "AVGO",
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup",
+      "summary": "The Wall Street Journal reports that Nscale, a U.K. company backed by Nvidia, paused work on a large West Virginia data-center project for Anthropic because of a financing holdup. It earlier called off a planned software startup acquisition.",
+      "url": "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c?mod=rss_Technology",
+      "source": "The Wall Street Journal",
+      "whyItMatters": "Financing, not chips or power, is the constraint behind this pause, a reminder that AI campus timelines depend on capital markets.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "summary": "BleepingComputer reports that IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after finding that attackers gained unauthorized access to the environment. The company is still investigating a breach it disclosed earlier this week.",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "source": "BleepingComputer",
+      "whyItMatters": "Infrastructure-as-code control planes hold cloud credentials and state, so a breach of one is a supply-chain event for every downstream account."
+    },
+    {
+      "headline": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
+      "summary": "The New York Times reports that Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security. The headline describes it as igniting a race to protect the internet.",
+      "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+      "source": "The New York Times",
+      "whyItMatters": "Details are thin in the excerpt, but the framing suggests security teams should expect a faster pace of vulnerability findings."
+    },
+    {
+      "headline": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "summary": "CNBC reports that a former Supermicro sales director has sued the company and CEO Charles Liang. He alleges he was fired after flagging a possible export violation involving Nvidia chips.",
+      "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "source": "CNBC",
+      "whyItMatters": "Allegations only, but they land alongside Nvidia's own disclosed investigations and add to export-compliance scrutiny of the server supply chain.",
+      "tags": [
+        "SMCI",
+        "NVDA"
+      ]
+    }
+  ],
+  "watchlist": {
+    "asOf": "Dec 9 close",
+    "movers": [
+      {
+        "ticker": "MARA",
+        "changePct": 16.6,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "IMSR",
+        "changePct": 15.7,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "MU",
+        "changePct": 11.1,
+        "reason": "Sector-wide: a Barchart market-wrap headline says chipmakers rallied. It does not name Micron or say which session.",
+        "url": "https://www.nasdaq.com/articles/stocks-recover-chipmakers-rally-and-bond-yields-fall"
+      },
+      {
+        "ticker": "RBRK",
+        "changePct": -8.5,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "HOOD",
+        "changePct": 7.2,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "NET",
+        "changePct": -7.0,
+        "reason": "Market-wide: a Barchart headline says stocks slipped on the unanimous Fed rate hike. No Cloudflare-specific headline ties to the move.",
+        "url": "https://www.nasdaq.com/articles/stocks-slip-unanimous-fed-rate-hike"
+      },
+      {
+        "ticker": "SMCI",
+        "changePct": 6.8,
+        "reason": "A headline says Super Micro responded to the DOJ's indictment and says it is not a target of the probe. The headline does not tie this to the stock move.",
+        "url": "https://www.nasdaq.com/articles/super-micro-responds-dojs-indictment-says-it-not-target-probe"
+      },
+      {
+        "ticker": "DRAM",
+        "changePct": 5.7,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "WDC",
+        "changePct": 5.6,
+        "reason": "Sector-wide: a Barchart market-wrap headline says chipmakers rallied. It does not name Western Digital or say which session.",
+        "url": "https://www.nasdaq.com/articles/stocks-recover-chipmakers-rally-and-bond-yields-fall"
+      },
+      {
+        "ticker": "PATH",
+        "changePct": -5.4,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "VST",
+        "changePct": 4.6,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "AMD",
+        "changePct": 4.5,
+        "reason": "Sector-wide: a Barchart market-wrap headline says chipmakers rallied. It does not name AMD or say which session.",
+        "url": "https://www.nasdaq.com/articles/stocks-recover-chipmakers-rally-and-bond-yields-fall"
+      },
+      {
+        "ticker": "ONDS",
+        "changePct": 4.3,
+        "reason": "A headline says Ondas completed its acquisition of Aran Defense Ltd. The headline does not tie the deal to the stock move.",
+        "url": "https://www.nasdaq.com/articles/ondas-inc-completed-acquisition-aran-defense-ltd"
+      },
+      {
+        "ticker": "TSLA",
+        "changePct": -4.3,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "CRWD",
+        "changePct": -4.2,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "MSFT",
+        "changePct": -4.0,
+        "reason": "No headline found."
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14",
+        "note": "after the close"
+      },
+      {
+        "ticker": "MU",
+        "date": "2026-12-17",
+        "note": "after the close"
+      }
+    ],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-10",
+        "event": "Consumer Price Index for November (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-16",
+        "event": "Retail sales for November (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-23",
+        "event": "GDP for the third quarter, third estimate (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-24",
+        "event": "U.S. stock markets close early, at 1:00 p.m. ET",
+        "note": ""
+      }
+    ],
+    "earningsDeepDive": {
+      "ticker": "AVGO",
+      "results": "Broadcom reported EPS of 3.6 against a consensus forecast of 3.45, a surprise of 4.35%, for the quarter ended Oct 2026. MarketWatch cites 245% growth in AI-chip revenue for the latest quarter.",
+      "guidance": "MarketWatch's headline says the chip maker projects a doubling of revenue; the excerpt describes the forecast as upbeat.",
+      "quotes": [],
+      "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
+    }
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+          "summary": "CNBC reports that U.S. consumer prices dipped in November, with the annual rate still at 3.7%.",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+          "source": "CNBC",
+          "whyItMatters": "Inflation that stays elevated keeps the Fed's hawkish stance in play, which weighs on growth-stock multiples."
+        },
+        {
+          "headline": "Dollar Rises to 21-Month High on Rate-Rise Prospects",
+          "summary": "The Wall Street Journal reports the dollar rose to a 21-month high against a basket of currencies. The move is supported by the prospect of the Federal Reserve delivering further interest-rate hikes.",
+          "url": "https://www.wsj.com/finance/currencies/too-early-to-bet-against-the-dollar-a585c677?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "The Fed Is Set to Finalize Bank Capital Rules Over Rare Dissent",
+          "summary": "The Wall Street Journal reports the Fed is set to finalize bank capital rules over rare dissent. Three Democratic-appointed governors questioned a rule that will let banks hold billions of dollars less in capital.",
+          "url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "TSMC’s November sales jump as AI chip demand stays strong",
+          "summary": "CNBC reports that TSMC's November sales jumped as global demand for AI chips remains strong.",
+          "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+          "source": "CNBC",
+          "whyItMatters": "Monthly TSMC sales are a timely read on AI accelerator demand upstream of the data-center buildout."
+        },
+        {
+          "headline": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+          "summary": "CNBC reports that the Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
+          "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
+          "summary": "The Register reports that the UK AI Security Institute says Moonshot AI's Kimi K3.1 Pro now performs comparably to Anthropic's Claude Mythos 5. The Register notes the open-weight model is also much cheaper to run.",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
+          "source": "The Register",
+          "whyItMatters": "If open-weight models match restricted ones on cyber capability, access controls on frontier models are a weaker defense than assumed."
+        },
+        {
+          "headline": "Panmnesia taps One Stop Systems to offer relief from RAMpocalypse with network-attached memory",
+          "summary": "The Register reports that South Korean startup Panmnesia has tapped One Stop Systems to build appliances that pool DDR memory across a network. The pitch is relief for enterprises and data-center operators facing the memory shortage the paper calls the RAMpocalypse.",
+          "url": "https://www.theregister.com/systems/2026/12/10/panmnesia-taps-one-stop-systems-to-offer-relief-from-rampocalypse-with-network-attached-memory/5315726",
+          "source": "The Register",
+          "whyItMatters": "Memory pooling is one of the few architectural levers when DRAM supply is tight.",
+          "tags": [
+            "MU"
+          ]
+        },
+        {
+          "headline": "Ofgem: UK data center queue totals 75.8GW, with only 1.7GW under construction",
+          "summary": "Data Center Dynamics reports that Ofgem says the UK data-center connection queue totals 75.8GW, with only 1.7GW under construction. The largest concentration of transmission connection dates is in 2037.",
+          "url": "https://www.datacenterdynamics.com/en/news/ofgem-uk-data-center-queue-totals-758gw-with-only-17gw-under-construction/",
+          "source": "Data Center Dynamics",
+          "whyItMatters": "Grid connection timelines, not demand, are setting the pace of data-center build-outs in Britain."
+        },
+        {
+          "headline": "The Everything Store Now Sells Annapurna Silicon",
+          "summary": "SemiAnalysis publishes its AWS re:Invent 2026 wrap, covering Trainium3SR, Trainium4 and Graviton5, and argues Amazon is entering the low-latency inference arena with its own Annapurna silicon.",
+          "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+          "source": "SemiAnalysis",
+          "whyItMatters": "Amazon selling its own accelerator silicon widens the options for cloud inference capacity.",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "OpenAI: Average ChatGPT query consumes 2.9 watt-hours of electricity and 0.91 milliliters of water",
+          "summary": "Data Center Dynamics reports OpenAI's figure that an average ChatGPT query consumes 2.9 watt-hours of electricity and 0.91 milliliters of water. The numbers do not include training.",
+          "url": "https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/",
+          "source": "Data Center Dynamics"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+          "summary": "BleepingComputer reports that Cisco warned customers to patch an actively exploited AsyncOS zero-day in Secure Email Gateways that lets attackers gain root-level command execution.",
+          "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+          "summary": "BleepingComputer reports that threat actors began exploiting a critical ASP.NET vulnerability, dubbed NemesIIS, in widespread attacks hours after Microsoft released patches on Tuesday.",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+          "source": "BleepingComputer",
+          "whyItMatters": "The gap between patch release and mass exploitation is now measured in hours."
+        },
+        {
+          "headline": "Bare metal host Latitude.sh breach led to customer server hacks",
+          "summary": "BleepingComputer reports that cloud infrastructure provider Latitude.sh was hit by a cyberattack that disrupted its management platform and virtual machines, and that the breach led to customer server hacks.",
+          "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says",
+          "summary": "The New York Times reports that Representative Jamie Raskin says the ShinyHunters hack of the FBI compromised data of at least 100,000 people. Raskin accused the bureau of extreme negligence with its cybersecurity.",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "German police dismantle Chaos ransomware network, four arrested in Ukraine",
+          "summary": "The Record reports that Ukrainian cyber police arrested four suspected members of the Chaos ransomware gang in an international operation. German police also took down the group's infrastructure.",
+          "url": "https://therecord.media/germany-ransomware-blacksuit-chaos",
+          "source": "The Record"
+        },
+        {
+          "headline": "Nestlé confirms cyberattack impacting customer, partner data",
+          "summary": "BleepingComputer reports that Nestlé confirmed attackers breached its systems and accessed information belonging to employees, consumers and business partners.",
+          "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+          "source": "BleepingComputer"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Introducing Cloud Workload Security: A policy check before cloud changes",
+          "summary": "Cloudflare introduces Cloud Workload Security, which blocks risky AWS, Google Cloud and Cloudflare API calls before they take effect. The company contrasts it with tools that find misconfigurations after they are live.",
+          "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+          "source": "Cloudflare Blog",
+          "whyItMatters": "Moving the policy check ahead of the change is the same shift-left idea as admission control, applied to cloud APIs.",
+          "tags": [
+            "NET"
+          ]
+        },
+        {
+          "headline": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers",
+          "summary": "InfoQ reports that PayPal built an enterprise MCP gateway connecting nearly 200 servers and 3,318 tools. It centralizes connectivity, identity, authorization and discovery while preserving caller permissions.",
+          "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "whyItMatters": "A gateway that keeps the caller's own permissions is a workable pattern for agent tool access."
+        },
+        {
+          "headline": "How Uber Tests Whether Agent Skills Improve Results",
+          "summary": "InfoQ reports that Uber tests whether an agent skill helps by running the same prompts with and without it in an isolated environment, with a judge picking the better answer blind to which run used the skill.",
+          "url": "https://www.infoq.com/news/2026/12/uber-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Cloudflare Lets Websites Expose a Search Endpoint for AI Agents",
+          "summary": "InfoQ reports that Cloudflare introduced Search for Agents, a toggle that indexes a website and serves a /.well-known/search endpoint on the site's own domain so AI agents can query content instead of crawling.",
+          "url": "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "tags": [
+            "NET"
+          ]
+        },
+        {
+          "headline": "Blue Collar Security in the Quantum Age",
+          "summary": "Fly.io writes about post-quantum readiness, noting that users have pointed to a scanner that grades sites on it and that its own score started at an F.",
+          "url": "https://fly.io/blog/post-quantum-blue-collar-security/",
+          "source": "Fly.io Blog"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Morning Headlines 12/10/26",
+          "summary": "HIStalk reports that Congress proposes $4.1 billion for the VA's EHR Modernization program in its proposed fiscal 2027 appropriations bill, provided certain oversight provisions are met.",
+          "url": "https://histalk2.com/2026/12/09/morning-headlines-12-10-26/",
+          "source": "HIStalk"
+        },
+        {
+          "headline": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
+          "summary": "STAT reports that officials are wrestling with overlapping health AI regulations, and includes a conversation with the FDA's new technology chief.",
+          "url": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
+          "source": "STAT"
+        },
+        {
+          "headline": "Lawmakers race to avert shutdown as House, Senate diverge on healthcare funding",
+          "summary": "Fierce Healthcare reports that House and Senate lawmakers unveiled competing stopgap funding bills that differ on Medicare payments, prior authorization reform and price transparency.",
+          "url": "https://www.fiercehealthcare.com/regulatory/how-proposed-senate-house-propose-stopgap-bills-differ-healthcare-funding",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "Ascertain lands $24M to scale agentic AI for healthcare administrative work",
+          "summary": "Fierce Healthcare reports that Ascertain raised $24 million to expand its agentic AI platform for healthcare administrative work such as prior authorizations, referrals and eligibility verification.",
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work",
+          "source": "Fierce Healthcare"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Apps for an audience of one (or a few): Playful bets AI will make ‘homemade software’ mainstream",
+          "summary": "GeekWire reports that Playful, a startup from Mike Harrington and Darrin Massena, lets people make their own apps by describing what they want. The pair worked together at Microsoft and on Picnik.",
+          "url": "https://www.geekwire.com/2026/apps-for-an-audience-of-one-or-a-few-playful-bets-ai-will-make-homemade-software-mainstream/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "AI House to cover visa legal costs upfront so immigrant founders can quit their jobs and launch",
+          "summary": "GeekWire reports that AI House, the Seattle incubator, will advance $50,000 of a $1 million investment so immigrant founders can pay for visa applications before leaving their jobs. The firm absorbs the loss if the visa fails.",
+          "url": "https://www.geekwire.com/2026/ai-house-to-cover-visa-legal-costs-upfront-so-immigrant-founders-can-quit-their-jobs-and-launch/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "WTIA picks 21 startups from record applicant pool for 15th Founder Cohort Accelerator",
+          "summary": "GeekWire reports that the Washington Technology Industry Association chose 21 startups from a record 139 applications for its free, no-equity accelerator, which runs through a March 30 Demo Day.",
+          "url": "https://www.geekwire.com/2026/wtia-picks-21-startups-from-record-applicant-pool-for-15th-founder-cohort-accelerator/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "German AI business intelligence firm that tracks brand reputation opens Seattle office",
+          "summary": "GeekWire reports that German AI business-intelligence firm AITASTIC, whose clients include Volkswagen, Lufthansa and the Gates Foundation, opened a Seattle office.",
+          "url": "https://www.geekwire.com/2026/german-company-that-tracks-what-ai-chatbots-say-about-brands-opens-seattle-office/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Live Updates: Israel’s Parliament to Vote on New Government That Would Oust Netanyahu",
+          "summary": "The New York Times reports that Israel's parliament is to vote on a new government that would oust Netanyahu. Opposition leader Gadi Eisenkot signed a coalition deal on Wednesday.",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+          "summary": "NPR reports that Putin boasted at his year-end news conference that Russia has far more battlefield nuclear weapons than NATO and that his forces are gaining in Ukraine. NPR adds the conflict is taking a growing toll on the Russian economy.",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+          "source": "NPR"
+        },
+        {
+          "headline": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+          "summary": "The New York Times reports that the House voted to ban sales of Chinese cars in the U.S. The bill now moves to the Senate, and critics warn it could hinder American automakers' ability to compete internationally.",
+          "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
+          "summary": "The Wall Street Journal reports that a Chinese tech executive, Lydia Zhang, spent a week in Silicon Valley in late November exploring whether Chinese firms could access Nvidia chips in America to skirt export controls.",
+          "url": "https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404?mod=rss_Technology",
+          "source": "The Wall Street Journal",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+          "summary": "The New York Times reports that drone strikes in the Black Sea imperil civilian ships and test NATO. At least 40 civilians have been killed as the war increasingly spills into European waters.",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Fed’s hawkish stance rattles markets; Sensex sheds 673 points, Nifty IT tumbles 2%",
+          "summary": "The Hindu reports the Sensex shed 673 points and the Nifty IT index tumbled 2% as the Fed's hawkish stance rattled markets.",
+          "url": "https://www.thehindu.com/business/markets/feds-hawkish-stance-rattles-markets-sensex-sheds-673-points-nifty-it-tumbles-2/article71799715.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "RBI asks banks to put boards in charge of AI adoption, tighten cyber safeguards",
+          "summary": "Mint reports that the RBI asked banks to put boards in charge of AI adoption and tighten cyber safeguards, recommending a framework covering AI governance, risk management, customer protection and third-party dependencies.",
+          "url": "https://www.livemint.com/news/rbi-asks-banks-to-put-boards-in-charge-of-ai-adoption-tighten-cyber-safeguards-11796901245037.html",
+          "source": "Mint"
+        },
+        {
+          "headline": "Three million professionals employed by 2,500 GCCs in India: Report",
+          "summary": "The Hindu reports that 2,500 global capability centres in India employ three million professionals, according to a report. Bengaluru alone has 959,000 GCC professionals.",
+          "url": "https://www.thehindu.com/news/cities/bangalore/three-million-professionals-employed-by-2500-gccs-in-india-report/article71798900.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "LNG supplies from Qatar trickle in, 3 cargoes expected in December, says BPCL official",
+          "summary": "Mint reports that Qatar's LNG supplies to India have resumed intermittently after months of disruption, with up to 3 cargoes expected in December.",
+          "url": "https://www.livemint.com/news/lng-supplies-from-qatar-trickle-in-3-cargoes-expected-in-december-says-bpcl-official-11796908844981.html",
+          "source": "Mint"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Approaching security as risks accelerate.",
+          "summary": "Will Larson of Irrational Exuberance argues that the rate of security findings will keep accelerating over the next several years and that every engineering organization needs a strategy for it.",
+          "url": "https://lethain.com/security-strategy/",
+          "source": "Irrational Exuberance"
+        },
+        {
+          "headline": "Engineering has an agent ownership problem",
+          "summary": "LeadDev reports that 59% of organizations have suffered the same agent incident twice, and argues engineering has an agent ownership problem.",
+          "url": "https://leaddev.com/ai/engineering-has-an-agent-ownership-problem?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "AI coding tools broke the engineering career ladder",
+          "summary": "LeadDev asks where senior engineers will come from if AI coding tools have broken the engineering career ladder.",
+          "url": "https://leaddev.com/ai/ai-coding-tools-broke-the-engineering-career-ladder?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "You’re measuring the wrong velocity",
+          "summary": "LeadDev argues that faster shipping is not the same as business value, and that teams are measuring the wrong velocity.",
+          "url": "https://leaddev.com/velocity/youre-measuring-the-wrong-velocity?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "System design",
+    "format": "explainer",
+    "title": "Ask for capacity before you admit the work",
+    "body": "A batch scheduler and an autoscaler are two control loops that each own half of a decision. The scheduler decides when work may start. The autoscaler decides whether machines exist. When they do not talk to each other, the scheduler can say yes to work that has nowhere to run.\n\nThat is the gap the Kubernetes project describes between Kueue and Karpenter. Kueue admits batch and AI/ML jobs; Karpenter adds nodes as demand grows. Until now Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask for capacity and wait until it was ready. Kueue v0.21 adds an alpha CapacityBuffer admission check that closes the gap: Kueue asks the autoscaler for capacity first, and the job is admitted only once that capacity is reported ready.\n\nConsider a team that submits a 64-GPU training job to a cluster that is currently idle. Without the check, the job is admitted at once, its pods go pending, and the quota it consumed sits locked while nodes boot, or never arrive. Other teams' jobs that could have run are held back by a reservation that is doing nothing. With the check, admission waits, quota is held only when machines are really coming, and a capacity failure surfaces at the gate instead of as a pile of pending pods.\n\nThe design lesson is general. Do not let a component grant a claim on a resource that a different component must supply. Make admission a two-step protocol: request, then confirm. Treat the confirmation as part of the admission decision, with its own timeout and failure path.\n\nQuestions to bring to your own design review. Which of our loops hand out entitlements before the underlying resource exists? What releases a reservation when the supply side fails? Is the wait visible in metrics as its own state, separate from running and failed?\n\nA caveat: this is an alpha feature, and the source page could not be opened in this run, so the details above come from the post's summary. Read the Kubernetes blog before relying on specifics.",
+    "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "Strength training can improve flexibility, so desk workers who stretch alone can add resistance exercises through a full range of motion.",
+      "url": "https://www.nytimes.com/2026/12/10/well/move/strength-training-improves-flexibility.html"
+    },
+    "productivity": {
+      "tip": "If you feel spread too thin, pick the few things you most care about and give those your attention, rather than trying to care about everything.",
+      "url": "https://zenhabits.net/less-more/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-10",
+      "note": "Consumer Price Index for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-14",
+      "note": "ORCL reports earnings after the close"
+    },
+    {
+      "date": "2026-12-16",
+      "note": "Retail sales for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-17",
+      "note": "MU reports earnings after the close"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "GDP for the third quarter, third estimate (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "U.S. stock markets close early, at 1:00 p.m. ET"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 62,
+    "fetchesFailed": [
+      "The Chip Letter",
+      "The Seattle Times",
+      "The Indian Express",
+      "Cloudflare Blog",
+      "Kubernetes Blog"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
