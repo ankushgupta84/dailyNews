@@ -1,0 +1,599 @@
+{
+  "date": "2026-12-11",
+  "kind": "weekday",
+  "generatedAt": "2026-12-11T15:28:37Z",
+  "frontPage": [
+    {
+      "headline": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "summary": "Jensen Huang told US lawmakers he will overhaul how Nvidia sells chips, but his testimony angered members of Congress. It came days after he admitted the firm's AI chips were smuggled into China.",
+      "whyItMatters": "Export-control and compliance pressure on Nvidia feeds directly into how and where data-center GPUs can be bought.",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
+      "summary": "Global stocks fell in a tech sell-off and oil dropped to multi-month lows. CNBC says the AI trade and a hawkish Fed are keeping investors on edge.",
+      "whyItMatters": "Rate fears and AI-funding doubts hit the same names that carry data-center build-outs.",
+      "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
+      "source": "CNBC"
+    },
+    {
+      "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+      "summary": "Nvidia-backed Nscale, which signed $100 billion in AI deals, has paused construction at its flagship West Virginia AI campus while it looks for financing.",
+      "whyItMatters": "Stalled projects are a concrete sign that capacity announcements depend on financing, not only on chip supply.",
+      "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+      "source": "CNBC",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "summary": "Microsoft released emergency out-of-band updates for a critical Internet Information Services vulnerability that attackers had already exploited as a zero-day.",
+      "whyItMatters": "Internet-facing Windows servers running IIS need the out-of-band patch ahead of the normal cycle.",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "tags": [
+        "MSFT"
+      ]
+    },
+    {
+      "headline": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "summary": "GitHub said in an update published Thursday that attackers breached approximately 4,300 internal repositories in a May 2026 incident.",
+      "whyItMatters": "A breach of source repositories at a code host raises the stakes for any pipeline that trusts it.",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "source": "BleepingComputer"
+    },
+    {
+      "headline": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails and AI Red Team that have been exploited in zero-day attacks.",
+      "whyItMatters": "Flaws in tools sold to secure AI systems show that guardrail layers are themselves attack surface.",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "source": "BleepingComputer"
+    },
+    {
+      "headline": "Israeli Lawmakers Vote to Oust Netanyahu From Power",
+      "summary": "Israeli lawmakers voted to remove Benjamin Netanyahu, and former general Gadi Eisenkot became prime minister of a diverse new government.",
+      "whyItMatters": "Leadership change in Israel is feeding into oil prices and the outlook for the regional conflict.",
+      "url": "https://www.wsj.com/world/middle-east/israeli-lawmakers-vote-to-oust-netanyahu-from-power-aead8732?mod=rss_worldnews",
+      "source": "The Wall Street Journal"
+    }
+  ],
+  "watchlist": {
+    "asOf": "Dec 10 close",
+    "movers": [
+      {
+        "ticker": "IMSR",
+        "changePct": -13.6,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "APLD",
+        "changePct": -10.8,
+        "reason": "Sector-wide: a Barchart market wrap says stocks settled sharply lower on AI funding concerns and Fed tightening fears; no company-specific cause is given.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-ai-funding-concerns-and-fed-tightening-fears"
+      },
+      {
+        "ticker": "MARA",
+        "changePct": -8.0,
+        "reason": "Sector-wide: a Barchart market wrap says stocks settled sharply lower on AI funding concerns and Fed tightening fears; no company-specific cause is given.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-ai-funding-concerns-and-fed-tightening-fears"
+      },
+      {
+        "ticker": "AMD",
+        "changePct": -6.9,
+        "reason": "Sector-wide: a Barchart market wrap says stocks settled sharply lower on AI funding concerns and Fed tightening fears; no company-specific cause is given.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-ai-funding-concerns-and-fed-tightening-fears"
+      },
+      {
+        "ticker": "HOOD",
+        "changePct": -6.9,
+        "reason": "Sector-wide: a Barchart market wrap says stocks settled sharply lower on AI funding concerns and Fed tightening fears; no company-specific cause is given.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-ai-funding-concerns-and-fed-tightening-fears"
+      },
+      {
+        "ticker": "IONQ",
+        "changePct": -6.7,
+        "reason": "A Motley Fool headline refers to a 27% plunge for IonQ stock but does not tie it to yesterday's move.",
+        "url": "https://www.nasdaq.com/articles/after-plummeting-27-ionq-stock-buy-heading-2027"
+      },
+      {
+        "ticker": "OKLO",
+        "changePct": -6.6,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "SMCI",
+        "changePct": -6.3,
+        "reason": "Zacks says Super Micro fell more steeply than the broader market; the headline names no cause.",
+        "url": "https://www.nasdaq.com/articles/super-micro-computer-smci-falls-more-steeply-broader-market-what-investors-need-know-0"
+      },
+      {
+        "ticker": "DRAM",
+        "changePct": -5.8,
+        "reason": "A Motley Fool headline says the Roundhill Memory ETF just had its longest losing streak this year.",
+        "url": "https://www.nasdaq.com/articles/roundhill-memory-etf-just-had-its-longest-losing-streak-year-heres-1-move-im-making-right"
+      },
+      {
+        "ticker": "WDC",
+        "changePct": -5.8,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "INFQ",
+        "changePct": -5.6,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "NVDA",
+        "changePct": -5.5,
+        "reason": "Sector-wide: a Barchart market wrap says stocks settled sharply lower on AI funding concerns and Fed tightening fears; no company-specific cause is given.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-ai-funding-concerns-and-fed-tightening-fears"
+      },
+      {
+        "ticker": "NET",
+        "changePct": -5.4,
+        "reason": "MarketBeat reports Cloudflare's CFO dismissed breach rumors; the headline does not tie this to the move.",
+        "url": "https://www.nasdaq.com/articles/cloudflare-cfo-dismisses-breach-rumors-highlights-openai-project-and-developer-growth"
+      },
+      {
+        "ticker": "SOFI",
+        "changePct": -5.1,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/sofi-technologies-inc-sofi-attracting-investor-attention-here-what-you-should-know-0"
+      },
+      {
+        "ticker": "PATH",
+        "changePct": -4.9,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "ASML",
+        "changePct": -4.8,
+        "reason": "Zacks says ASML registered a bigger fall than the market; the headline names no cause.",
+        "url": "https://www.nasdaq.com/articles/asml-asml-registers-bigger-fall-market-important-facts-note"
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14",
+        "note": "after the close"
+      },
+      {
+        "ticker": "MU",
+        "date": "2026-12-17",
+        "note": "after the close"
+      }
+    ],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-16",
+        "event": "Retail sales for November (8:30 a.m. ET)",
+        "note": "Watch consumer spending."
+      },
+      {
+        "date": "2026-12-23",
+        "event": "GDP for the third quarter, third estimate (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-24",
+        "event": "U.S. stock markets close early, at 1:00 p.m. ET",
+        "note": ""
+      },
+      {
+        "date": "2026-12-25",
+        "event": "U.S. stock markets closed for Christmas",
+        "note": ""
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+          "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of de-escalation in the Iran conflict.",
+          "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Inside Texas’ AI data center boom: 286 projects and zero customers",
+          "summary": "MarketWatch reports that the majority of data centers reviewed by the operator of the Texas power grid have not secured any customers; the headline counts 286 projects.",
+          "url": "https://www.marketwatch.com/story/inside-texas-ai-data-center-boom-286-projects-and-zero-customers-ecbc7855?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "The AI Boom Hits a Wall of Rising Rates, Stalled Projects and Debt Fears",
+          "summary": "The Wall Street Journal says the AI boom is running into rising rates, stalled projects and debt fears.",
+          "url": "https://www.wsj.com/tech/ai/the-ai-boom-hits-a-wall-of-rising-rates-stalled-projects-and-debt-fears-04279b51?mod=rss_Technology",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "IBM Offers Investors a Business Case for Quantum Computing",
+          "summary": "IBM says it sees at least $30 billion in annual revenue potential from quantum computing within a decade, according to the Wall Street Journal.",
+          "url": "https://www.wsj.com/cio-journal/ibm-offers-investors-a-business-case-for-quantum-computing-6202f9ee?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+          "summary": "The FDIC board approved a final rule implementing the GENIUS Act for payment stablecoins. It requires 1:1 reserve backing and a two-day redemption window.",
+          "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+          "source": "The Block"
+        },
+        {
+          "headline": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+          "summary": "Nasdaq and Cboe are advancing issuer-led tokenization plans for stocks and ETFs, with Nasdaq targeting a Q2 2027 venue launch.",
+          "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Server industry revenue nearly doubles as AI sucks the life out of everything else",
+          "summary": "Server industry revenue reached $227.6 billion in the third quarter of 2026, up 97.3 percent from a year earlier and the highest quarterly total on record, according to IDC as reported by The Register.",
+          "url": "https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095",
+          "source": "The Register"
+        },
+        {
+          "headline": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+          "summary": "Cloudflare open-sourced Infire, an inference engine written in Rust with disaggregated prefill over RDMA. It reports up to 44% faster prefill than SGLang on Kimi K2.7 Code.",
+          "whyItMatters": "A reference implementation of disaggregated prefill is useful reading for anyone sizing inference clusters.",
+          "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+          "source": "Cloudflare Blog",
+          "tags": [
+            "NET"
+          ]
+        },
+        {
+          "headline": "I Squared-backed LCI reaches FID on 400MW Google-linked gas and CCS plant in Illinois",
+          "summary": "I Squared-backed LCI reached a final investment decision on a 400MW gas plant with carbon capture in Illinois, linked to a power purchase agreement with Google.",
+          "url": "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Global colocation revenues surpass $20bn in Q3 2026",
+          "summary": "Global colocation revenues passed $20bn in the third quarter of 2026, an 18 percent increase from a year earlier.",
+          "url": "https://www.datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Study Offers Estimates on When Linked Quantum Processors Could Match a Single Machine",
+          "summary": "IonQ researchers estimate that 19 linked trapped-ion processors could complete certain quantum simulations as fast as a single processor of the same design. The modeled system had 418 logical qubits at 97.6% fidelity.",
+          "url": "https://thequantuminsider.com/2026/12/11/study-offers-estimates-on-when-linked-quantum-processors-could-match-a-single-machine/",
+          "source": "The Quantum Insider",
+          "tags": [
+            "IONQ"
+          ]
+        },
+        {
+          "headline": "AI models often skew searches by guessing, then finding online sources that match their guesses",
+          "summary": "The Register reports that AI models often start a search with a guess and then look for web sources that match it, which can bias results for questions that must be derived rather than retrieved.",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
+          "source": "The Register"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+          "summary": "An exposed ransomware staging server revealed that a threat actor had compromised 238 Fortinet FortiGate firewalls across 27 countries to steal credentials.",
+          "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+          "summary": "Palo Alto Networks warned that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS firewall software.",
+          "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+          "source": "BleepingComputer",
+          "tags": [
+            "PANW"
+          ]
+        },
+        {
+          "headline": "Unpatched critical vulnerabilities in orjson",
+          "summary": "Trail of Bits found critical vulnerabilities in the orjson Python library and could not get the maintainer to release a patch. Simon Willison advises removing it or moving to a fork if it parses untrusted JSON.",
+          "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+          "source": "Simon Willison"
+        },
+        {
+          "headline": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+          "summary": "The FBI told Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, and that the total will likely be significantly higher.",
+          "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+          "summary": "CNBC reports that border cybersecurity shortcomings appeared to let a hacker access passport scans, biometric data and travel records of dozens of high-profile people.",
+          "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
+          "summary": "The Czech Republic suspended government services, including passports, identity cards and driver's licenses, after a cyberattack on its Interior Ministry.",
+          "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+          "source": "The Record"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+          "summary": "Cloudflare will stop offering its 1.1.1.1 public DNS resolver to users in Belgium on January 2, 2027, following a court order, and says it has serious concerns about the effect on the open Internet.",
+          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+          "source": "Cloudflare Blog",
+          "tags": [
+            "NET"
+          ]
+        },
+        {
+          "headline": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
+          "summary": "LinkedIn described its self-managed Kubernetes platform across more than 500,000 bare-metal servers, including a maintenance protocol that coordinates node disruption with application availability.",
+          "url": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "What we learned from scaling Git to 40 million repos in 3 months",
+          "summary": "Cloudflare Artifacts is generally available and on the free tier, and the company shares what it learned scaling the service to more than 40 million repos.",
+          "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+          "source": "Cloudflare Blog",
+          "tags": [
+            "NET"
+          ]
+        },
+        {
+          "headline": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
+          "summary": "Anthropic's post argues that agent harnesses should drop structure built for older Claude models, since frontier models can now check their work and handle longer tasks.",
+          "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
+          "summary": "FINOS CALM treats architecture as versioned JSON validated by JSON Schema and Spectral rules, so coding agents can check changes against organizational patterns. Limitations include authoring effort and experimental tooling.",
+          "url": "https://www.infoq.com/articles/architecture-as-code-finos-calm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Presentation: Not Just I/O: Using Async/Await for Computational Scheduling",
+          "summary": "Orson Peters explains how Polars applies async/await to compute-heavy work by separating CPU and I/O into two executors with custom user-space scheduling.",
+          "url": "https://www.infoq.com/presentations/async-rust-polars/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "News 12/11/26",
+          "summary": "Congress passed a spending bill that includes $4.1 billion in FY2027 funding for the VA's EHR modernization program, with 25% held back until July 1, 2027 pending a VA submission.",
+          "url": "https://histalk2.com/2026/12/10/news-12-11-26/",
+          "source": "HIStalk"
+        },
+        {
+          "headline": "AI health insurer Antidote Health banks $200M funding round, hits $1.2B valuation",
+          "summary": "AI health insurer Antidote Health raised a $200M round at a $1.2B valuation; it covers individuals in Arizona and Ohio and plans to expand into Georgia and Texas for plan year 2027.",
+          "url": "https://www.fiercehealthcare.com/finance/health-insurer-antidote-health-banks-200m-funding-round-hits-12b-valuation",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "Medscape expands clinical AI to help doctors navigate conflicting evidence",
+          "summary": "Medscape added a clinical AI capability called Gray Areas to help physicians navigate conflicting evidence and uncertain treatment decisions.",
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/medscape-expands-clinical-ai-help-doctors-navigate-conflicting-evidence",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "Individual market enrollment down 21% as of September: KFF",
+          "summary": "KFF reports that individual market enrollment fell 21% from September 2025 to September 2026.",
+          "url": "https://www.fiercehealthcare.com/payers/individual-market-enrollment-down-21-september-kff",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "Humana forecasts 2027 earnings above estimates, targets double-digit growth after 2028",
+          "summary": "Humana forecast 2027 adjusted earnings of at least $20 per share, above Wall Street estimates, and targets at least $42 for 2028.",
+          "url": "https://www.fiercehealthcare.com/payers/humana-expects-2027-earnings-top-estimates-projects-growth-2028-and-beyond",
+          "source": "Fierce Healthcare"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Washington is flying blind on data center water and power use, state report finds",
+          "summary": "A state report finds Washington cannot say how much water its data centers use and can only estimate electricity use, which it expects to approach 10% of the state's total by 2030. Lawmakers are weighing new rules and even a moratorium.",
+          "url": "https://www.geekwire.com/2026/washington-is-flying-blind-on-data-center-water-and-power-use-state-report-finds/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "On the home turf of AWS and Azure, HP pitches a way around runaway AI cloud bills",
+          "summary": "At its Amplify partner conference in Seattle, HP pitched agentic PCs that run AI agents locally as a way to cut cloud AI bills; the first, the EliteBook X G3i, is due in March 2027.",
+          "url": "https://www.geekwire.com/2026/on-the-home-turf-of-aws-and-azure-hp-pitches-a-way-around-runaway-ai-cloud-bills/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Mission accomplished: Portal Space Systems’ Starburst-1 space vehicle executes first orbital maneuver",
+          "summary": "Seattle-area startup Portal Space Systems said its Starburst-1 vehicle executed its first orbital maneuver, ahead of a more ambitious Supernova satellite mission planned for 2028.",
+          "url": "https://www.geekwire.com/2026/mission-accomplished-portal-space-systems-starburst-1-space-vehicle-executes-first-orbital-maneuver/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+          "summary": "A car bomb in central Kyiv killed three senior Ukrainian military figures, including Brig Gen Serhiy Sirchenko, the highest-ranking Ukrainian soldier killed in 12 years.",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "U.S. Embassy in Ukraine closes temporarily after major missile attack on Kyiv",
+          "summary": "The U.S. Embassy in Ukraine closed temporarily after Zelensky said Moscow fired 16 ballistic missiles at Kyiv and Dnipro in under an hour. The embassy was not struck.",
+          "url": "https://www.washingtonpost.com/world/2026/12/11/us-embassy-closes-temporarily-after-major-missile-attack-kyiv/",
+          "source": "The Washington Post"
+        },
+        {
+          "headline": "Trump Calls China’s Xi Jinping as Friction Emerges Ahead of Meeting Next Week",
+          "summary": "The Wall Street Journal reports that Trump called Xi Jinping as friction emerges ahead of a meeting next week.",
+          "url": "https://www.wsj.com/world/china/trump-calls-chinas-xi-jinping-as-friction-emerges-ahead-of-meeting-week-e45796f4?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Chip export control bills in peril as House fails to advance defense authorization measure",
+          "summary": "Bills to block AI chip sales from Nvidia and AMD to China are stuck as the House failed to advance the defense authorization measure.",
+          "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+          "source": "CNBC",
+          "tags": [
+            "NVDA",
+            "AMD"
+          ]
+        },
+        {
+          "headline": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
+          "summary": "Prime Minister Anthony Albanese said he would raise concerns with AI leaders at the G20 next week after a wave of attacks; authorities say cyberattacks hit Australia every six minutes.",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Head of Nuclear Watchdog Calls War With Iran a ‘Waste of Time’",
+          "summary": "IAEA chief Rafael Grossi said a 2025 attack set back Iran's nuclear program, but the months of war since have not.",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Sensex jumps 765 points, Nifty reclaims 25,900 on lower crude oil prices; auto, bank stocks rally",
+          "summary": "The Sensex closed up 765.42 points, or 0.91%, at 84,605.19 and the Nifty reclaimed 25,900 on lower crude oil prices.",
+          "url": "https://www.thehindu.com/business/markets/sensex-jumps-765-points-nifty-reclaims-25900-on-lower-crude-oil-prices-auto-bank-stocks-rally/article71804104.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "US raises minimum salary benchmarks for H-1B workers: Check how much Indians may need to earn per month in rupees",
+          "summary": "The US raised minimum wage benchmarks for H-1B and certain other visa holders; the revised levels range from around ₹7.53 lakh to ₹13.52 lakh per month by job level and take effect on 9 February, 2027.",
+          "url": "https://www.livemint.com/news/us-news/us-raises-minimum-salary-benchmarks-for-h-1b-workers-check-how-much-indians-may-need-to-earn-per-month-in-rupees-11796996349226.html",
+          "source": "Mint"
+        },
+        {
+          "headline": "Why are multinationals selling their India GCCs to IT service companies? | Explained",
+          "summary": "The Hindu explains why multinationals including Olam, Guardian Life and Best Buy are transferring captive technology operations in India to IT services providers.",
+          "url": "https://www.thehindu.com/business/why-are-multinationals-selling-their-india-gccs-to-it-service-companies-explained/article71803702.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Govt proposes mandatory pre-export inspection of non-basmati rice",
+          "summary": "A draft order notified Friday would require non-basmati rice exporters to obtain an inspection certificate; shipments that fail would be barred from export.",
+          "url": "https://www.livemint.com/news/mandatory-pre-export-inspection-of-non-basmati-rice-11796997746681.html",
+          "source": "Mint"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+          "summary": "The Pragmatic Engineer reports that open models threaten the business models of leading closed AI companies, which are now lobbying for tough regulation.",
+          "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+          "source": "The Pragmatic Engineer"
+        },
+        {
+          "headline": "Building a bare-metal cloud provider with 48 people: Railway",
+          "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely and gives engineers room to work with AI.",
+          "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+          "source": "The Pragmatic Engineer"
+        },
+        {
+          "headline": "What’s a “software factory” anyway?",
+          "summary": "The Pragmatic Engineer looks at the term 'software factory', noting that nobody is building fully autonomous factories and that the idea was tried decades ago.",
+          "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+          "source": "The Pragmatic Engineer"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Leadership",
+    "format": "explainer",
+    "title": "Where the bottleneck moves when agents write the code",
+    "body": "Will Larson reports shipping 115 pull requests to production in the week of November 9, and 170 merged in his best seven-day stretch. Of those 170, 17 were nuanced, UX-centric changes written on a harness running on his laptop; the other 153 came from an internal cloud harness at Imprint. (The full post could not be opened for this edition, so this note rests on its opening passage.)\n\nThe number is less interesting than the split. Two kinds of work flowed through two different harnesses: delicate changes stayed with a person at a keyboard, and routine ones ran in the cloud. That is a leadership decision about where human judgment is spent, not a tooling detail.\n\nTake three points into your own organisation. First, throughput of changes is cheap to raise once agents write them; review, verification and release are where the cost moves. A leader who celebrates PR counts without watching those stages is measuring the wrong end of the pipeline. Second, classify work before automating it. A short written rule for which changes may go through the unattended path, and which need a person, makes the boundary reviewable and keeps arguments about it out of individual pull requests. Third, name an owner for each path. When a cloud harness writes most of the code, someone must answer for its failures, its permissions and its cost, in the same way a team answers for a service.\n\nA practical exercise: take last month's merged changes and sort them by how much judgment each needed. If most needed little, the pipeline around them, not the authors, is your constraint, and that is where a technical leader's attention pays back. If many needed a lot, resist the pressure to push them through the fast path just because it exists.",
+    "url": "https://lethain.com/passing-100-prs-in-a-week/"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "Lifting weights can improve flexibility as well as strength, so adding strength sessions is a reasonable alternative to relying on stretching alone.",
+      "url": "https://www.nytimes.com/2026/12/10/well/move/strength-training-improves-flexibility.html"
+    },
+    "eating": {
+      "tip": "Different types of fiber affect health in different ways, so decide which type to prioritise for your goal instead of counting total grams alone.",
+      "url": "https://peterattiamd.com/dietary-fibers-impact-on-health/"
+    },
+    "productivity": {
+      "tip": "If you feel spread too thin, cut the number of things you commit to so that the ones you keep get real attention.",
+      "url": "https://zenhabits.net/less-more/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-14",
+      "note": "ORCL reports after the close"
+    },
+    {
+      "date": "2026-12-16",
+      "note": "Retail sales for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-17",
+      "note": "MU reports after the close"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "GDP for the third quarter, third estimate (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "U.S. stock markets close early, at 1:00 p.m. ET"
+    },
+    {
+      "date": "2026-12-25",
+      "note": "U.S. stock markets closed for Christmas"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 59,
+    "fetchesFailed": [
+      "The Seattle Times",
+      "The Indian Express",
+      "lethain.com"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
