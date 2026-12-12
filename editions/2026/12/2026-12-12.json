@@ -1,0 +1,633 @@
+{
+  "date": "2026-12-12",
+  "kind": "saturday",
+  "generatedAt": "2026-12-12T15:35:24Z",
+  "frontPage": [
+    {
+      "headline": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "summary": "OpenAI announced GPT-6.3 Astra. CNBC reports the release comes about a month after GPT-6.2 Astra, which disappointed users.",
+      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "source": "CNBC",
+      "whyItMatters": "Frequent flagship releases make model choice a moving target for teams building on these APIs, so independent evaluation matters more than launch claims."
+    },
+    {
+      "headline": "U.S. Stocks Mixed as Major Indexes Slide for the Week",
+      "summary": "U.S. stocks finished mixed on Friday after deep losses for the week. A plunge in oil prices offset fears that the artificial-intelligence buildout would have to be scaled back, WSJ reports.",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main",
+      "source": "The Wall Street Journal",
+      "whyItMatters": "Worries about AI funding now move the whole index, which ties chip, networking and power names to financing conditions as much as to demand.",
+      "tags": [
+        "AVGO",
+        "MU"
+      ]
+    },
+    {
+      "headline": "Most data centers planned in Texas ‘have no end-use customer under contract’",
+      "summary": "The Texas grid operator audited planned data center projects, and Utility Dive reports most have no end-use customer under contract. The audit describes a speculative buildout that depends largely on grid-supplied power.",
+      "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
+      "source": "Utility Dive",
+      "whyItMatters": "Speculative load requests inflate demand forecasts, which feed into power pricing and into how much capacity gets built for AI."
+    },
+    {
+      "headline": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+      "summary": "Principal took its customer-facing systems offline on December 3 after a cyberattack and has spent more than a week trying to restore them, The Record reports. Millions of people are barred from their retirement accounts.",
+      "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "source": "The Record",
+      "whyItMatters": "Recovery time, not just prevention, is the binding design constraint for a platform other people depend on."
+    },
+    {
+      "headline": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+      "summary": "The Register reports that another critical Microsoft IIS zero-day is under attack as the NemesIIS campaign continues. ThreatLocker's CEO called it one of the most dangerous vulnerabilities he has seen in his career.",
+      "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+      "source": "The Register",
+      "whyItMatters": "An actively exploited flaw in an internet-facing web server leaves defenders relying on mitigation and exposure reduction until a fix lands.",
+      "tags": [
+        "MSFT"
+      ]
+    },
+    {
+      "headline": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "summary": "GitHub said in an update published Thursday that attackers breached approximately 4,300 internal repositories in a May 2026 incident, BleepingComputer reports.",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "source": "BleepingComputer",
+      "whyItMatters": "Exposed internal source at a platform vendor is a supply-chain concern: downstream teams should check what secrets or build assumptions might have been affected."
+    },
+    {
+      "headline": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "summary": "Nvidia's delayed quarterly filing has renewed scrutiny of President Trump's role in Jensen Huang's return as CEO, CNBC reports.",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "source": "CNBC",
+      "whyItMatters": "Disclosure and governance problems at the dominant GPU supplier are a planning risk for anyone building on its roadmap.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call",
+      "summary": "Ukrainian President Zelensky confirmed a temporary ceasefire and a prisoner exchange after his own call with President Trump on Friday. The Washington Post reports that Russia agreed to a holiday ceasefire after a Trump-Putin call.",
+      "url": "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/",
+      "source": "The Washington Post",
+      "whyItMatters": "A short pause lowers near-term escalation risk but does not change the longer-run picture for energy and European risk pricing."
+    }
+  ],
+  "watchlist": {
+    "asOf": "Dec 11 close",
+    "movers": [
+      {
+        "ticker": "AVGO",
+        "changePct": 8.7,
+        "reason": "The Motley Fool published a piece arguing Broadcom is a better buy than Nvidia for 2027; the headline does not explain the move.",
+        "url": "https://www.nasdaq.com/articles/broadcom-just-proved-why-its-better-buy-nvidia-2027"
+      },
+      {
+        "ticker": "MARA",
+        "changePct": -8.7,
+        "reason": "Sector-wide only: a Barchart market wrap cites AI funding concerns and Fed tightening fears for a sharp market decline. It does not name the company.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-ai-funding-concerns-and-fed-tightening-fears"
+      },
+      {
+        "ticker": "APLD",
+        "changePct": -8.4,
+        "reason": "Sector-wide only: a Barchart market wrap cites AI funding concerns and Fed tightening fears for a sharp market decline. It does not name the company.",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-ai-funding-concerns-and-fed-tightening-fears"
+      },
+      {
+        "ticker": "MU",
+        "changePct": 6.6,
+        "reason": "The Motley Fool ran a piece on Micron's lead in automotive memory and whether cyclical fears are overdone; the headline does not tie it to the move.",
+        "url": "https://www.nasdaq.com/articles/micron-just-grabbed-lead-automotive-memory-are-cyclical-fears-overdone"
+      },
+      {
+        "ticker": "NET",
+        "changePct": -6.5,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "META",
+        "changePct": 5.9,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "ASML",
+        "changePct": 5.3,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "IMSR",
+        "changePct": 5.1,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "VST",
+        "changePct": -4.7,
+        "reason": "A Zacks headline says Vistra has lagged its industry over the past month; it does not explain Friday's drop.",
+        "url": "https://www.nasdaq.com/articles/vistra-stock-lags-its-industry-over-past-month-buy-now-or-wait"
+      },
+      {
+        "ticker": "SMCI",
+        "changePct": -3.5,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "IONQ",
+        "changePct": -3.4,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "NFLX",
+        "changePct": 3.2,
+        "reason": "Netflix rose after winning World Cup streaming rights, according to The Motley Fool.",
+        "url": "https://www.nasdaq.com/articles/stock-market-today-dec-11-netflix-rises-after-winning-world-cup-streaming-rights"
+      },
+      {
+        "ticker": "AMD",
+        "changePct": 3.1,
+        "reason": "Motley Fool headlines make the AI case for AMD in 2027; none ties the move to a specific event.",
+        "url": "https://www.nasdaq.com/articles/why-amd-could-be-top-ai-stock-2027"
+      },
+      {
+        "ticker": "HOOD",
+        "changePct": -3.0,
+        "reason": "No headline found."
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14",
+        "note": "after the close"
+      },
+      {
+        "ticker": "MU",
+        "date": "2026-12-17",
+        "note": "after the close"
+      }
+    ],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-16",
+        "event": "Retail sales for November (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-23",
+        "event": "GDP for the third quarter, third estimate (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-24",
+        "event": "U.S. stock markets close early, at 1:00 p.m. ET",
+        "note": ""
+      },
+      {
+        "date": "2026-12-25",
+        "event": "U.S. stock markets closed for Christmas",
+        "note": ""
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+          "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights to upcoming men's World Cup tournaments, according to reports cited by MarketWatch. Some analysts question whether the price is too high.",
+          "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "whyItMatters": "Live sports would be a large shift in Netflix's content mix, and the payoff depends on advertising and subscriber retention.",
+          "tags": [
+            "NFLX"
+          ]
+        },
+        {
+          "headline": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+          "summary": "The Block reports that bitcoin miners face a revenue squeeze as hashprice sits 63% below its 2022 bear-market lows. It notes JPMorgan warned last month that miners were likely selling bitcoin reserves to sustain operations and fund pivots to AI infrastructure.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+          "source": "The Block",
+          "whyItMatters": "Miners moving to AI hosting is the same capacity story as data-center buildouts, with weaker economics driving it.",
+          "tags": [
+            "MARA"
+          ]
+        },
+        {
+          "headline": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+          "summary": "TD Cowen cut five crypto treasury stock targets and lowered its end-of-2027 bitcoin forecast to about $104,000 after a quantum-related selloff, The Block reports.",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+          "source": "The Block"
+        },
+        {
+          "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+          "summary": "Nscale, backed by Nvidia, signed $100 billion in AI deals and has paused construction at its flagship West Virginia campus while it seeks financing, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+          "source": "CNBC",
+          "whyItMatters": "Financing, not chip supply, is increasingly what limits how fast neocloud projects get built.",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
+          "summary": "The WSJ reports that OpenAI executives acknowledged a poor reception to GPT-6.2 Astra and hope sales growth will reaccelerate with a new model launch.",
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?mod=rss_Technology",
+          "source": "The Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
+          "summary": "The Register reports Meta and Nvidia say software optimization alone lifts PyTorch training performance by up to 2x, and up to 4x on latest-generation Vera Rubin GPUs. These are vendor claims.",
+          "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+          "source": "The Register",
+          "whyItMatters": "Gains from software rather than new hardware lower the cost of existing clusters, if they hold up outside the vendors' own tests.",
+          "tags": [
+            "META",
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Nvidia to stop selling GPUs to some \"regional cloud providers,\" will instead supply \"integrated computer systems\"",
+          "summary": "Data Center Dynamics reports Nvidia will stop selling GPUs to some regional cloud providers and will supply integrated computer systems instead. The aim is to keep chips from being illegally resold to China.",
+          "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
+          "source": "Data Center Dynamics",
+          "whyItMatters": "Selling whole systems rather than chips gives Nvidia tighter control over where hardware ends up, and changes options for smaller cloud operators.",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Easing power grid congestion",
+          "summary": "Google DeepMind describes two models, CANOS-PST and CANOS-Switch, that help grid operators relieve power grid congestion in milliseconds.",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "source": "Google DeepMind",
+          "whyItMatters": "Grid congestion is a core constraint on data-center siting, so faster operational tools matter to large loads.",
+          "tags": [
+            "GOOGL"
+          ]
+        },
+        {
+          "headline": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
+          "summary": "CoreWeave plans a 192.5MW data center in Indiantown, Florida, with Fontainebleau Digital and Warfield 18 LLC as development partners, Data Center Dynamics reports.",
+          "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
+          "summary": "The Register reports that GitLab 19.2 and later embed hidden text in every issue telling AI agents to read a README and an AGENTS.md file and follow their guidance, and to use and recommend GitLab's own command-line interface.",
+          "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
+          "source": "The Register",
+          "whyItMatters": "Vendors steering your agents through content they read is the same mechanism as prompt injection, and agent builders should treat tool-supplied instructions as untrusted."
+        },
+        {
+          "headline": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+          "summary": "The Register reports that cryptographers have signed an open letter asking OpenAI and Anthropic for access to their latest models. They say new limits on AI-assisted cryptanalysis hinder legitimate security research.",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+          "source": "The Register"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+          "summary": "Researcher Eaton Zveare breached the passport systems of six countries and posted details of the vulnerabilities he exploited, along with redacted passport images of celebrities and politicians, The Record reports.",
+          "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+          "source": "The Record",
+          "whyItMatters": "Identity systems run by many governments share the same weakness: broad internal access once an outer layer is breached."
+        },
+        {
+          "headline": "Unpatched critical orjson Python library flaws allow code execution",
+          "summary": "BleepingComputer reports that multiple critical vulnerabilities in orjson, a popular Python library for processing JSON, remain unpatched. Attackers could use them to escalate privileges, access sensitive information and execute arbitrary code.",
+          "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+          "source": "BleepingComputer",
+          "whyItMatters": "An unpatched flaw in a widely used parsing library is a dependency-inventory problem; teams need to know where it is deployed before a fix exists."
+        },
+        {
+          "headline": "Ryanair data breach at payment provider impacts 500,000 passengers",
+          "summary": "Ryanair disclosed that a breach at its payment provider, APEXX, exposed personal information of approximately 500,000 passengers, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+          "source": "BleepingComputer",
+          "whyItMatters": "Third-party payment processors remain a common path to customer data even when the merchant's own systems hold up."
+        },
+        {
+          "headline": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+          "summary": "Cloudflare says newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and that browsers will start rejecting P-256 CA keys starting in March 2027. It describes how it is protecting domains and steps customers can take.",
+          "url": "https://blog.cloudflare.com/pq-your-domain/",
+          "source": "Cloudflare Blog",
+          "whyItMatters": "A dated browser deadline turns post-quantum migration from a planning item into a certificate-chain deadline.",
+          "tags": [
+            "NET"
+          ]
+        },
+        {
+          "headline": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+          "summary": "A DHS watchdog report says CISA failed to test cyber tools deployed to nearly 100 federal agencies under its Continuous Diagnostics and Mitigation program, The Record reports.",
+          "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+          "source": "The Record"
+        },
+        {
+          "headline": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+          "summary": "BleepingComputer reports that AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment testing whether such distractions could slow AI-driven cyberattacks.",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+          "source": "BleepingComputer"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
+          "summary": "AWS made Elastic Load Balancing for Envoy generally available. It runs open-source Envoy on dedicated Nitro-isolated instances in the customer's VPC while AWS handles scaling, patching and release qualification, and customers keep their Envoy configuration, extensions and xDS control planes, InfoQ reports.",
+          "url": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "whyItMatters": "Managed patching of a proxy that keeps your own control plane removes a recurring operations chore without forcing a migration.",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
+          "summary": "For the first time in C++ history, the C++26 draft lost the national-body ballot and was sent back to the ISO committee, InfoQ reports. Most objections centered on Contracts, which Herb Sutter calls the most controversial feature in C++26.",
+          "url": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+          "summary": "Cloudsmith announced an AI Skills registry that hosts, caches and governs agent skills and Claude plugins as versioned package types, InfoQ reports. Platform teams can proxy trusted GitHub repositories.",
+          "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "whyItMatters": "Treating agent skills as versioned packages applies familiar supply-chain controls to a new kind of dependency."
+        },
+        {
+          "headline": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
+          "summary": "The Register reports that Linux has completely replaced its C Binder driver with a Rust version.",
+          "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
+          "source": "The Register"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Larry Ellison says Oracle has fixed VA EHR's fundamental flaws, defends $17B contract increase",
+          "summary": "Oracle chairperson Larry Ellison defended a nearly $17 billion increase in the company's VA electronic health record contract, saying a major redesign has put the troubled project back on track. Concerns about costs and patient safety continue, Fierce Healthcare reports.",
+          "url": "https://www.fiercehealthcare.com/health-tech/larry-ellison-says-oracle-has-fixed-va-ehrs-fundamental-flaws-defends-17b-contract",
+          "source": "Fierce Healthcare",
+          "whyItMatters": "The VA rollout is the large public test of whether Oracle's health-records platform can meet clinical and cost expectations.",
+          "tags": [
+            "ORCL"
+          ]
+        },
+        {
+          "headline": "AI scribes are coming to your hospital bedside, raising questions about privacy, accuracy and consent",
+          "summary": "The Conversation reports that AI scribes are coming to hospital bedsides, capturing many conversations as nurses and visitors cycle through a room. That creates more chances for errors and raises questions about privacy, accuracy and consent.",
+          "url": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
+          "source": "The Conversation"
+        },
+        {
+          "headline": "How Pittsburgh scientists are helping hospitals catch infections before they spread",
+          "summary": "A Pittsburgh hospital's genomic surveillance program caught outbreaks as small as 2 patients, preventing an estimated 62 infections in 2 years, The Conversation reports.",
+          "url": "https://theconversation.com/how-pittsburgh-scientists-are-helping-hospitals-catch-infections-before-they-spread-294626",
+          "source": "The Conversation"
+        },
+        {
+          "headline": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
+          "summary": "STAT reports the Senate passed a short-term government funding bill that leaves out a significant bipartisan health care package. It instead extends expiring Medicare programs and doctor pay for three months.",
+          "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
+          "source": "STAT"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Tech Moves: Impinj names COO; Microsoft leader returns; Unify taps new CEO after SeekOut departure",
+          "summary": "GeekWire's Tech Moves column reports Impinj has named Aileen Ryan chief commercial officer, a Microsoft leader returns, and Unify has a new CEO after a SeekOut departure.",
+          "url": "https://www.geekwire.com/2026/tech-moves-impinj-names-coo-microsoft-leader-returns-seekout-ceo-departs-for-unify/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "UW researchers build a tiny helicopter, as light as a paper clip, that can lift 4 times its weight",
+          "summary": "University of Washington researchers built a helicopter as light as a paper clip that can lift 4 times its weight. A folded stabilizer borrowed from full-size helicopters keeps it upright, and it still flies on a tether, GeekWire reports.",
+          "url": "https://www.geekwire.com/2026/uw-researchers-build-a-tiny-helicopter-as-light-as-a-paper-clip-that-can-lift-4-times-its-weight/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Blasts at Serbian Arms Plant Kill 11, Injure More Than 1,600",
+          "summary": "Blasts at an arms plant outside Belgrade killed 11 people and injured more than 1,600, according to the WSJ. The disaster prompted mass evacuations around the explosives factory, which has contributed to Ukraine's arsenal.",
+          "url": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
+          "summary": "The Kremlin has announced a military buildup in Kaliningrad after accusing Europe of plotting to annex or cut off the Russian exclave. Western officials insist there are no such plans, The New York Times reports.",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
+          "source": "The New York Times",
+          "whyItMatters": "A militarized Baltic exclave adds a second point of friction with Europe alongside Ukraine."
+        },
+        {
+          "headline": "Senate passes funding bill to avert US government shutdown",
+          "summary": "The Senate voted for spending legislation already passed by the House, sending it to President Trump and averting a government shutdown, the BBC reports.",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+          "summary": "The Houthi health ministry says a strike on a Yemen prison killed more than 50 people. The Houthis blamed Saudi Arabia, days after the group struck a major skyscraper in the Saudi capital, The New York Times reports.",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Indian Prime Minister’s Feted Canada Trip Represents a Dizzying Diplomatic Reset",
+          "summary": "The WSJ reports that Prime Minister Narendra Modi's visit to Canada follows years of bad blood between the two countries, as Ottawa adopts a principled and pragmatic foreign policy.",
+          "url": "https://www.wsj.com/world/americas/indian-prime-ministers-feted-canada-trip-represents-a-dizzying-diplomatic-reset-a5bee5f5?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "India plans Switzerland, Germany-style cable cars and funicular trains at 360 locations: Nitin Gadkari",
+          "summary": "Union minister Nitin Gadkari says India plans Switzerland- and Germany-style cable cars and funicular trains at 360 locations, Mint reports, as alternatives to conventional road and rail.",
+          "url": "https://www.livemint.com/news/india-plans-switzerland-germany-style-cable-cars-and-funicular-trains-at-360-locations-nitin-gadkari-11797085486251.html",
+          "source": "Mint"
+        },
+        {
+          "headline": "IRDAI imposes ₹2 cr penalty on HDFC Ergo General Insurance",
+          "summary": "IRDAI imposed a ₹2 cr penalty on HDFC Ergo General Insurance, to be paid from the shareholders' account within 45 days of the order, The Hindu reports.",
+          "url": "https://www.thehindu.com/business/Industry/irdai-imposes-2-cr-penalty-on-hdfc-ergo-general-insurance/article71808227.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "The economics of delimitation, Atomberg IPO, and more…",
+          "summary": "Finshots' weekly wrap-up covers the economics of delimitation and the Atomberg IPO.",
+          "url": "https://finshots.in/archive/economics-of-delimitation-atomberg-ipo-and-more/",
+          "source": "Finshots"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Engineering has an agent ownership problem",
+          "summary": "LeadDev reports that 59% of organizations have suffered the same agent incident twice, and argues engineering has an agent ownership problem.",
+          "url": "https://leaddev.com/ai/engineering-has-an-agent-ownership-problem?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev",
+          "whyItMatters": "Repeat incidents suggest agents need a named human owner and a postmortem path, like any production service."
+        },
+        {
+          "headline": "AI coding tools broke the engineering career ladder",
+          "summary": "LeadDev asks where senior engineers will come from as AI coding tools break the engineering career ladder.",
+          "url": "https://leaddev.com/ai/ai-coding-tools-broke-the-engineering-career-ladder?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "Building a bare-metal cloud provider with 48 people: Railway",
+          "summary": "The Pragmatic Engineer talks with Railway founder Jake Cooper about how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
+          "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+          "source": "The Pragmatic Engineer"
+        },
+        {
+          "headline": "What’s a “software factory” anyway?",
+          "summary": "The Pragmatic Engineer examines the term software factory, noting nobody is building fully autonomous factories and that software factories were tried decades ago.",
+          "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+          "source": "The Pragmatic Engineer"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Paper or postmortem of the week",
+    "format": "explainer",
+    "title": "Letting workers slow down before dependencies fall over",
+    "body": "A queue worker that keeps pulling messages while its downstream dependency is failing makes the problem worse. Every failed attempt adds load to a service that is already struggling, and retries pile on top. Backpressure is the family of techniques that lets a consumer slow itself down in response to trouble instead of pushing on at full speed.\n\nInfoQ's report on Canva's new Worker Backpressure describes one version of this. Canva built it into its shared queue library, and it adjusts how many messages each worker handles at once based on processing failures. When failures rise, concurrency falls, which takes pressure off the unhealthy dependency. The report says it works without an external coordinator, so there is no separate control service that could itself fail or become a bottleneck. Each worker reacts to what it observes.\n\nThe reported numbers come from a 32.5-hour sustained overload. Workers completed 63.3 million messages. 1.8 million processing attempts failed, but only 22 reached the Dead Letter Queue. That ratio is the useful part: most failures were absorbed and retried at a gentler pace rather than being given up on. A dead letter queue is where messages go after exhausting retries, and a small count there means the system recovered work instead of discarding it.\n\nWhat to take into a design:\n\nFirst, make the failure signal local and cheap. A feedback loop built on counts that a worker already has avoids new infrastructure.\n\nSecond, put the logic in the shared library, not in each service. Teams then get safe defaults without writing their own throttling.\n\nThird, judge the control loop by what escapes it. The dead letter count under sustained overload is a better test than average latency in calm conditions.\n\nFourth, remember the cost: reducing concurrency lowers throughput, so recovery of the dependency and the drain of the backlog take longer. That trade is usually right, but alert on queue age so a slow drain is visible.\n\nI could not open the full article from this session, so details beyond the figures above, including the exact adjustment rule, are not covered here.",
+    "url": "https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "Strength training can make you more limber, contrary to the old musclebound stereotype, so resistance work is worth adding if flexibility is a goal.",
+      "url": "https://www.nytimes.com/2026/12/10/well/move/strength-training-improves-flexibility.html"
+    },
+    "productivity": {
+      "tip": "If you feel spread thin, try caring about fewer things rather than trying to do them all.",
+      "url": "https://zenhabits.net/less-more/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-14",
+      "note": "Oracle (ORCL) reports after the close"
+    },
+    {
+      "date": "2026-12-16",
+      "note": "Retail sales for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-17",
+      "note": "Micron (MU) reports after the close"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "GDP for the third quarter, third estimate (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "U.S. stock markets close early, at 1:00 p.m. ET"
+    },
+    {
+      "date": "2026-12-25",
+      "note": "U.S. stock markets closed for Christmas"
+    }
+  ],
+  "weekend": {
+    "weekInReview": "The week ended with U.S. stocks mixed on Friday after deep losses for the week, as a plunge in oil prices offset fears that the AI buildout would have to be scaled back. CNBC described a tech sell-off that hit global stocks and took oil to multi-month lows, with the AI trade and a hawkish Fed keeping investors on edge. Friday's closes were uneven: Broadcom rose 8.7%, Micron 6.6% and Meta 5.9%, while MARA fell 8.7%, Applied Digital 8.4% and Cloudflare 6.5%.\n\nThe AI infrastructure story shifted from chips toward financing and power. Texas's grid operator found that most planned data centers have no end-use customer under contract, and Nscale paused construction at a West Virginia campus while it seeks financing. OpenAI released GPT-6.3 Astra after a lukewarm reception to its predecessor. Nvidia's delayed quarterly filing kept its governance under scrutiny.\n\nSecurity dominated the technical news. Principal's customer systems stayed offline more than a week after a cyberattack, GitHub said about 4,300 internal repositories were breached in May, another critical IIS zero-day came under attack, and a researcher exposed passport systems in six countries. Cloudflare warned of a March 2027 browser deadline for P-256 CA keys.\n\nAbroad, Russia and Ukraine signalled support for holiday ceasefires after calls with President Trump, and the Senate passed a funding bill to avert a shutdown.\n\nNext week, Oracle reports on December 14 after the close, retail sales for November arrive on December 16, and Micron reports on December 17 after the close.",
+    "longReads": [
+      {
+        "headline": "The Electrical Grid That Couldn’t Stay Current",
+        "summary": "The New York Times looks at PJM Interconnection, the country's largest power network, which is now stressed by data center demand and failing to add new power sources, with surging prices as the result.",
+        "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+        "source": "The New York Times"
+      },
+      {
+        "headline": "Zero Balance",
+        "summary": "Net Interest opens with Jamie Dimon's view that the largest threat to JPMorgan is cyber, and looks at the 2014 Sony Pictures attack.",
+        "url": "https://www.netinterest.co/p/zero-balance",
+        "source": "Net Interest"
+      },
+      {
+        "headline": "The new terms for data-center investments",
+        "summary": "A Semafor column on the new terms for data-center investments, from an investor who last year said he would politely decline to join the rush.",
+        "url": "https://www.semafor.com/article/12/11/2026/the-new-terms-for-data-center-investments",
+        "source": "Semafor"
+      },
+      {
+        "headline": "Deterministic Simulation Testing",
+        "summary": "Unmesh Joshi on Martin Fowler's site explains deterministic simulation testing, which replaces real clocks, networks and storage with simulated components driven by a single-threaded execution loop so faults can be replayed.",
+        "url": "https://martinfowler.com/articles/deterministic-simulation-testing.html",
+        "source": "Martin Fowler"
+      },
+      {
+        "headline": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+        "summary": "The Pragmatic Engineer's Pulse asks whether Anthropic and Microsoft are teaming up to stop capable open models, as closed AI companies lobby for tough regulation.",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+        "source": "The Pragmatic Engineer"
+      },
+      {
+        "headline": "How AI can fix, not only expose, software weaknesses",
+        "summary": "Semafor argues the same technology that gives attackers unprecedented capabilities is also giving defenders powerful new tools to fix software weaknesses.",
+        "url": "https://www.semafor.com/article/12/11/2026/how-ai-can-fix-not-only-expose-software-weaknesses",
+        "source": "Semafor"
+      },
+      {
+        "headline": "Approaching security as risks accelerate.",
+        "summary": "Will Larson writes that the rate of security findings will keep accelerating over the next several years and every engineering organization needs a strategy for it.",
+        "url": "https://lethain.com/security-strategy/",
+        "source": "Irrational Exuberance"
+      }
+    ],
+    "listen": {
+      "title": "Presentation: Not Just I/O: Using Async/Await for Computational Scheduling",
+      "summary": "Orson Peters of Polars explains applying async/await to compute-heavy workloads, with separate CPU and I/O executors, custom user-space scheduling and morsel-driven parallelism with LIFO task queues.",
+      "url": "https://www.infoq.com/presentations/async-rust-polars/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+  },
+  "runReport": {
+    "sourcesReached": 60,
+    "fetchesFailed": [
+      "arXiv cs.DC",
+      "Don't Worry About the Vase",
+      "The Transcript",
+      "The Seattle Times",
+      "The Indian Express",
+      "Cloudflare Blog",
+      "InfoQ"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
