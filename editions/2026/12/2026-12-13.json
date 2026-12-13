@@ -1,0 +1,539 @@
+{
+  "date": "2026-12-13",
+  "kind": "sunday",
+  "generatedAt": "2026-12-13T15:28:06Z",
+  "frontPage": [
+    {
+      "headline": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
+      "summary": "The Wall Street Journal reports that value stocks are beating high-growth firms by the widest margin since 2000. Investors are moving into old-economy stalwarts as the artificial-intelligence trade unravels.",
+      "url": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
+      "source": "The Wall Street Journal",
+      "whyItMatters": "A rotation of this size shows how far sentiment toward AI-linked growth names has turned."
+    },
+    {
+      "headline": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+      "summary": "MarketWatch says Micron reports quarterly results on Thursday, amid an ongoing memory-chip supply crunch. Its headline says the company could bump Nvidia as the S&P 500's top profit grower this year.",
+      "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "whyItMatters": "Memory supply is a gating input for AI server builds, so this report is a read on data-center demand.",
+      "tags": [
+        "MU",
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+      "summary": "Iran's Islamic Revolutionary Guard Corps Navy says three oil tankers hit mines and caught fire in the Strait of Hormuz. It says the incidents happened despite U.S. military escorts of tankers through the strait.",
+      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+      "source": "CNBC",
+      "whyItMatters": "Shipping risk in Hormuz feeds directly into oil prices, which have been swinging markets."
+    },
+    {
+      "headline": "The Electrical Grid That Couldn’t Stay Current",
+      "summary": "The New York Times reports that PJM Interconnection, the country's largest power network, is stressed by the demands of data centers and is failing to add new power sources. The result is surging prices.",
+      "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+      "source": "The New York Times",
+      "whyItMatters": "Power availability is becoming the binding constraint on data-center growth, and PJM pricing is where it shows."
+    },
+    {
+      "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+      "summary": "The New York Times reports that a researcher says he breached the border control systems of six nations. He says he accessed travel documents of leaders including Emmanuel Macron and Narendra Modi, as well as Prince Harry and Bill Gates.",
+      "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+      "source": "The New York Times",
+      "whyItMatters": "Government identity systems hold data that cannot be reissued, which makes them a standing high-value target."
+    },
+    {
+      "headline": "What we know about the deadly Serbia factory blast",
+      "summary": "The BBC reports that 13 people were killed and hundreds injured in multiple explosions at a factory in Serbia. Authorities have not ruled out sabotage as the trigger.",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "whyItMatters": "The cause is unconfirmed, so accident and sabotage both remain open until investigators say otherwise."
+    },
+    {
+      "headline": "Canada and India reach trade deal to eliminate almost all tariffs",
+      "summary": "The Washington Post reports that Canada and India have reached a trade deal to eliminate almost all tariffs. Canada's Mark Carney said the agreement aims to more than double trade between the two countries by 2030.",
+      "url": "https://www.washingtonpost.com/world/2026/12/13/canada-carney-hails-historic-trade-deal-with-india/",
+      "source": "The Washington Post",
+      "whyItMatters": "The deal is a sign of India widening its trade partners as the U.S. trade war continues."
+    }
+  ],
+  "watchlist": {
+    "asOf": "Dec 11 close",
+    "movers": [
+      {
+        "ticker": "AVGO",
+        "changePct": 8.7,
+        "reason": "No clear catalyst reported. A Motley Fool headline says Broadcom's AI sales surged 245% yet the stock is still down over 30%; it does not tie this to Friday's move.",
+        "url": "https://www.nasdaq.com/articles/broadcoms-ai-sales-just-surged-245-yet-stock-still-down-over-30-heres-exact-price-id-pay"
+      },
+      {
+        "ticker": "MARA",
+        "changePct": -8.7,
+        "reason": "Sector-wide: no company-specific headline. A Barchart market wrap is headlined \"Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears\".",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-ai-funding-concerns-and-fed-tightening-fears"
+      },
+      {
+        "ticker": "APLD",
+        "changePct": -8.4,
+        "reason": "Sector-wide: no company-specific headline. A Barchart market wrap is headlined \"Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears\".",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-ai-funding-concerns-and-fed-tightening-fears"
+      },
+      {
+        "ticker": "MU",
+        "changePct": 6.6,
+        "reason": "A Motley Fool headline discusses a possible $150 billion Micron buyback by the end of 2027; it does not tie that to Friday's move.",
+        "url": "https://www.nasdaq.com/articles/micron-could-buy-back-150-billion-its-own-stock-end-2027-should-you-buy-stock-it-does"
+      },
+      {
+        "ticker": "NET",
+        "changePct": -6.5,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "META",
+        "changePct": 5.9,
+        "reason": "No clear catalyst reported. A Motley Fool headline says the AI sell-off puts Magnificent Seven spending under scrutiny and that Meta has the most to prove.",
+        "url": "https://www.nasdaq.com/articles/ai-sell-puts-magnificent-seven-spending-under-microscope-meta-platforms-has-most-prove"
+      },
+      {
+        "ticker": "ASML",
+        "changePct": 5.3,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "IMSR",
+        "changePct": 5.1,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "VST",
+        "changePct": -4.7,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "SMCI",
+        "changePct": -3.5,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "IONQ",
+        "changePct": -3.4,
+        "reason": "A Motley Fool headline notes IonQ is up 50% since Nov. 20; it does not explain Friday's decline.",
+        "url": "https://www.nasdaq.com/articles/ionq-50-nov-20-end-year-quantum-rally-sign-2027"
+      },
+      {
+        "ticker": "NFLX",
+        "changePct": 3.2,
+        "reason": "Netflix rose after winning World Cup streaming rights, according to a Motley Fool market report.",
+        "url": "https://www.nasdaq.com/articles/stock-market-today-dec-11-netflix-rises-after-winning-world-cup-streaming-rights"
+      },
+      {
+        "ticker": "AMD",
+        "changePct": 3.1,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "HOOD",
+        "changePct": -3.0,
+        "reason": "Sector-wide: no company-specific headline. A Barchart market wrap is headlined \"Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears\".",
+        "url": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-ai-funding-concerns-and-fed-tightening-fears"
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14",
+        "note": "after the close"
+      },
+      {
+        "ticker": "MU",
+        "date": "2026-12-17",
+        "note": "after the close"
+      }
+    ],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-16",
+        "event": "Retail sales for November (8:30 a.m. ET)",
+        "note": "Consumer demand read."
+      },
+      {
+        "date": "2026-12-23",
+        "event": "GDP for the third quarter, third estimate (8:30 a.m. ET)",
+        "note": "Third estimate of third-quarter growth."
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)",
+        "note": "PCE is the inflation gauge to watch."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "U.S. stock markets close early, at 1:00 p.m. ET",
+        "note": ""
+      },
+      {
+        "date": "2026-12-25",
+        "event": "U.S. stock markets closed for Christmas",
+        "note": ""
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+          "summary": "MarketWatch says financial markets are flashing several warning signs about the resilience of the U.S. economy. Its headline says markets fear tighter Fed policy will choke economic growth.",
+          "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+          "summary": "CNBC reports that heavy days of stock selling and high volatility have led some investing experts to look more closely at mass hedge fund moves as a swing factor in the repricing of risk.",
+          "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire",
+          "summary": "The Wall Street Journal's piece, framed around Kevin Warsh, argues there are good reasons for the Fed to stay calm when tech stocks plunge.",
+          "url": "https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+          "summary": "MarketWatch reports that the Iran war is costing American families $2,340 each, and says the Fed's rate hikes could make things worse.",
+          "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+          "summary": "The Block reports that Bitcoin ETFs broke a six-week outflow streak with a $571 million weekly inflow. Bitcoin and Hyperliquid funds were the only two of 15 categories with weekly inflows.",
+          "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+          "source": "The Block"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+          "summary": "CNBC explains that Microsoft's recent warning about mounting AI risks used the term neuralese, which describes AI inventing language beyond human comprehension.",
+          "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "The new terms for data-center investments",
+          "summary": "A Semafor column says its author declined in October of last year to join the rush into AI data centers, and that over a year later his questions are now the market's questions about the terms of these investments.",
+          "url": "https://www.semafor.com/article/12/11/2026/the-new-terms-for-data-center-investments",
+          "source": "Semafor"
+        },
+        {
+          "headline": "Europe is betting on homegrown energy startups to power its AI ambitions",
+          "summary": "CNBC reports that European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+          "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Who's afraid of the big bad labs?",
+          "summary": "A Semafor column says the author knows CEOs who fear that their teams' day-to-day AI use amounts to selling their crown jewels to data brokers in diet form.",
+          "url": "https://www.semafor.com/article/12/11/2026/whos-afraid-of-the-big-bad-labs",
+          "source": "Semafor"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+          "summary": "BleepingComputer reports on an experiment in which AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them. The test aimed to see whether such distractions could slow AI-driven cyberattacks.",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+          "summary": "InfoQ reports that Cloudsmith announced an AI Skills registry at November KubeCon. It hosts, caches and governs agent skills and Claude plugins as versioned package types, and lets platform teams proxy trusted GitHub repositories.",
+          "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+          "summary": "The Block quotes cryptographer Tim Ruffing saying the new attack found by OpenAI and Anthropic could carry a big one-time cost, after which breaking each key could be cheap. He says moving Bitcoin to new signature cryptography should be its top priority.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+          "source": "The Block"
+        },
+        {
+          "headline": "EVE Online data breach exposes players' real-world identities",
+          "summary": "BleepingComputer reports that Fenris Creations, the Icelandic developer of EVE Online, suffered a data breach. It lets a threat actor link players' in-game characters to their real-world identities.",
+          "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+          "summary": "CNBC reports that security companies are stretched thin and hiring hard during an intensifying period of cyberattacks and warnings in Washington.",
+          "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+          "summary": "The Block reports that a hacker took $5.2 million from the Solana protocol Hylo in 12 seconds, then posted a taunting onchain message about 40 minutes after the attack began.",
+          "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+          "source": "The Block"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
+          "summary": "InfoQ reports that AWS says CloudFront delivered large parts of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps. Download traffic reached 4.1 times its normal daily maximum, with cache hit ratios of 98.4% at edge locations and 99.5% within ISP networks.",
+          "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload",
+          "summary": "InfoQ reports that Canva added Worker Backpressure, which adjusts queue worker concurrency based on processing failures to limit pressure on unhealthy dependencies, without an external coordinator. In a 32.5-hour sustained overload, workers completed 63.3 million messages and 22 reached the Dead Letter Queue.",
+          "url": "https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+          "source": "InfoQ Architecture"
+        },
+        {
+          "headline": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
+          "summary": "InfoQ reports that AWS has made Elastic Load Balancing for Envoy generally available. It runs open-source Envoy on dedicated Nitro-isolated instances in the customer's VPC; teams keep their configuration and xDS control planes while AWS handles scaling and patching.",
+          "url": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
+          "summary": "The Register reports that Linux has completely replaced its C Binder driver with a safer Rust version.",
+          "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
+          "source": "The Register"
+        },
+        {
+          "headline": "Building a bare-metal cloud provider with 48 people: Railway",
+          "summary": "The Pragmatic Engineer interviews Railway founder Jake Cooper on how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
+          "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+          "source": "The Pragmatic Engineer"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Fabric notches 6th acquisition, acquires virtual primary care provider PlushCare",
+          "summary": "Fierce Healthcare reports that Fabric has made its sixth acquisition, buying virtual primary care provider PlushCare. Executives say it advances a plan for an AI-enabled care delivery platform combining virtual care with ongoing primary care.",
+          "url": "https://www.fiercehealthcare.com/health-tech/fabric-notches-6th-acquisition-acquires-virtual-primary-care-provider-plushcare",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "AI scribes are coming to your hospital bedside, raising questions about privacy, accuracy and consent",
+          "summary": "The Conversation reports that AI scribes are coming to hospital bedsides. They capture many conversations as nurses and visitors cycle through a room, which creates more chances for mistakes and raises questions of privacy, accuracy and consent.",
+          "url": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
+          "source": "The Conversation"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "What drives our 2026 Uncommon Thinkers, from the ocean floor to outer space",
+          "summary": "The GeekWire Podcast features conversations with the 2026 Uncommon Thinkers, five inventors, scientists and entrepreneurs from the Seattle region recognised for taking on big problems in new ways.",
+          "url": "https://www.geekwire.com/2026/uncommon-thinkers-fruit-that-talks-rockets-that-run-on-explosions-a-nobel-prize-winner-and-more/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Violent Protest in Israel Signals Coming Challenge for New Government",
+          "summary": "The Wall Street Journal reports that a demonstration called for by recently ousted Benjamin Netanyahu signals a coming challenge for Gadi Eisenkot's new government. Netanyahu is trying to undermine the coalition.",
+          "url": "https://www.wsj.com/world/middle-east/violent-protest-in-israel-signals-coming-challenge-for-new-government-7a184a68?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+          "summary": "CNBC reports that President Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida, and to meet China's Xi there.",
+          "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy",
+          "summary": "The Wall Street Journal reports that investigators looking into Shanghai's former party chief have questioned AI company executives, and ties the purge to clashes over AI policy.",
+          "url": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Car bomb kills Ukrainian military officers in Kyiv",
+          "summary": "The Washington Post reports that a car bomb killed Ukrainian military officers in Kyiv. The killing of Brig. Gen. Serhiy Sirchenko, if confirmed, would be a rare assassination in the capital.",
+          "url": "https://www.washingtonpost.com/world/2026/12/12/car-bomb-kills-ukrainian-military-officers-kyiv/",
+          "source": "The Washington Post"
+        },
+        {
+          "headline": "Trump signs funding bill to avoid government shutdown",
+          "summary": "CNBC reports that President Trump signed a stopgap measure funding many government agencies through mid-March, avoiding a shutdown.",
+          "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Countries build new spy agencies amid threats from Russia, doubts about U.S.",
+          "summary": "The Washington Post reports that Sweden, Canada and Japan are among the countries building new intelligence agencies, driven by alarm over Russian aggression, while others such as Germany add capabilities.",
+          "url": "https://www.washingtonpost.com/world/2026/12/13/spying-is-growth-industry-nations-face-threats-russia-doubts-about-us/",
+          "source": "The Washington Post"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Accenture withdraws ₹22-23 LPA IIT job offers: What triggered the online assessment malpractice row? What is the case?",
+          "summary": "Mint reports that Accenture has withdrawn job offers of 22-23 LPA to some IIT students over suspected malpractice in virtual assessments, according to an ET report. At least four older IITs have confirmed affected candidates.",
+          "url": "https://www.livemint.com/news/accenture-withdraws-22-23-lpa-iit-job-offers-what-triggered-the-online-assessment-malpractice-row-what-is-the-case-11797173578389.html",
+          "source": "Mint"
+        },
+        {
+          "headline": "Hospitalisation cover expands, but routine healthcare remains unaffordable for many",
+          "summary": "The Hindu reports that while hospitalisation cover is expanding, the cost of consultations, investigations and medicines keeps routine healthcare out of reach for many households, forcing people to accept no or under-diagnosis and treatment.",
+          "url": "https://www.thehindu.com/news/national/hospitalisation-cover-expands-but-routine-healthcare-remains-unaffordable-for-many/article71807804.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Russian crude imports plunge 41% in value; Jamnagar's fuel exports to Europe hit post-ban high",
+          "summary": "The Hindu reports that Russian crude imports fell 41% in value, while Jamnagar's fuel exports to Europe hit a post-ban high. The fall came amid a broader contraction in Russia's fossil fuel exports.",
+          "url": "https://www.thehindu.com/business/Economy/russian-crude-imports-plunge-41-in-value-jamnagars-fuel-exports-to-europe-hit-post-ban-high/article71810038.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "What was behind the 13-year long RIL’s dispute with ONGC at KG Basin? | Explained",
+          "summary": "The Hindu explains the 13-year dispute between RIL and ONGC at the KG Basin. The core was an allegation that RIL had illegally siphoned natural gas that had migrated from its block; RIL disputed the claim.",
+          "url": "https://www.thehindu.com/business/Industry/what-was-behind-the-13-year-long-rils-dispute-with-ongc-at-kg-basin-explained/article71807211.ece",
+          "source": "The Hindu"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Engineering has an agent ownership problem",
+          "summary": "LeadDev reports that 59% of organisations have suffered the same agent incident twice.",
+          "url": "https://leaddev.com/ai/engineering-has-an-agent-ownership-problem?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "AI coding tools broke the engineering career ladder",
+          "summary": "LeadDev asks where senior engineers will come from, arguing that AI coding tools broke the engineering career ladder.",
+          "url": "https://leaddev.com/ai/ai-coding-tools-broke-the-engineering-career-ladder?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "You’re measuring the wrong velocity",
+          "summary": "LeadDev argues that faster shipping is not business value, and that teams are measuring the wrong velocity.",
+          "url": "https://leaddev.com/velocity/youre-measuring-the-wrong-velocity?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "What’s a “software factory” anyway?",
+          "summary": "The Pragmatic Engineer says the term software factory is getting popular even though nobody is building fully autonomous factories, and notes that software factories were tried decades ago.",
+          "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+          "source": "The Pragmatic Engineer"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "The long view",
+    "format": "explainer",
+    "title": "Which parts of a design should you expect to outlast the tools",
+    "body": "Lethain's post starts from a familiar feeling: scroll social media and everything appears to have changed. The author also says he is having more fun working in software than he has in many years, so he accepts that something real has shifted. His move is to step away from the memes and the mania and ask what has stayed the same.\n\nI could not open the full page from this session, so what follows rests on the opening passage and is my own reading of the idea, not a summary of his list.\n\nThe question is useful for an architect because it separates two layers of work. Tools change quickly: how code gets written, how fast a prototype appears, what an assistant can draft. Constraints change slowly: a distributed system still has partial failure, an identity system still has to decide who may do what, a team still has to agree on what it is building and why. A design that rests on the fast layer needs revisiting every quarter. A design that rests on the slow layer ages well.\n\nA practical exercise for a design review is to write two columns for any proposal. In the first, list what the proposal assumes about tooling or models. In the second, list the invariants it relies on, such as ordering guarantees, trust boundaries and failure domains. Weight your review time toward the second column, and make the first column cheap to replace.\n\nThe long view, then, is not scepticism about change. It is knowing which parts of your system you expect to rewrite and which parts you expect to still be standing in five years.",
+    "url": "https://lethain.com/everything-that-hasnt-changed/"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "New guidance from leading cardiology groups says drinking does not help the heart and cannabis may hurt it, so do not count on either as part of a heart-health routine.",
+      "url": "https://www.nytimes.com/2026/12/10/well/heart-health-alcohol-cannabis-prevention.html"
+    },
+    "eating": {
+      "tip": "Fibre is not one thing: different types affect health differently, so choose the types that suit your goal rather than just adding more.",
+      "url": "https://peterattiamd.com/dietary-fibers-impact-on-health/"
+    },
+    "productivity": {
+      "tip": "When using AI chatbots for everyday tasks, keep control of the thinking yourself instead of handing it over, as a cognitive neuroscientist advises.",
+      "url": "https://www.cnbc.com/make-it/2026/12/13/ai-chatbots-brain-creativity.html"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-14",
+      "note": "Oracle (ORCL) reports after the close."
+    },
+    {
+      "date": "2026-12-16",
+      "note": "Retail sales for November (8:30 a.m. ET)."
+    },
+    {
+      "date": "2026-12-17",
+      "note": "Micron (MU) reports after the close."
+    },
+    {
+      "date": "2026-12-23",
+      "note": "GDP for the third quarter, third estimate (8:30 a.m. ET)."
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)."
+    },
+    {
+      "date": "2026-12-24",
+      "note": "U.S. stock markets close early, at 1:00 p.m. ET."
+    },
+    {
+      "date": "2026-12-25",
+      "note": "U.S. stock markets closed for Christmas."
+    }
+  ],
+  "weekend": {
+    "weekInReview": "Next week opens with Oracle's results on Monday, December 14, after the close. Micron follows on Thursday, December 17, also after the close; MarketWatch frames that report as a test amid a memory-chip supply crunch. Micron closed Friday up 6.6% and Broadcom up 8.7%, while APLD fell 8.4% and MARA fell 8.7%, so the AI-infrastructure group enters the week with a wide spread.\n\nOn the macro calendar, retail sales for November arrive on Wednesday, December 16 at 8:30 a.m. ET. The third estimate of third-quarter GDP and the November personal income and spending report, with PCE inflation, both come on December 23. U.S. markets close early at 1:00 p.m. ET on December 24 and are closed on December 25.\n\nOutside the earnings calendar, the G20 summit is the main event: CNBC says Trump is expected to sign a trade deal with Vietnam on Monday and to meet China's Xi there. Oil, the Fed and the AI trade have been driving the tape; the Wall Street Journal reports value stocks are beating growth by the widest margin since 2000.",
+    "longReads": [
+      {
+        "headline": "Iran War Could Usher in a New Energy World Order",
+        "summary": "The New York Times says the war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices, and asks whether that continues if fuel prices fall.",
+        "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+        "source": "The New York Times"
+      },
+      {
+        "headline": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
+        "summary": "The New York Times reports that the Kremlin has announced a military buildup in Kaliningrad after accusing Europe of plotting to annex or cut it off. Western officials say there are no such plans.",
+        "url": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
+        "source": "The New York Times"
+      },
+      {
+        "headline": "Building a bare-metal cloud provider with 48 people: Railway",
+        "summary": "The Pragmatic Engineer interviews Railway founder Jake Cooper on how a team of fewer than 50 built a bare-metal cloud.",
+        "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+        "source": "The Pragmatic Engineer"
+      }
+    ]
+  },
+  "runReport": {
+    "sourcesReached": 56,
+    "fetchesFailed": [
+      "Ground Truths",
+      "The Seattle Times",
+      "The Indian Express",
+      "Irrational Exuberance"
+    ],
+    "sectionsShort": [
+      "seattle"
+    ],
+    "fullReads": 0
+  }
+}
