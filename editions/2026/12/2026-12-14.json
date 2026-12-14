@@ -1,0 +1,535 @@
+{
+  "date": "2026-12-14",
+  "kind": "weekday",
+  "generatedAt": "2026-12-14T15:29:55Z",
+  "frontPage": [
+    {
+      "headline": "Broadcom posts record Q4 revenue driven by booming AI chip and software demand",
+      "summary": "Data Center Dynamics reports record fourth-quarter revenue at Broadcom, driven by demand for AI chips and software. It adds that the stage is set for the 2027 debut of the 200-terabit Tomahawk 7.",
+      "url": "https://www.datacenterdynamics.com/en/news/broadcom-posts-record-q4-revenue-driven-by-booming-ai-chip-and-software-demand/",
+      "source": "Data Center Dynamics",
+      "whyItMatters": "Broadcom's networking silicon is a direct signal of how quickly AI cluster fabrics are scaling.",
+      "tags": [
+        "AVGO"
+      ]
+    },
+    {
+      "headline": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
+      "summary": "MarketWatch says stocks are off to their worst December start since 2018, with Oracle's results due next. It also flags that Micron could take Nvidia's crown as the biggest profit grower and that Wall Street is asking whether Netflix's World Cup bet will pay off.",
+      "url": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "whyItMatters": "Oracle's report after the close tests whether AI infrastructure demand is turning into revenue on a weak tape.",
+      "tags": [
+        "ORCL",
+        "MU",
+        "NVDA",
+        "NFLX"
+      ]
+    },
+    {
+      "headline": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+      "summary": "The New York Times reports that Azure problems were mostly resolved by Monday morning, and that Microsoft said they did not appear to be caused by a security breach. Meta services were also briefly down, and the outage came a month after a major disruption.",
+      "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+      "source": "The New York Times",
+      "whyItMatters": "A second large Azure disruption in a month is a prompt to check which workloads share one provider's storage and control plane.",
+      "tags": [
+        "MSFT",
+        "META"
+      ]
+    },
+    {
+      "headline": "The Deepening Challenges Facing A.I. Data Center Companies",
+      "summary": "The New York Times reports that \"neoclouds\", the young AI infrastructure companies, appear increasingly at risk as concerns rise over their financing.",
+      "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+      "source": "The New York Times",
+      "whyItMatters": "Committing capacity to a financially fragile provider is a counterparty risk architects should price in."
+    },
+    {
+      "headline": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+      "summary": "CNBC reports that Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would affect ASML's China sales.",
+      "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+      "source": "CNBC",
+      "whyItMatters": "Export rules on lithography equipment shape how fast chip capacity, and so AI hardware supply, can grow.",
+      "tags": [
+        "ASML"
+      ]
+    },
+    {
+      "headline": "What to Expect From Trump and Xi’s Next Meeting",
+      "summary": "The New York Times says President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida, and that even the White House is dialing down expectations.",
+      "url": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
+      "source": "The New York Times",
+      "whyItMatters": "Any movement on chip export controls would feed straight into AI hardware supply."
+    }
+  ],
+  "watchlist": {
+    "asOf": "Dec 11 close",
+    "movers": [
+      {
+        "ticker": "AVGO",
+        "changePct": 8.7,
+        "reason": "Rose in Friday's session; a Motley Fool headline cites Broadcom's Q4 results but does not tie them to the move.",
+        "url": "https://www.nasdaq.com/articles/prediction-will-be-broadcoms-stock-price-2027-after-its-phenomenal-q4-results"
+      },
+      {
+        "ticker": "MARA",
+        "changePct": -8.7,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "APLD",
+        "changePct": -8.4,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "MU",
+        "changePct": 6.6,
+        "reason": "Rose in Friday's session; a Motley Fool headline says Micron can finally buy back its stock but does not tie that to the move.",
+        "url": "https://www.nasdaq.com/articles/micron-can-finally-buy-back-its-stock-should-you"
+      },
+      {
+        "ticker": "NET",
+        "changePct": -6.5,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/ai-trade-has-delivery-problem-cloudflare-and-nebius-have-plan"
+      },
+      {
+        "ticker": "META",
+        "changePct": 5.9,
+        "reason": "Rose in Friday's session; RTTNews reports a widespread global outage of Instagram, WhatsApp and Facebook, but the headline does not tie it to the move.",
+        "url": "https://www.nasdaq.com/articles/metas-instagram-whatsapp-facebook-face-widespread-global-outage"
+      },
+      {
+        "ticker": "ASML",
+        "changePct": 5.3,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/asml-vs-qualcomm-ai-bubble-fears-grow-which-semiconductor-giant-smarter-buy-2027"
+      },
+      {
+        "ticker": "IMSR",
+        "changePct": 5.1,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "IONQ",
+        "changePct": -3.4,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/ionq-50-nov-20-end-year-quantum-rally-sign-2027"
+      },
+      {
+        "ticker": "NFLX",
+        "changePct": 3.2,
+        "reason": "Rose in Friday's session after winning World Cup streaming rights, per The Motley Fool's market note.",
+        "url": "https://www.nasdaq.com/articles/stock-market-today-dec-11-netflix-rises-after-winning-world-cup-streaming-rights"
+      },
+      {
+        "ticker": "AMD",
+        "changePct": 3.1,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/why-amd-could-be-top-ai-stock-2027"
+      },
+      {
+        "ticker": "HOOD",
+        "changePct": -3.0,
+        "reason": "No headline found."
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14",
+        "note": "after the close"
+      },
+      {
+        "ticker": "MU",
+        "date": "2026-12-17",
+        "note": "after the close"
+      }
+    ],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-16",
+        "event": "Retail sales for November (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-23",
+        "event": "GDP for the third quarter, third estimate (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-24",
+        "event": "U.S. stock markets close early, at 1:00 p.m. ET",
+        "note": ""
+      },
+      {
+        "date": "2026-12-25",
+        "event": "U.S. stock markets closed for Christmas",
+        "note": ""
+      }
+    ],
+    "bearCase": {
+      "subject": "Broadcom",
+      "summary": "The Register's column argues that Broadcom's custom AI chips could teach its customers to cut it out. It says CEO Hock Tan's accusations of architectural inefficiency in general-purpose GPUs conveniently flatter Broadcom's own AI boom.",
+      "url": "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
+      "source": "The Register"
+    }
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+          "summary": "CNBC quotes JPMorgan global M&A chief Charlie Bouckaert saying AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+          "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+          "summary": "CNBC reports an analyst view that a cut to Nvidia's forecast for 2027 revenue growth, from 75% to between 55% and 60%, could reset investor expectations and help chip stocks find a bottom. It is the analyst's suggestion, not a company announcement.",
+          "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+          "source": "CNBC",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "The Anthropic post-IPO quiet period is over. Here’s how Wall Street banks are valuing the AI giant.",
+          "summary": "MarketWatch reports that the banks that underwrote Anthropic's stock-market offering are giving one word of advice now that the post-IPO quiet period is over: buy.",
+          "url": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+          "summary": "CNBC reports that BP has agreed a $3.6 billion deal to exit North Sea production after more than 60 years, ahead of its Strategy Day.",
+          "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+          "summary": "CNBC reports that Rio Tinto plans to invest an extra $4 billion in copper projects, with its CEO seeing opportunity in data center demand despite the AI sell-off.",
+          "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "PUCT signs off on 1.2GW AWS power deal at Vistra's Comanche Peak nuclear plant in Texas",
+          "summary": "Data Center Dynamics reports that Texas regulators signed off on a 1.2GW power deal between AWS and Vistra's Comanche Peak nuclear plant. The power is set to supply a planned AWS data center behind the meter.",
+          "url": "https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/",
+          "source": "Data Center Dynamics",
+          "tags": [
+            "VST",
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "AI demand drives Ciena revenue growth, but $10.9bn backlog sees supply chain pressures mount",
+          "summary": "Data Center Dynamics reports that AI demand is driving revenue growth at Ciena, but a $10.9bn backlog is putting supply chains under pressure. Inventory write-downs and supply-demand imbalances overshadowed the strong fiscal year.",
+          "url": "https://www.datacenterdynamics.com/en/news/ai-demand-drives-ciena-revenue-growth-but-109bn-backlog-sees-supply-chain-pressures-mount/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Custom AI chips could teach Broadcom's customers to cut it out",
+          "summary": "The Register's column looks at Broadcom's Q4 earnings and its CEO Hock Tan's criticism of general-purpose GPUs. It notes that the valuation gap between Broadcom and Nvidia has narrowed from around $3 trillion to $1.7 trillion since mid-2026.",
+          "url": "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
+          "source": "The Register",
+          "tags": [
+            "AVGO",
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Malaysia introduces new data center regulations including higher grid connection charges",
+          "summary": "Data Center Dynamics reports that Malaysia has introduced new data center regulations, including higher grid connection charges, and aims to stop speculative projects reserving capacity.",
+          "url": "https://www.datacenterdynamics.com/en/news/malaysia-introduces-new-data-center-regulations-including-higher-grid-connection-charges/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Of Runways and Roadmaps: Quantum Computing Companies Could Face Funding Gap Between Technical Advances and Commercial Payoffs, Study Finds",
+          "summary": "The Quantum Insider reports a study finding that seven publicly traded quantum computing companies hold about $7.8 billion in cash and investments, enough for roughly three years of operations at current spending rates.",
+          "url": "https://thequantuminsider.com/2026/12/14/of-runways-and-roadmaps-quantum-computing-companies-could-face-funding-gap-between-technical-advances-and-commercial-payoffs-study-finds/",
+          "source": "The Quantum Insider"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+          "summary": "The Register reports that ransomware crews are piling in on the Microsoft IIS flaw dubbed NemesIIS, and that researchers found evidence of US government compromises through a critical .NET flaw.",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+          "source": "The Register",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+          "summary": "BleepingComputer reports that attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks, using a flaw dubbed SoftSeal.",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+          "source": "BleepingComputer",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+          "summary": "The Record reports that Britain accused the signals intelligence arm of Russia's FSB of a cyberattack on its energy sector in June, and imposed sanctions on the unit.",
+          "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+          "source": "The Record"
+        },
+        {
+          "headline": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+          "summary": "The Record reports that the EU sanctioned a military cyber unit of Iran's Islamic Revolutionary Guard Corps and three officers over attacks that disrupted refrigeration systems at about 700 French supermarkets.",
+          "url": "https://therecord.media/iran-cyberattacks-france-eu",
+          "source": "The Record"
+        },
+        {
+          "headline": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
+          "summary": "The Record reports that LOT Polish Airlines confirmed hackers stole customer data after compromising a third-party supplier, the latest in a string of incidents affecting European aviation.",
+          "url": "https://therecord.media/poland-airline-cyberattack-europe",
+          "source": "The Record"
+        },
+        {
+          "headline": "Deloitte discloses data breach affecting employee payroll info",
+          "summary": "BleepingComputer reports that Deloitte is notifying employees that attackers accessed their payroll records and personal information in September.",
+          "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+          "source": "BleepingComputer"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Programmable Flow Protection is now generally available",
+          "summary": "Cloudflare says Programmable Flow Protection is generally available for Magic Transit. It lets teams filter custom UDP traffic with C programs verified by pfp-verifier, test logic locally, and replay PCAPs before rolling out rules.",
+          "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+          "source": "Cloudflare Blog",
+          "tags": [
+            "NET"
+          ]
+        },
+        {
+          "headline": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
+          "summary": "InfoQ reports AWS figures showing CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps. Download traffic peaked at 4.1 times its normal daily maximum, with cache hit ratios of 98.4% at edge locations and 99.5% within ISP networks.",
+          "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+          "source": "InfoQ Architecture",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response",
+          "summary": "InfoQ's Craig Risi argues that Microsoft's November 12-14, 2026, Microsoft 365 outage exposed significant weaknesses in the engineering practices behind its cloud infrastructure.",
+          "url": "https://www.infoq.com/news/2026/12/microsoft-outage-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales",
+          "summary": "InfoQ reports that DuckLabs introduced DuckDB Scales, an extension that runs a single analytical query across many nodes while keeping DuckDB's SQL dialect. It is a preview in Amazon Athena, with an open-source release planned for the first half of 2027.",
+          "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Kinference Adds Policy-Driven Inference Control to Kubernetes",
+          "summary": "InfoQ reports that Buoyant, the company behind the Linkerd service mesh, announced general availability of Kinference, an open source inference control plane for Kubernetes that sits on top of vLLM.",
+          "url": "https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Retire your Kafka consumer loop with Amazon MSK and AWS Lambda",
+          "summary": "The AWS Architecture Blog describes migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda, which moves polling, work claiming, retries and dead-lettering from code you operate into configuration you set.",
+          "url": "https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/",
+          "source": "AWS Architecture Blog"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Morning Headlines 12/14/26",
+          "summary": "HIStalk's morning headlines report that Kaiser Permanente nurses at 22 California locations gave notice of a two-day strike later this month over unsafe AI.",
+          "url": "https://histalk2.com/2026/12/13/morning-headlines-12-14-26/",
+          "source": "HIStalk"
+        },
+        {
+          "headline": "STAT+: Next-generation blood thinner from Bristol Myers Squibb, J&J fails another key trial ",
+          "summary": "STAT reports that Bristol Myers Squibb said its closely watched experimental blood thinner failed in a large Phase 3 trial.",
+          "url": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/?utm_campaign=rss",
+          "source": "STAT"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "As AI changes jobs, Microsoft sees a cautionary tale in a legendary tech industry flameout",
+          "summary": "GeekWire reports that at Microsoft's annual shareholder meeting, Brad Smith held up Digital Equipment Corp. as a company too slow to change. GeekWire's archive check found DEC tried voluntary buyouts before announcing layoffs in 1991.",
+          "url": "https://www.geekwire.com/2026/as-ai-changes-jobs-microsoft-sees-a-cautionary-tale-in-a-legendary-tech-industry-flameout/",
+          "source": "GeekWire",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "A look inside Mafix, the Seattle startup turning red-hot rocks into a carbon-removing fertilizer",
+          "summary": "GeekWire profiles Seattle startup Mafix, which heats rocks until they glow to make a silicon fertilizer meant to toughen crops and pull CO2 from the air.",
+          "url": "https://www.geekwire.com/2026/a-look-inside-mafix-the-seattle-startup-turning-red-hot-rocks-into-a-carbon-removing-fertilizer/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Trump's Florida G20 summit begins Monday with some notable absences",
+          "summary": "NPR reports that the G20 summit in Florida begins Monday without the Saudi Crown Prince, with Russian President Vladimir Putin attending only virtually and South Africa's President Cyril Ramaphosa barred by Trump.",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+          "source": "NPR"
+        },
+        {
+          "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "summary": "BBC News reports that Israel's new cabinet approved an inquiry into the 7 October 2023 attack, the first time the authorities' failures will be investigated.",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Xi Warns Europe Not to Try to Cut China Out",
+          "summary": "The New York Times reports that Xi Jinping warned Europe not to try to cut China out, playing down trade complaints as temporary difficulties while the region's trade deficit tops $1 billion a day.",
+          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "ECB And BOE Expected to Match Fed’s Hike, But Not Its Guidance",
+          "summary": "The Wall Street Journal reports that the ECB and the Bank of England are expected to raise rates Thursday, matching the Fed, but are unlikely to signal further increases in 2027.",
+          "url": "https://www.wsj.com/pro/central-banking/ecb-and-boe-expected-to-match-feds-hike-but-not-its-guidance-d0a2c83e?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
+          "summary": "NPR reports that an earthquake in northwestern China killed at least 62 people as rescuers searched for survivors in freezing temperatures.",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+          "source": "NPR"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
+          "summary": "The Hindu reports that retail inflation rose to a 25-month high of 6.2% in November 2026, with price rises spreading across categories. Wholesale inflation cooled marginally on lower oil prices but stayed in double digits.",
+          "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "India’s trade deficit jumps 335% to $33.5 billion in November 2026 on higher oil, gold and metal imports",
+          "summary": "The Hindu reports that India's trade deficit jumped 335% to $33.5 billion in November 2026 on higher oil, gold and metal imports.",
+          "url": "https://www.thehindu.com/business/Economy/india-trade-deficit-jumps-in-november-2026-on-higher-oil-gold-and-metal-imports/article71813757.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "55,000 H-1B visa slots may go empty every year under Trump’s ₹95-lakh fee plan. What it means for Indian applicants",
+          "summary": "Mint reports an NFAP estimate that a proposed $103,265 H-1B fee could leave 55,000 visa slots unused each year, cutting new petitions to 30,270 from the annual cap of 85,000.",
+          "url": "https://www.livemint.com/news/world/55000-h-1b-visa-slots-may-go-empty-every-year-under-trump-s-95-lakh-fee-plan-what-it-means-for-indian-applicants-11797256988274.html",
+          "source": "Mint"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Engineering has an agent ownership problem",
+          "summary": "LeadDev reports that 59% of organisations have suffered the same agent incident twice, under the headline that engineering has an agent ownership problem.",
+          "url": "https://leaddev.com/ai/engineering-has-an-agent-ownership-problem?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "AI coding tools broke the engineering career ladder",
+          "summary": "LeadDev asks where senior engineers will come from if AI coding tools have broken the engineering career ladder.",
+          "url": "https://leaddev.com/ai/ai-coding-tools-broke-the-engineering-career-ladder?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "Building a bare-metal cloud provider with 48 people: Railway",
+          "summary": "The Pragmatic Engineer interviews Railway founder Jake Cooper on how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
+          "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+          "source": "The Pragmatic Engineer"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Distributed systems",
+    "format": "explainer",
+    "title": "Rehearsing payment failure with a fake processor",
+    "body": "Payment systems are hard to test because the interesting behaviour lives at the edges: a processor that times out, a retry that arrives twice, a decline that comes back after the app has already moved on. You cannot ask a real processor to fail on demand, and you should not push production-scale load through one.\n\nLyft's answer, as InfoQ reports it, is a fake payment provider. It simulates processor failures, retries and other payment scenarios, which extends Lyft's production load testing to its payment services. Simulated riders run new workflows end to end without any real transactions. The fake is driven by token-based scenarios: the token a test presents tells the fake which behaviour to produce, so a test can ask for a slow response, a failure or a clean success without changing the code under test. InfoQ says record-and-replay and further payment simulations are planned.\n\nThe concept is old but worth stating plainly. A dependency you cannot control makes failure paths untestable, so you replace it with a stand-in you can control, and you put the control in the request rather than in a side channel. Because the fake sits where the real processor sits, the code under test, including timeouts, idempotency keys and retry budgets, runs the same path it runs in production.\n\nA concrete case: a checkout service retries a charge after a timeout. Against the fake, a scenario token makes the first call hang and the second succeed. The test then asserts that the customer was charged once, which is the property that matters.\n\nWhat to take into a design: give every external dependency a seam where a fake can attach; make fault scenarios selectable per request; and run the fake at production load, since retry storms and queue growth only show up there. Remember that a fake only models the failures you thought of, so keep a small number of tests against the real processor. This note is based on InfoQ's summary; the full page could not be opened today, so details beyond that summary, including the checkout example, are the editor's illustration of the technique.",
+    "url": "https://www.infoq.com/news/2026/12/lyft-fake-payment-provider/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "A few short strength workouts a week can bring significant health benefits, so brief sessions are worth scheduling even on busy days.",
+      "url": "https://www.nytimes.com/2026/12/14/well/move/strength-challenge-signup.html"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-14",
+      "note": "ORCL reports after the close"
+    },
+    {
+      "date": "2026-12-16",
+      "note": "Retail sales for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-17",
+      "note": "MU reports after the close"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "GDP for the third quarter, third estimate (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "U.S. stock markets close early, at 1:00 p.m. ET"
+    },
+    {
+      "date": "2026-12-25",
+      "note": "U.S. stock markets closed for Christmas"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 61,
+    "fetchesFailed": [
+      "The Seattle Times",
+      "The Indian Express",
+      "InfoQ"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
