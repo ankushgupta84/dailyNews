@@ -1,0 +1,601 @@
+{
+  "date": "2026-12-15",
+  "kind": "weekday",
+  "generatedAt": "2026-12-15T17:55:00Z",
+  "frontPage": [
+    {
+      "headline": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "summary": "Oracle beat on earnings and guidance, CNBC reports, as cloud revenue rose 80%. The company reported against a backdrop of rising capital costs.",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "source": "CNBC",
+      "whyItMatters": "The question for AI infrastructure buyers is now whether Oracle can fund and deliver capacity, not whether demand exists.",
+      "tags": [
+        "ORCL"
+      ]
+    },
+    {
+      "headline": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025. That erased all gains since the company announced Jensen Huang's return as CEO, CNBC reports.",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+      "source": "CNBC",
+      "whyItMatters": "A stock that has given back its leadership-change rally shows how much the AI supply chain's sentiment rests on one vendor.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Microsoft restores Azure storage after outage disrupts flights, school software and business apps",
+      "summary": "A failure in Microsoft's Azure Storage service disrupted cloud services around the world on Sunday, according to GeekWire. India's IndiGo canceled more than 260 flights, and Microsoft said it had restored services Sunday night.",
+      "url": "https://www.geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps/",
+      "source": "GeekWire",
+      "whyItMatters": "Storage is a dependency that many other services share, so a regional or global storage fault spreads well beyond the product that failed.",
+      "tags": [
+        "MSFT"
+      ]
+    },
+    {
+      "headline": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
+      "summary": "Britain's competition regulator imposed interim measures on Meta on Monday, less than a week after opening an investigation. It ordered Meta to stop blocking rival AI agents from WhatsApp immediately and to amend its terms within five working days, over concern that Meta favors its own AI offerings.",
+      "url": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
+      "source": "The Register",
+      "whyItMatters": "Platform access rules for third-party agents are becoming a regulatory matter, which affects how agent products are designed around closed messaging networks.",
+      "tags": [
+        "META"
+      ]
+    },
+    {
+      "headline": "The Deepening Challenges Facing A.I. Data Center Companies",
+      "summary": "The New York Times reports that young AI infrastructure companies known as neoclouds appear increasingly at risk as concerns about their financing rise.",
+      "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+      "source": "The New York Times",
+      "whyItMatters": "Capacity from financing-dependent providers carries counterparty risk that belongs in any multi-year GPU sourcing plan."
+    },
+    {
+      "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+      "summary": "Tesla said European Union countries voted in favor of its assisted driving system, and CNBC reports Tesla shares rose on the news.",
+      "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+      "source": "CNBC",
+      "whyItMatters": "Approval across the whole bloc replaces country-by-country permission, which is a template other driver-assist vendors will be measured against.",
+      "tags": [
+        "TSLA"
+      ]
+    },
+    {
+      "headline": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "summary": "An international law enforcement operation against the Akira ransomware gang led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency, BleepingComputer reports.",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "source": "BleepingComputer",
+      "whyItMatters": "Takedowns disrupt infrastructure but rarely end a group, so detection and recovery planning for ransomware still has to assume reappearance."
+    },
+    {
+      "headline": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear",
+      "summary": "President Trump and Indian Prime Minister Narendra Modi signed a trade deal under which India plans to buy $500 billion in U.S. goods over five years, the Wall Street Journal reports. Tariff details remain unclear.",
+      "url": "https://www.wsj.com/economy/trade/u-s-and-india-sign-trade-deal-with-tariff-details-still-unclear-6c647b45?mod=rss_worldnews",
+      "source": "The Wall Street Journal",
+      "whyItMatters": "With tariff terms still unset, the effect on Indian technology services and U.S. suppliers cannot yet be judged."
+    }
+  ],
+  "watchlist": {
+    "asOf": "Dec 14 close",
+    "movers": [
+      {
+        "ticker": "ONDS",
+        "changePct": -7.0,
+        "reason": "No clear catalyst reported. Zacks asked in a piece whether the stock can rebound in 2027; the headline does not explain the drop.",
+        "url": "https://www.nasdaq.com/articles/ondas-down-48-year-can-stock-rebound-2027"
+      },
+      {
+        "ticker": "MARA",
+        "changePct": -5.6,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "RBRK",
+        "changePct": -4.5,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "META",
+        "changePct": -4.1,
+        "reason": "France's Autorité De La Concurrence fined Meta €275 million over advertising, RTTNews reports; the headline does not tie the fine to the move.",
+        "url": "https://www.nasdaq.com/articles/frances-autorite-de-la-concurrence-fines-meta-eu275-million-over-advertising"
+      },
+      {
+        "ticker": "NFLX",
+        "changePct": -4.0,
+        "reason": "The Motley Fool's Dec. 14 market note says Netflix fell on an analyst price target cut and heavy sports rights spending.",
+        "url": "https://www.nasdaq.com/articles/stock-market-today-dec-14-netflix-falls-analyst-price-target-cut-and-heavy-sports-rights"
+      },
+      {
+        "ticker": "TSLA",
+        "changePct": 3.8,
+        "reason": "No Tesla-specific headline explains the gain. Barchart's wrap says stocks were higher as a busy week began, which is market-wide.",
+        "url": "https://www.nasdaq.com/articles/stocks-higher-busy-week-begins"
+      },
+      {
+        "ticker": "WDC",
+        "changePct": 3.8,
+        "reason": "Zacks reports WDC unveiled TrackFlex; the headline does not tie the launch to the move.",
+        "url": "https://www.nasdaq.com/articles/wdc-unveils-trackflex-can-it-fuel-ultrasmr-adoption-storage-business"
+      },
+      {
+        "ticker": "ASML",
+        "changePct": -3.2,
+        "reason": "No clear catalyst reported.",
+        "url": "https://www.nasdaq.com/articles/asml-vs-qualcomm-ai-bubble-fears-grow-which-semiconductor-giant-smarter-buy-2027"
+      },
+      {
+        "ticker": "NVDA",
+        "changePct": -3.1,
+        "reason": "Sector-wide: Barchart's wrap says chip stocks crumbled.",
+        "url": "https://www.nasdaq.com/articles/stocks-end-lower-chip-stocks-crumble"
+      },
+      {
+        "ticker": "APLD",
+        "changePct": -3.0,
+        "reason": "Applied Digital completed an offering of $1.49 billion in senior secured notes, Fintel reports; the headline does not tie the offering to the move.",
+        "url": "https://www.nasdaq.com/articles/applied-digital-corporation-completes-offering-149-billion-senior-secured-notes"
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "MU",
+        "date": "2026-12-17",
+        "note": "after the close"
+      }
+    ],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-16",
+        "event": "Retail sales for November (8:30 a.m. ET)",
+        "note": "Consumer demand read, a day after wholesale prices."
+      },
+      {
+        "date": "2026-12-23",
+        "event": "GDP for the third quarter, third estimate (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)",
+        "note": "The inflation gauge to watch."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "U.S. stock markets close early, at 1:00 p.m. ET",
+        "note": ""
+      },
+      {
+        "date": "2026-12-25",
+        "event": "U.S. stock markets closed for Christmas",
+        "note": ""
+      }
+    ],
+    "bearCase": {
+      "subject": "Oracle's AI-computing business",
+      "summary": "The Wall Street Journal argues that the period between now and when Oracle starts generating cash from its AI-computing business looks more uncertain than it did several months ago.",
+      "url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc?mod=rss_Technology",
+      "source": "The Wall Street Journal"
+    },
+    "earningsDeepDive": {
+      "ticker": "ORCL",
+      "results": "Oracle reported earnings per share of 1.68 against a consensus forecast of 1.56, a surprise of 7.69%, for the quarter ended Nov 2026.",
+      "guidance": "CNBC reports Oracle beat on guidance as well. Semafor reports the company's co-CEO said demand is no longer the industry's biggest risk; the risk is whether compute actually gets built.",
+      "quotes": [],
+      "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories"
+    }
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom",
+          "summary": "MarketWatch, citing a published report, says Nvidia gave Amazon 364 days to pay for deliveries of its graphics processing units.",
+          "url": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "whyItMatters": "Extended payment terms from the chip supplier point to how much of the AI build-out is being financed rather than paid for in cash.",
+          "tags": [
+            "NVDA",
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+          "summary": "CNBC reports wholesale prices fell 0.1% in November, while the core measure excluding food and energy rose 0.4%. Underlying pressures remained.",
+          "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
+          "summary": "MarketWatch reports wholesale costs fell in November on cheaper oil, but price pressure in the core of the economy persisted, especially in equipment tied to artificial intelligence.",
+          "url": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
+          "summary": "The Wall Street Journal reports cryptocurrencies fell as investors rotated out of risk assets. The dollar reached a fresh 21-month high on safe-haven demand and bets on further Federal Reserve rate hikes.",
+          "url": "https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "AstraZeneca to Buy U.S. Obesity Specialist Rhythm for Up to $11.2 Billion",
+          "summary": "The Wall Street Journal reports AstraZeneca agreed to buy U.S. obesity specialist Rhythm for up to $11.2 billion, expanding into rare obesity treatments.",
+          "url": "https://www.wsj.com/business/deals/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion-926283b8?mod=rss_Technology",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+          "summary": "CNBC reports Pfizer issued a soft 2027 forecast, citing a $5 billion year-over-year revenue hit from the loss of exclusivity of certain older products.",
+          "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Oracle completes OpenAI's Abilene Stargate campus in Texas ahead of schedule",
+          "summary": "Data Center Dynamics reports Oracle completed OpenAI's Abilene Stargate campus in Texas ahead of schedule, in the same report that carries the company's quarterly results.",
+          "url": "https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/",
+          "source": "Data Center Dynamics",
+          "whyItMatters": "Delivery ahead of schedule is the evidence behind the Oracle earnings reaction.",
+          "tags": [
+            "ORCL"
+          ]
+        },
+        {
+          "headline": "CoreWeave secures further $4.3 billion credit facility for GPU purchases",
+          "summary": "CoreWeave secured a further $4.3 billion credit facility for GPU purchases, Data Center Dynamics reports. It adds to more than $14 billion already secured this year.",
+          "url": "https://www.datacenterdynamics.com/en/news/coreweave-secures-further-43-billion-credit-facility-for-gpu-purchases/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Backblaze says AI hard disk shortage limits its choice of drives",
+          "summary": "The Register reports that Backblaze says a shortage of hard disks for AI limits its choice of drives, as hyperscaler appetite for smaller models pushes the storage company toward higher capacities.",
+          "url": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
+          "source": "The Register",
+          "whyItMatters": "Storage supply is tightening alongside GPUs, which affects cost planning for data-heavy workloads.",
+          "tags": [
+            "WDC"
+          ]
+        },
+        {
+          "headline": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+          "summary": "The Wall Street Journal reports that Chinese AI startup DeepSeek upgraded its workhorse model, and that the model was trained on Nvidia and Huawei Technologies chips.",
+          "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec?mod=rss_Technology",
+          "source": "The Wall Street Journal",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+          "summary": "CNBC reports Perimeter Compute raised $41 million in seed funding to turn offices, hotels and warehouses into mini data centers.",
+          "url": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "IBM targeting $30bn in annual quantum revenue within a decade, with $5bn in orders expected by 2030",
+          "summary": "Data Center Dynamics reports IBM is targeting $30bn in annual quantum revenue within a decade, with $5bn in orders expected by 2030.",
+          "url": "https://www.datacenterdynamics.com/en/news/ibm-targeting-30bn-in-annual-quantum-revenue-within-a-decade-with-5bn-in-orders-expected-by-2030/",
+          "source": "Data Center Dynamics"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "Hackers automate NemesIIS exploitation with self-spreading malware",
+          "summary": "BleepingComputer reports new attacks use self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS flaw, tracked as CVE-2026-142748.",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+          "source": "BleepingComputer",
+          "whyItMatters": "Automated spread shortens the window between disclosure and mass exploitation for any internet-facing IIS host.",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+          "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Official Windows Mailbird installer compromised to push malware",
+          "summary": "BleepingComputer reports that an official installer and update packages for the Mailbird email client were modified in a supply-chain attack that delivered malware giving attackers access to Windows systems.",
+          "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days",
+          "summary": "Wiz Research hosted ZeroDay.Cloud at Black Hat Europe, where researchers exploited open-source software that underpins cloud and AI infrastructure. The results page reports $810,000 awarded across 12 confirmed zero-days.",
+          "url": "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
+          "source": "Wiz Blog"
+        },
+        {
+          "headline": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
+          "summary": "The Block reports that Ledger detailed a randomness flaw affecting certain crypto wallet apps in a postmortem. The flaw could allow attackers to recover private keys.",
+          "url": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+          "source": "The Block"
+        },
+        {
+          "headline": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+          "summary": "CNBC reports Principal Financial Group said on Tuesday its core systems have been restored after a roughly 12-day outage, and that 401(k) customers can transact again.",
+          "url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Cloudflare Cuts DNS Build Delay and Memory Use with Targeted Zone Builds",
+          "summary": "Cloudflare extended targeted DNS builds to some zone-setting changes and combined queued work in one scheduler, InfoQ reports. The company reported an 85% reduction in peak Zone Builder memory.",
+          "url": "https://www.infoq.com/news/2026/12/cloudflare-targeted-dns-builds/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "whyItMatters": "Rebuilding only what a change touches is the general pattern for control planes that outgrow full recomputation."
+        },
+        {
+          "headline": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
+          "summary": "AWS introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables, now in preview, InfoQ reports. It continuously replicates data from Aurora PostgreSQL to S3 Tables.",
+          "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "Lyft Extends Production Load Testing to Payment Services with Fake Provider",
+          "summary": "InfoQ reports Lyft built a fake payment provider to simulate processor failures, retries and payment scenarios. It extends production load testing to payment services.",
+          "url": "https://www.infoq.com/news/2026/12/lyft-fake-payment-provider/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Programmable Flow Protection is now generally available",
+          "summary": "Cloudflare says Programmable Flow Protection is generally available for Magic Transit. It lets customers filter custom UDP traffic with C programs verified by pfp-verifier, test logic locally and replay packet captures.",
+          "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+          "source": "Cloudflare Blog",
+          "tags": [
+            "NET"
+          ]
+        },
+        {
+          "headline": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+          "summary": "AWS open-sourced the Agent Tokenomics Framework, a reference implementation for controlling the token cost of multi-agent applications on Amazon Bedrock AgentCore, InfoQ reports.",
+          "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "tags": [
+            "AMZN"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Abridge brings traditional dictation, clinical AI together in new desktop tool",
+          "summary": "Fierce Healthcare reports Abridge rolled out a desktop experience that combines traditional medical dictation, AI-generated clinical notes and an AI-powered clinical assistant in one platform.",
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/abridge-brings-traditional-dictation-clinical-ai-together-new-desktop-tool",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "Current Health raises $17M to scale AI platform for advanced cancer therapies",
+          "summary": "Current Health raised $17 million to expand its advanced therapy monitoring business, eighteen months after co-founder Christopher McGhee reacquired it from Best Buy, Fierce Healthcare reports.",
+          "url": "https://www.fiercehealthcare.com/health-tech/current-health-raises-17m-scale-ai-platform-advanced-cancer-therapies",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "Lawmakers are now turning their focus to health reform. Here are 3 key elements",
+          "summary": "Fierce Healthcare reports that, with a bill to avoid a government shutdown passed, lawmakers are turning to health priorities set aside for the stopgap funding bill.",
+          "url": "https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "How Pittsburgh scientists are helping hospitals catch infections before they spread",
+          "summary": "The Conversation reports that a Pittsburgh hospital's genomic surveillance program caught outbreaks as small as 2 patients, preventing an estimated 62 infections in 2 years.",
+          "url": "https://theconversation.com/how-pittsburgh-scientists-are-helping-hospitals-catch-infections-before-they-spread-294626",
+          "source": "The Conversation"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Seattle startup Neuralwatt lands $7M to help data centers squeeze more AI out of the power they already have",
+          "summary": "GeekWire reports Seattle startup Neuralwatt raised $7 million for software that lets AI run on less electricity. Data centers often run at about half the power they have already lined up, the report says.",
+          "url": "https://www.geekwire.com/2026/seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squeeze-more-ai-out-of-the-power-they-already-have/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Amazon’s 30-minute delivery service reaches 300 U.S. communities in race against Walmart and DoorDash",
+          "summary": "GeekWire reports Amazon's 30-minute delivery service, Amazon Now, is available in more than 300 U.S. cities and towns across 18 states, up from a few dozen earlier this year.",
+          "url": "https://www.geekwire.com/2026/amazons-30-minute-delivery-service-reaches-300-u-s-communities-in-race-against-walmart-and-doordash/",
+          "source": "GeekWire",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "E-bike lawsuit could test whether Amazon is liable for what its AI shopping assistant says",
+          "summary": "GeekWire reports an e-bike maker is suing Amazon in federal court, alleging its store and AI shopping assistant wrongly present electric motorcycles as e-bikes.",
+          "url": "https://www.geekwire.com/2026/e-bike-lawsuit-could-test-whether-amazon-is-liable-for-what-its-ai-shopping-assistant-says/",
+          "source": "GeekWire",
+          "whyItMatters": "The suit asks whether a company answers for what its own AI assistant tells shoppers.",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "AI may impact 874,600 Washington jobs, but state still projects growth for software developers",
+          "summary": "GeekWire reports a state study says AI may impact 874,600 Washington jobs, with software developers the largest exposed group. The state still projects growth for software developer jobs.",
+          "url": "https://www.geekwire.com/2026/study-ai-may-impact-1-in-4-washington-jobs-yet-state-projects-growth-for-software-developers/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
+          "summary": "BBC News reports Russia and Ukraine will swap 3,000 prisoners in Belarus on Tuesday and Wednesday, the largest exchange of the war, after the swap was agreed in talks in Abu Dhabi last month.",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+          "summary": "NPR reports Putin told the G20 in a video address that Russia is open to peace with Ukraine, and that his address and the outcry from European leaders highlighted his defiance of international pressure.",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+          "source": "NPR"
+        },
+        {
+          "headline": "China’s Economy Sputters Further, Leaving Exports as the Only Plus",
+          "summary": "The Wall Street Journal reports China's economy sputtered further, with an investment drought in property worsening while overseas demand keeps factories healthy.",
+          "url": "https://www.wsj.com/world/china/chinas-economy-sputters-further-leaving-exports-as-the-only-plus-eeb3710f?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+          "summary": "NPR reports Super Micro dramatically ramped up its Washington lobbying this year, hiring top firms to weigh in on export controls as scrutiny of the flow of advanced Nvidia AI chips grew.",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+          "source": "NPR",
+          "tags": [
+            "SMCI",
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "The Morning Risk Report: The Dutch Are Angry at U.S. Chip Policing",
+          "summary": "The Wall Street Journal's Morning Risk Report says the Dutch are angry at U.S. chip policing, and that the U.S. is curbing quantum tech exports.",
+          "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-the-dutch-are-angry-at-u-s-chip-policing-c21b471a?mod=rss_Technology",
+          "source": "The Wall Street Journal",
+          "tags": [
+            "ASML"
+          ]
+        },
+        {
+          "headline": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+          "summary": "The Record reports the European Union sanctioned a military cyber unit of Iran's Islamic Revolutionary Guard Corps and three of its officers over attacks that disrupted refrigeration systems at about 700 French supermarkets.",
+          "url": "https://therecord.media/iran-cyberattacks-france-eu",
+          "source": "The Record"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "India-U.S. deal moves forward, but tariffs not set and other terms largely the same as in February",
+          "summary": "The Hindu reports the new joint statement and supporting documents show the latest version of the interim India-U.S. trade deal does not differ in substance from what was agreed in February 2026. Tariffs are not set.",
+          "url": "https://www.thehindu.com/business/Economy/india-us-deal-moves-forward-but-tariffs-not-set-and-other-terms-largely-the-same-as-in-february/article71816993.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Stock markets end lower on elevated domestic inflation, weak global trends",
+          "summary": "The Hindu reports the Sensex fell 0.17% to 84,459.91 and the Nifty 0.12% to 25,900.60 after retail inflation rose to 6.17% in November and global markets weakened.",
+          "url": "https://www.thehindu.com/business/stock-markets-end-lower-on-elevated-domestic-inflation-weak-global-trends/article71817815.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
+          "summary": "The Hindu quotes the EU ambassador to India saying a free trade agreement is about to be signed and that the two sides must conclude a bilateral investment treaty soon.",
+          "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Gadkari rules out driverless cars in India, cites threat to jobs",
+          "summary": "Mint reports Road Transport Minister Nitin Gadkari ruled out driverless cars in India, citing a threat to jobs, and said cab aggregator and delivery services could together generate around 200 million employment opportunities.",
+          "url": "https://www.livemint.com/news/gadkari-rules-out-driverless-cars-in-india-cites-threat-to-jobs-11797335819468.html",
+          "source": "Mint"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "AI makes bad code look good",
+          "summary": "LeadDev argues that AI makes bad code look good, and sets out how to keep it out of code review.",
+          "url": "https://leaddev.com/ai/ai-makes-bad-code-look-good?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "Engineering has an agent ownership problem",
+          "summary": "LeadDev reports that 59% of organizations have suffered the same agent incident twice, and argues engineering has an agent ownership problem.",
+          "url": "https://leaddev.com/ai/engineering-has-an-agent-ownership-problem?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "Building a bare-metal cloud provider with 48 people: Railway",
+          "summary": "The Pragmatic Engineer interviews Railway founder Jake Cooper on how a team of fewer than 50 built a bare-metal cloud, runs it remotely and gives engineers room to work with AI.",
+          "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+          "source": "The Pragmatic Engineer"
+        },
+        {
+          "headline": "The best engineers will write less code",
+          "summary": "LeadDev argues that AI is changing what it means to be a great engineer, and that the best engineers will write less code.",
+          "url": "https://leaddev.com/software-quality/the-best-engineers-will-write-less-code?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Security",
+    "format": "explainer",
+    "title": "Rotating a credential is not revoking trust",
+    "body": "When a build pipeline deploys to your cloud account, there are two things worth keeping apart: the credential it holds, and the trust that let it obtain that credential. Rotation fixes the first. It does nothing about the second.\n\nModern CI/CD systems rarely store long-lived cloud keys. Instead they use federation. The pipeline platform issues a signed identity token, and your cloud provider has a rule, usually called a trust policy, that says: if a token from this issuer, for this subject, with this audience, is presented, hand back short-lived credentials for this role. That is a good design because there is nothing to leak for long. It also means the real access control lives in the trust policy, not in any secret.\n\nThis is the point BleepingComputer's piece, written with Token Security after the HCP Terraform incident, makes: environments that trust an external CI/CD platform to issue credentials carry a risk that rotating credentials cannot remove. If the platform itself is compromised, the attacker can ask for fresh tokens, and your cloud will keep honouring them. Rotating what was already issued only resets the clock.\n\nA concrete example. Suppose a role trusts any token whose issuer is your pipeline provider and whose subject matches a broad pattern such as every repository in an organisation. A compromise of the provider, or of one repository, now reaches every role behind that pattern. Revoking the old credentials leaves the same door open.\n\nWhat to take into a design:\n\nFirst, inventory federated trust. List every identity provider and every role that accepts it, and who can change those rules.\n\nSecond, narrow each policy to a specific issuer, subject, branch or environment and audience, so that one compromised project cannot assume another project's role.\n\nThird, practise revocation. Know how to disable a provider or edit a trust policy quickly, and test that deployments fail closed, not open.\n\nFourth, log token exchanges. During an investigation, the question is which identities obtained credentials and when, which only the trust-exchange logs can answer.\n\nThe lesson generalises: treat the sentence 'we trust that system to vouch for callers' as an access grant, with an owner, a scope and an exit plan.",
+    "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "A few short strength workouts a week can have big health benefits, according to The New York Times' Well section, which is running a January challenge for people who want to get stronger in 2027. Short sessions are easy to fit around a desk-bound week.",
+      "url": "https://www.nytimes.com/2026/12/14/well/move/strength-challenge-signup.html"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-16",
+      "note": "Retail sales for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-17",
+      "note": "MU reports earnings after the close"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "GDP for the third quarter, third estimate (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "U.S. stock markets close early, at 1:00 p.m. ET"
+    },
+    {
+      "date": "2026-12-25",
+      "note": "U.S. stock markets closed for Christmas"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 59,
+    "fetchesFailed": [
+      "The Seattle Times",
+      "The Indian Express",
+      "Martin Fowler",
+      "Google Project Zero",
+      "BleepingComputer"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
