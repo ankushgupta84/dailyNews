@@ -1,0 +1,572 @@
+{
+  "date": "2026-12-16",
+  "kind": "weekday",
+  "generatedAt": "2026-12-16T15:31:39Z",
+  "frontPage": [
+    {
+      "headline": "Apple announces $8.5 billion deal with Micron for memory",
+      "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia, CNBC reports. The deal is valued at $8.5 billion.",
+      "whyItMatters": "A US-built memory supply agreement lands the day before Micron reports earnings, giving the memory cycle a concrete data point.",
+      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "source": "CNBC",
+      "tags": [
+        "MU",
+        "AAPL"
+      ]
+    },
+    {
+      "headline": "New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+      "summary": "New York's attorney general is probing Nvidia, the Wall Street Journal reports. The state inquiry focuses on what Nvidia's board and leaders knew about the CEO's relationship with a former Megaspeed executive and dealings with her company.",
+      "whyItMatters": "Governance scrutiny at the main GPU supplier has become a regulatory matter, which is a risk factor for anyone planning around its roadmap.",
+      "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_Technology",
+      "source": "The Wall Street Journal",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+      "summary": "Four states sued Anthropic, OpenAI, Meta, SpaceX and Alphabet over safety concerns, CNBC reports. The attorneys general are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
+      "whyItMatters": "Mandatory independent oversight, if a court granted it, would become a compliance input for the model providers that cloud and security teams build on.",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "source": "CNBC",
+      "tags": [
+        "META",
+        "GOOGL"
+      ]
+    },
+    {
+      "headline": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
+      "summary": "Unidentified hackers have built a computer worm that exploits the critical Microsoft vulnerability NemesIIS, letting the malware spread automatically between vulnerable web servers, The Record reports. Microsoft confirmed the worm on Tuesday.",
+      "whyItMatters": "A self-spreading exploit turns patch latency into the main variable for any internet-facing Windows web tier.",
+      "url": "https://therecord.media/nemesiis-autohunt",
+      "source": "The Record",
+      "tags": [
+        "MSFT"
+      ]
+    },
+    {
+      "headline": "Wall Street under pressure as 2026 gains slip away",
+      "summary": "Wall Street is under pressure, CNBC reports, with the major averages on the verge of losing their gains for the year.",
+      "whyItMatters": "A flat-to-negative year leaves technology valuations leaning on the next batch of earnings, starting with Micron on Thursday.",
+      "url": "https://www.cnbc.com/2026/12/16/briefing-room-stock-markets-sell-off.html",
+      "source": "CNBC",
+      "tags": [
+        "MU"
+      ]
+    },
+    {
+      "headline": "Databricks Hits $236 Billion Valuation With New Investment",
+      "summary": "Databricks is raising $4 billion at a $236 billion valuation, the Wall Street Journal reports. The startup has reached an annual revenue run rate of $8 billion.",
+      "whyItMatters": "Investors are still paying up for data and AI platform vendors even as public indexes slip, which says where they expect enterprise spending to concentrate.",
+      "url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?mod=rss_Technology",
+      "source": "The Wall Street Journal"
+    }
+  ],
+  "watchlist": {
+    "asOf": "Dec 15 close",
+    "movers": [
+      {
+        "ticker": "NET",
+        "changePct": 10.3,
+        "reason": "The Motley Fool published \"Why Cloudflare Stock Zoomed More Than 10% Higher Today\" on the session; the headline does not state the cause.",
+        "url": "https://www.nasdaq.com/articles/why-cloudflare-stock-zoomed-more-10-higher-today"
+      },
+      {
+        "ticker": "ORCL",
+        "changePct": 9.9,
+        "reason": "Zacks says Oracle jumped 10% following its Q2 earnings beat.",
+        "url": "https://www.nasdaq.com/articles/etfs-focus-oracle-jumps-10-following-q2-earnings-beat"
+      },
+      {
+        "ticker": "INFQ",
+        "changePct": 7.3,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "RBRK",
+        "changePct": 7.3,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "IONQ",
+        "changePct": 4.8,
+        "reason": "Zacks reported that IonQ deepened its partnership with Honeywell on quantum navigation; the headline does not tie the news to the move.",
+        "url": "https://www.nasdaq.com/articles/ionq-deepens-partnership-honeywell-quantum-navigation"
+      },
+      {
+        "ticker": "HOOD",
+        "changePct": -4.5,
+        "reason": "Market-wide: a Barchart wrap says stocks turned lower as Fed angst pushed bond yields higher. The headline does not mention Robinhood.",
+        "url": "https://www.nasdaq.com/articles/stocks-turn-lower-fed-angst-pushes-bond-yields-higher"
+      },
+      {
+        "ticker": "IMSR",
+        "changePct": 3.8,
+        "reason": "No headline found."
+      },
+      {
+        "ticker": "NVDA",
+        "changePct": -3.6,
+        "reason": "A Motley Fool headline notes Nvidia stock is down 33% in 2026; no headline names a cause for the session's drop.",
+        "url": "https://www.nasdaq.com/articles/nvidia-stock-down-33-2026-it-buy-new-year"
+      },
+      {
+        "ticker": "SOFI",
+        "changePct": -3.3,
+        "reason": "Zacks says SoFi fell more steeply than the broader market; the headline gives no cause.",
+        "url": "https://www.nasdaq.com/articles/sofi-technologies-inc-sofi-falls-more-steeply-broader-market-what-investors-need-know"
+      }
+    ],
+    "earnings": [
+      {
+        "ticker": "MU",
+        "date": "2026-12-17",
+        "note": "after the close"
+      }
+    ],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-16",
+        "event": "Retail sales for November (8:30 a.m. ET)",
+        "note": "Watch whether the strength in consumer spending persists"
+      },
+      {
+        "date": "2026-12-23",
+        "event": "GDP for the third quarter, third estimate (8:30 a.m. ET)",
+        "note": "Final read on third-quarter growth"
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)",
+        "note": "Watch the PCE inflation reading"
+      },
+      {
+        "date": "2026-12-24",
+        "event": "U.S. stock markets close early, at 1:00 p.m. ET",
+        "note": "Shortened session"
+      },
+      {
+        "date": "2026-12-25",
+        "event": "U.S. stock markets closed for Christmas",
+        "note": ""
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Plunging gas prices give shoppers a boost. Retail sales rose sharply and pointed to a strong economy.",
+          "summary": "Sales at most US retailers rose sharply in November as the holiday shopping season kicked into full gear, MarketWatch reports. A plunge in gasoline prices gave shoppers an unexpected boost.",
+          "whyItMatters": "A strong consumer print complicates any case for easing at a time when other reports in this edition describe markets expecting further Fed rate hikes.",
+          "url": "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+          "summary": "Homebuilder sentiment in December dropped to a 15-year low, CNBC reports, as builders struggle with higher interest rates, economic uncertainty and higher costs.",
+          "whyItMatters": "Housing is where rate sensitivity shows first, and builders are now warning it could weigh on the wider economy next year.",
+          "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Apple is capping Siri AI just as it gives users more reasons to try it",
+          "summary": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, CNBC reports. The move creates a new way to monetize AI through its existing services business.",
+          "whyItMatters": "Gating AI by subscription tier is a template other platform owners can copy to cover inference costs.",
+          "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+          "source": "CNBC",
+          "tags": [
+            "AAPL"
+          ]
+        },
+        {
+          "headline": "Oil Futures Pick Up From Four-Month Lows",
+          "summary": "Oil futures were gaining after settling yesterday at their lowest level since early August, the Wall Street Journal reports. The market is still balancing an ample supply outlook against Middle East shipping risks.",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+          "summary": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows, The Block reports.",
+          "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+          "source": "The Block"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+          "summary": "Samsung is raising its Texas spending to $133 billion for three new U.S. chip plants, CNBC reports, as the Texas fab race heats up.",
+          "whyItMatters": "Fab announcements are multi-year commitments; the near-term signal is how much leading-edge and memory capacity buyers expect to need.",
+          "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
+          "summary": "AWS signed an agreement with the Singapore Economic Development Board to establish 100MW of data center capacity, Data Center Dynamics reports.",
+          "whyItMatters": "Cloud expansion is increasingly negotiated in megawatts with governments, because power has become the scarce input.",
+          "url": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/",
+          "source": "Data Center Dynamics",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+          "summary": "Fly.io released Sprites 2.0, an upgrade to its sandboxing product, Simon Willison writes. He used it to add sandboxed code execution to Datasette Agent, for tasks such as importing arbitrary data and running cleanup that SQL queries alone cannot express.",
+          "whyItMatters": "Pluggable sandbox backends are becoming the normal way to let an agent run code without handing it the host.",
+          "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+          "source": "Simon Willison"
+        },
+        {
+          "headline": "Dynamic Weird Machine Programming",
+          "summary": "OpenAI says it used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. It says some flaws may be more reliably exploitable than previously thought.",
+          "whyItMatters": "If AI-assisted analysis raises the reliability of exploits for known bugs, triage that rests on 'hard to exploit' needs another look.",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "source": "OpenAI News"
+        },
+        {
+          "headline": "How US and Chinese LLMs Build on Each Other",
+          "summary": "The article traces where components of modern LLM architectures came from and how those ideas traveled between research labs, with a focus on US and Chinese models.",
+          "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+          "source": "Ahead of AI"
+        },
+        {
+          "headline": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+          "summary": "The newsletter's summary says OpenAI's Skydive makes realtime computer use 10x-26x faster, and asks what changes when a person and the model can use the same Mac at the same time.",
+          "whyItMatters": "Agents that share a live desktop with a person raise new questions about permissions and audit trails.",
+          "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+          "source": "Latent Space"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+          "summary": "The US Cybersecurity and Infrastructure Security Agency warned on Tuesday that ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, BleepingComputer reports.",
+          "whyItMatters": "Active ransomware use moves this flaw from a patch-when-convenient item to an emergency for virtualized estates.",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Allstate blames service disruptions on AI-driven cyberattacks",
+          "summary": "Allstate blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks,\" BleepingComputer reports.",
+          "whyItMatters": "This is the company's own attribution; the technical details, when they appear, will show whether it is a new class of attack or familiar intrusion at higher speed.",
+          "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+          "summary": "Hundreds of organizations were affected by a supply-chain attack on the update infrastructure for SerDia, software used to diagnose DEUTZ engines, BleepingComputer reports. The attack delivered information-stealing malware.",
+          "whyItMatters": "Update channels for niche diagnostic tools are the same supply-chain surface as mainstream software, often with less scrutiny.",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+          "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, BleepingComputer reports. It establishes persistent access in just 18 seconds.",
+          "whyItMatters": "Automation at this speed favors phishing-resistant authentication over detection after the fact.",
+          "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+          "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "New York orders utilities to improve encryption, develop manual operation plans",
+          "summary": "New York utility regulators warned that advances in cryptanalysis by artificial intelligence models \"pose new threats to cybersecurity systems,\" Utility Dive reports. Utilities must adopt post-quantum cryptography for the most critical systems by March 15, 2027.",
+          "whyItMatters": "A regulator setting a dated post-quantum deadline for critical infrastructure is the kind of mandate that later reaches vendors and cloud providers.",
+          "url": "https://www.utilitydive.com/news/new-york-orders-utilities-to-improve-encryption-develop-manual-operation-p/877366/",
+          "source": "Utility Dive"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+          "summary": "Cloudflare says OIDC bindings let Workers authenticate to AWS, Google Cloud, Anthropic and OpenAI with zero static keys. The design keeps OIDC JWTs and short-lived access tokens out of the Worker's code, logs and dependencies.",
+          "whyItMatters": "Keeping the token out of the workload's own address space removes a leak path that many workload-identity setups still leave open.",
+          "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+          "source": "Cloudflare Blog",
+          "tags": [
+            "NET"
+          ]
+        },
+        {
+          "headline": "Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture",
+          "summary": "Cloudflare has shared the engineering behind scaling Artifacts, its Git hosting service, to more than 40 million repositories after a fivefold increase in 90 days, InfoQ reports. It now handles approximately 1.5 billion operations per month, driven largely by development platforms creating small, short-lived repositories on demand.",
+          "whyItMatters": "Agent-driven workloads create many tiny, short-lived repositories, a load profile unlike human Git use that will shape storage design.",
+          "url": "https://www.infoq.com/news/2026/12/cloudflare-git/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "tags": [
+            "NET"
+          ]
+        },
+        {
+          "headline": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+          "summary": "GitHub introduced the open Agent Host Protocol, which lets AI agent sessions continue across editors, mobile apps and cloud environments, InfoQ reports. It uses URI-identified channels and reducer-based state to synchronize clients and reconcile interrupted actions, with TypeScript and Rust implementations.",
+          "whyItMatters": "Session state that outlives any one client is a new thing to secure and audit, not just a convenience.",
+          "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "So much crawling goes to waste. We looked at how to make it smarter.",
+          "summary": "Cloudflare measured that about one in three crawler requests fetches something the crawler already has. The post sets out why this happens and what would help crawlers return only when something has changed.",
+          "whyItMatters": "Wasted fetches are largely a client-side discipline problem, which makes the fix cheap for crawler operators.",
+          "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+          "source": "Cloudflare Blog",
+          "tags": [
+            "NET"
+          ]
+        },
+        {
+          "headline": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
+          "summary": "Jaeger, the CNCF-graduated distributed tracing project, previewed its first integrated AI-assisted troubleshooting and GenAI observability experience in v2.22, InfoQ reports. It combines a natural-language assistant, native Model Context Protocol tools, reusable diagnostic skills and specialised trace views.",
+          "whyItMatters": "Exposing traces to agents over MCP makes the observability stack another data source whose access scope needs designing.",
+          "url": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Grail’s Galleri gains FDA approval as first multi-cancer detection test",
+          "summary": "Grail has received FDA approval for its Galleri multi-cancer detection test, Fierce Healthcare reports. It is the first and only US test designed to screen for multiple types of cancer with a single blood draw.",
+          "whyItMatters": "A new screening class will generate results that health records and interoperability networks must carry with their caveats intact.",
+          "url": "https://www.fiercehealthcare.com/medtech/grails-galleri-gains-fda-approval-first-multi-cancer-detection-test",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "Epic, health systems disclose new details in patient data lawsuit as Health Gorilla exits the case",
+          "summary": "Epic and other plaintiffs filed a motion with new details about how companies allegedly obtained and sold sensitive patient health information, Fierce Healthcare reports. Health Gorilla exits the case.",
+          "whyItMatters": "The case tests how far interoperability networks must police the stated purpose of record requests.",
+          "url": "https://www.fiercehealthcare.com/health-tech/epic-health-systems-disclose-new-details-patient-data-lawsuit-health-gorilla-dismissed",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
+          "summary": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs under Medicare's pilot, according to new data cited by STAT. The headline says uptake is uneven.",
+          "url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
+          "source": "STAT"
+        },
+        {
+          "headline": "CMS touts early success of AI prior auth model but patient impact remains unclear",
+          "summary": "CMS says the first six months of its technology-assisted prior authorization model are an early success in reducing unnecessary Medicare services and preventing fraud, Fierce Healthcare reports. The effect on patients remains unclear, per the headline.",
+          "whyItMatters": "Without patient-impact data, the success claim covers cost control only.",
+          "url": "https://www.fiercehealthcare.com/health-tech/cms-touts-early-success-ai-prior-auth-model-patient-impact-remains-unclear",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "AMA issues guidance on healthcare AI regulatory sandboxes, including 6 'core elements'",
+          "summary": "The American Medical Association issued guidance on healthcare AI regulatory sandboxes, with six core elements meant to guide their design, governance and evaluation, Fierce Healthcare reports.",
+          "url": "https://www.fiercehealthcare.com/regulatory/ama-issues-guidance-healthcare-ai-regulatory-sandboxes-including-6-core-elements",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "Doctronic renews Utah AI sandbox deal, eyes greater AI autonomy in 2027",
+          "summary": "Doctronic has secured another year in Utah's AI regulatory sandbox, Fierce Healthcare reports, and plans to use 2027 to move its AI-powered prescription-renewal system closer to autonomous care.",
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/doctronic-renews-utah-ai-sandbox-deal-eyes-greater-ai-autonomy-2027",
+          "source": "Fierce Healthcare"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Gravitics and Axiom Space strengthen ties with $270M orbital cargo services agreement",
+          "summary": "A Seattle-area startup, Gravitics, will provide pressurized orbital cargo vehicles for up to six missions on Axiom's commercial space station under a $270M agreement, GeekWire reports.",
+          "url": "https://www.geekwire.com/2026/gravitics-axiom-space-270m-orbital-cargo-services-agreement/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Former Microsoft exec Joe Belfiore and his son Alexander take a shot at reinventing AI chat with ‘Galileo’",
+          "summary": "Galileo, a new AI chat app from former Microsoft executive Joe Belfiore and his son Alexander, started taking public sign-ups for its invite-only beta Tuesday, GeekWire reports. It sorts conversations into topics and keeps a running page of what's worth remembering.",
+          "url": "https://www.geekwire.com/2026/former-microsoft-exec-joe-belfiore-and-his-son-alexander-take-a-shot-at-reinventing-ai-chat-with-galileo/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Brinc plans to add robotic battery swapping to its 911 drone stations",
+          "summary": "Brinc's Responder drones, which police and fire departments send to 911 calls, will get a fresh battery in less than 90 seconds instead of recharging after each flight, GeekWire reports. Current customers get the upgrade at no extra cost starting in 2027.",
+          "url": "https://www.geekwire.com/2026/brinc-plans-to-add-robotic-battery-swapping-to-its-911-drone-stations/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "That’s so Raven! Blue Origin gives its Blue Ring space mobility vehicle a new name in advance of key launch",
+          "summary": "Blue Origin has renamed its Blue Ring space mobility vehicle Raven ahead of a key launch, GeekWire reports. The payload platform is due to take a starring role when the New Glenn rocket returns to flight.",
+          "url": "https://www.geekwire.com/2026/raven-blue-origin-blue-ring/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus, the largest exchange of its kind since the start of Russia's war, the BBC reports. US envoys Kushner and Witkoff attended.",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips",
+          "summary": "New research shows orders pouring in for U.S.-made hardware to control robots, track targets and train models, despite export controls, the Wall Street Journal reports.",
+          "whyItMatters": "Export controls look leakier than policy intends, which keeps pressure on both chip vendors and regulators.",
+          "url": "https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d?mod=rss_Technology",
+          "source": "The Wall Street Journal",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+          "summary": "The G20's Doral Declaration prioritizes growth and energy security, uses Trump's term for AI, and omits climate change and the war in Ukraine, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "AI oversight bill proposes an FDA-like regulatory agency for industry",
+          "summary": "A bill proposes an FDA-like regulatory agency for the AI industry, CNBC reports. Democrats have vowed to make AI regulation a priority in the next Congress.",
+          "url": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Japan Export Growth Slows But Rises for 15th Straight Month on AI Boost",
+          "summary": "Japan's export growth slowed but rose for a 15th straight month on artificial-intelligence-related demand, the Wall Street Journal reports, adding to the case for the central bank to raise interest rates this week.",
+          "url": "https://www.wsj.com/economy/japan-export-growth-slows-but-rises-for-15th-straight-month-on-ai-boost-f5497a22?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
+          "summary": "Severe energy shortfalls are hitting Iran, a major gas producer, the New York Times reports, and schools, factories and businesses are shutting down. War compounds decades of policy missteps and underinvestment.",
+          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Drought fears, IT sell-off drag Sensex 923 points; Nifty PSU Bank index slips to one-month low",
+          "summary": "Drought fears and an IT sell-off dragged the Sensex down 923 points, The Hindu reports. Banking stocks came under pressure after Maharashtra's ₹57,557-crore drought-relief package triggered concerns about loan restructuring and asset quality, particularly at public sector banks.",
+          "url": "https://www.thehindu.com/business/markets/drought-fears-it-sell-off-drag-sensex-923-points-nifty-psu-bank-index-slips-to-one-month-low/article71823000.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "India’s IPO fundraising hits record for third straight year on mega issues, SIPs",
+          "summary": "India's IPO fundraising has hit a record for the third straight year on mega issues and SIPs, The Hindu reports. Fund managers expect primary market fundraising to stay robust in 2027, though beating this year's record may depend on a few large issues.",
+          "url": "https://www.thehindu.com/business/markets/indias-ipo-fundraising-hits-record-for-third-straight-year-on-mega-issues-sips/article71822805.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "AI agents account for 83% of OpenAI’s India business output",
+          "summary": "OpenAI says its business customers are increasingly using AI agents to perform tasks beyond conventional chatbot interactions, The Hindu reports. The headline puts agents at 83% of OpenAI's India business output.",
+          "whyItMatters": "Agent-first usage in a large developer market means enterprise security and identity controls for agents will be needed at scale there.",
+          "url": "https://www.thehindu.com/business/Industry/ai-agents-account-for-83-of-openais-india-business-output/article71823134.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "What we know so far about the IIT-Accenture campus recruitment row",
+          "summary": "Accenture has denied offers to several candidates across many IITs that it had shortlisted, citing malpractice during its campus recruitment process, The Hindu reports. The IITs have written to Accenture asking for evidence.",
+          "url": "https://www.thehindu.com/education/what-we-know-so-far-about-the-iit-accenture-campus-recruitment-row/article71821260.ece",
+          "source": "The Hindu"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Junior engineers are shipping without learning",
+          "summary": "LeadDev asks how junior engineers learn when agents write the code.",
+          "url": "https://leaddev.com/software-quality/junior-engineers-are-shipping-without-learning?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "Approaching security as risks accelerate.",
+          "summary": "The post argues that the rate of security findings will keep accelerating over the next several years, and that every engineering organization has to work out a strategy for it.",
+          "whyItMatters": "For architects, the planning question is triage and remediation throughput, not finding more bugs.",
+          "url": "https://lethain.com/security-strategy/",
+          "source": "Irrational Exuberance"
+        },
+        {
+          "headline": "What MCP servers taught me about AI platform engineering",
+          "summary": "LeadDev's piece on what MCP servers taught its author about AI platform engineering says shipping MCP servers is the easy part.",
+          "url": "https://leaddev.com/ai/what-mcp-servers-taught-me-about-ai-platform-engineering?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "What if AI goes dark tomorrow?",
+          "summary": "LeadDev asks what engineers actually know if AI goes dark tomorrow.",
+          "url": "https://leaddev.com/ai/what-if-ai-goes-dark-tomorrow?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "AI and agents",
+    "format": "explainer",
+    "title": "Letting an MCP server return only what the task needs",
+    "body": "An MCP server sits between an agent and your data, and its tools often return more than the task needs. A support agent asked to summarise a ticket may receive the customer's full record: address, payment details, history. Once that record is in the model's context, it can be repeated in a reply, written to a log, or carried into the next step. The privacy risk is not the model itself; it is that the tool handed over data nobody needed.\n\nThe InfoQ article on privacy-aware MCP servers offers a six-stage runbook for this, illustrated with a synthetic customer-support example and a reference implementation. This note is written from the article's published summary; the full text was not available to me today, so treat the detail below as design guidance suggested by the stages, not a reading of the article.\n\nStart with classification: know which fields are personal or sensitive before anything else. Next, make tools purpose-scoped. A tool called \"get ticket summary\" should not be a thin wrapper over \"get customer\", because the narrow tool is where you decide what leaves the system.\n\nThird, define response schemas and limits. A fixed schema, with caps on size and row counts, turns \"return whatever the query found\" into \"return these named fields\". Fourth, add controls at the model boundary: redaction or masking just before output enters the model's context, so a bug upstream does not become a disclosure.\n\nFifth, log tool calls so you can answer who asked for what and what came back. Sixth, test with canaries in CI: plant known fake sensitive values in test data and fail the build if one ever appears in a response.\n\nTo take into a design: treat the tool's response as an API contract with the model, review it like any other data-sharing interface, and prove in CI that the contract holds. The same pattern applies to any agent tool, not only MCP.",
+    "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "A few short strength workouts a week can deliver meaningful health benefits, so brief sessions are worth scheduling even on busy weeks.",
+      "url": "https://www.nytimes.com/2026/12/14/well/move/strength-challenge-signup.html"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-16",
+      "note": "Retail sales for November (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-17",
+      "note": "MU reports earnings, after the close"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "GDP for the third quarter, third estimate (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "U.S. stock markets close early, at 1:00 p.m. ET"
+    },
+    {
+      "date": "2026-12-25",
+      "note": "U.S. stock markets closed for Christmas"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 60,
+    "fetchesFailed": [
+      "Import AI",
+      "The Seattle Times",
+      "The Indian Express",
+      "InfoQ"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
