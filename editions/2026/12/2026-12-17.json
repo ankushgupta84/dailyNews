@@ -1,0 +1,476 @@
+{
+  "date": "2026-12-17",
+  "kind": "weekday",
+  "generatedAt": "2026-12-17T15:18:37Z",
+  "frontPage": [
+    {
+      "headline": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+      "summary": "Commerce Secretary Howard Lutnick is due before the Senate on Thursday. Senators are expected to question him about his treatment of Nvidia and about technology sales to China.",
+      "whyItMatters": "Export-control enforcement shapes the supply of accelerators that cloud and data-center capacity plans depend on.",
+      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+      "source": "The New York Times",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "summary": "The European Central Bank raised interest rates after the Bank of England surprised markets by holding. In new staff projections, the ECB sees inflation averaging 3.1% in 2026 and 2027, and not returning to its 2% target until 2029.",
+      "whyItMatters": "Rates that stay high for longer in Europe weigh on valuations of long-duration technology stocks and on financing costs for data-center builds.",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "source": "CNBC"
+    },
+    {
+      "headline": "Micron to Invest $25B in Advanced Packing Site in New York",
+      "summary": "Micron said it will invest $25B in a site in Marcy, N.Y. The site will include new cleanroom space for advanced packaging research and development and for high-volume manufacturing.",
+      "whyItMatters": "Advanced packaging is a bottleneck for high-bandwidth memory, so added US capacity bears directly on AI accelerator supply.",
+      "url": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149?mod=rss_markets_main",
+      "source": "The Wall Street Journal",
+      "tags": [
+        "MU"
+      ]
+    },
+    {
+      "headline": "Microsoft says its own security scan set off Sunday’s Azure storage outage",
+      "summary": "Microsoft's preliminary review traces Sunday's Azure outage to a dormant bug in the software that manages its storage servers. An internal security scan set the bug off.",
+      "whyItMatters": "A routine security scan triggering a latent storage bug is a reminder that control-plane tooling belongs inside the failure domain you design for.",
+      "url": "https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/",
+      "source": "GeekWire",
+      "tags": [
+        "MSFT"
+      ]
+    },
+    {
+      "headline": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "summary": "The US Department of Justice confirmed it is investigating a breach of its emergency communications system. BleepingComputer reports the attackers used an AI-powered attack that exploited the critical NemesIIS vulnerability.",
+      "whyItMatters": "Another case of one exploited web-server flaw reaching sensitive government systems; it argues for faster patching and tighter isolation of internet-facing hosts.",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "source": "BleepingComputer"
+    },
+    {
+      "headline": "Anthropic's $17B chip deal takes shape",
+      "summary": "Semafor reports that Anthropic is in talks to borrow $17 billion from a group of Wall Street lenders. The money would go toward buying more Nvidia chips.",
+      "whyItMatters": "Debt-financed accelerator purchases tie AI capacity growth to credit conditions as well as to chip supply.",
+      "url": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape",
+      "source": "Semafor",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Google agrees to $1 billion fine for requiring AI search for children",
+      "summary": "Google agreed to pay $1 billion in a settlement with the Federal Trade Commission. It will also stop requiring schools to use a version of its search engine that features artificial intelligence.",
+      "whyItMatters": "The settlement shows regulators treating default AI features in products used by children as an enforceable consumer-protection matter.",
+      "url": "https://therecord.media/google-ai-overview-ftc",
+      "source": "The Record",
+      "tags": [
+        "GOOGL"
+      ]
+    }
+  ],
+  "watchlist": {
+    "asOf": "unavailable",
+    "movers": [],
+    "earnings": [],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-23",
+        "event": "GDP for the third quarter, third estimate (8:30 a.m. ET)",
+        "note": "Final look at third-quarter growth."
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)",
+        "note": "The PCE inflation reading is the Fed's preferred gauge."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "U.S. stock markets close early, at 1:00 p.m. ET",
+        "note": "Plan for a shortened trading session."
+      },
+      {
+        "date": "2026-12-25",
+        "event": "U.S. stock markets closed for Christmas",
+        "note": "No trading."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "U.S. Stock Futures Rise, Putting Major Indexes Back on Course for 2026 Gains",
+          "summary": "U.S. stock futures rose on Thursday. Markets are looking ahead to Commerce Secretary Howard Lutnick's testimony on U.S. chip export controls before Congress.",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stock-futures-rise-putting-major-indexes-back-on-course-for-2026-gains-3ec3025c?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+          "summary": "CNBC reports that Wall Street is growing wary of AI debt. It looks at what lenders will still finance as customers work out how to get data centers built while the financing environment changes.",
+          "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+          "summary": "Chicago Fed president Austan Goolsbee warned that AI is posing a 'dangerous' inflation threat, according to CNBC. He noted signs that price increases from energy and tariffs are beginning to wane.",
+          "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
+          "summary": "U.S. Treasury and European government bond yields rose on Thursday. Improved equity sentiment damped demand for safe havens, the Journal reports, after the Bank of England and ECB rate decisions.",
+          "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+          "summary": "MarketWatch reports that Moderna's stock rallied after the cancer vaccine it developed with Merck showed encouraging results in bladder cancer. It is an early signal that the personalized vaccine may work in cancers other than melanoma.",
+          "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+          "summary": "Elon Musk said in a post on X late Wednesday that Trump Account holders are expected to receive SpaceX shares next week, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
+          "source": "CNBC",
+          "tags": [
+            "SPCX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Samsung to increase Texas investment to $133bn, add three more chip fabs to Taylor campus",
+          "summary": "Samsung will raise its Texas investment to $133bn and add three more fabs to its Taylor campus. The new facilities will make 2nm or better chips, Data Center Dynamics reports.",
+          "url": "https://www.datacenterdynamics.com/en/news/samsung-to-increase-texas-investment-to-133bn-add-three-more-chip-fabs-to-taylor-campus/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Entergy Louisiana secures approval for seven natural gas plants to power Meta's 5GW Hyperion data center campus in Richland Parish",
+          "summary": "Entergy Louisiana secured approval for seven natural gas plants to power Meta's 5GW Hyperion data center campus in Richland Parish. The plants are expected to have a combined capacity of 5.2GW.",
+          "url": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/",
+          "source": "Data Center Dynamics",
+          "tags": [
+            "META"
+          ]
+        },
+        {
+          "headline": "Georgia PSC orders large load customers to cover additional fuel costs",
+          "summary": "Georgia's Public Service Commission ordered large-load customers to cover additional fuel costs. A commission spokesperson said the aim is to keep data centers from shifting costs, fuel included, onto existing customers.",
+          "url": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/",
+          "source": "Utility Dive"
+        },
+        {
+          "headline": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
+          "summary": "Tract is partnering with X-energy to explore building two 960MW small modular reactor projects in the western US to power data centers. Each plant would comprise 12 Xe-100 reactors.",
+          "url": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Loudoun County rejects proposed substation for Stack’s planned 144MW data center campus in Virginia",
+          "summary": "Loudoun County rejected a proposed substation for Stack's planned 144MW data center campus in Virginia. Officials cited its proximity to residential properties and its visual impact.",
+          "url": "https://www.datacenterdynamics.com/en/news/loudoun-county-rejects-proposed-substation-for-stacks-planned-144mw-data-center-campus-in-virginia/",
+          "source": "Data Center Dynamics"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+          "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw it recently patched in the Windows HTTP.sys kernel driver.",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+          "source": "BleepingComputer",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+          "summary": "BleepingComputer reports attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability. The flaw lets them bypass authentication and impersonate other users.",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
+          "summary": "The Kubernetes project says that on December 10 it learned of a website, sorona.xyz, presenting itself as a channel for disclosing Kubernetes and etcd vulnerabilities and offering a bug bounty. The post is a joint statement on the site and on how vulnerabilities should actually be reported.",
+          "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+          "source": "Kubernetes Blog"
+        },
+        {
+          "headline": "New Cryptanalytic Results Against ECC",
+          "summary": "Bruce Schneier reports a new cryptanalytic result against elliptic-curve cryptography from Eike Kiltz. It improves on another result published a day earlier by Kaiya Zhang.",
+          "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+          "source": "Schneier on Security"
+        },
+        {
+          "headline": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
+          "summary": "The Block reports that Justin Drake said seven Ethereum Foundation researchers had identified a 'much more devastating attack' on elliptic curve cryptography. The claim comes from Drake's account; the report does not independently assess it.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
+          "source": "The Block"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Isolating, observing and controlling AI agents",
+          "summary": "Netflix describes how it sandboxed AI agents without slowing developers down. Its infrastructure trusts developers, and agents acting on a developer's behalf inherit that trust without the judgment the developer would apply.",
+          "whyItMatters": "Treating an agent as a principal that needs its own isolation, observation and controls is the pattern most cloud security teams will have to adopt.",
+          "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+          "source": "Netflix Tech Blog"
+        },
+        {
+          "headline": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+          "summary": "Cloudflare introduced OIDC bindings for Workers. They let a Worker authenticate to AWS, Google Cloud, Anthropic and OpenAI with no static keys, and without exposing OIDC tokens or short-lived access tokens to the Worker's code, logs or dependencies.",
+          "whyItMatters": "Keeping the token out of application code removes a whole class of leakage through logs and third-party packages.",
+          "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+          "source": "Cloudflare Blog"
+        },
+        {
+          "headline": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection",
+          "summary": "Cisco and OpenAI launched Shirudo, an open source security platform that provides runtime protections for Linux systems. The project targets the gap between the speed of AI-driven attacks and the time it takes to roll out patches.",
+          "url": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+          "summary": "GitHub introduced the open Agent Host Protocol, which lets AI agent sessions continue across editors, mobile apps and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients.",
+          "whyItMatters": "A shared session protocol moves agent state into a layer that can be audited, which matters for anyone designing agent permissions.",
+          "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Sprites 2.0",
+          "summary": "Fly.io released Sprites 2.0, an update to its computers-for-agents platform, which gives every agent a fast, forkable computer of its own.",
+          "url": "https://fly.io/blog/sprites-2/",
+          "source": "Fly.io Blog"
+        },
+        {
+          "headline": "Kubernetes v1.38: The Lotus of the Heart",
+          "summary": "The Kubernetes project released v1.38, which introduces new Stable, Beta and Alpha features in its usual release cadence.",
+          "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+          "source": "Kubernetes Blog"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+          "summary": "Moderna and Merck said their individualized cancer vaccine showed promising early signs in a bladder cancer trial. The trial will continue as planned until more data mature for a final readout of the regimen's efficacy.",
+          "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Morning Headlines 12/17/26",
+          "summary": "SuperDial, which develops voice AI agents that automate payer-provider communications for insurance verification, prior authorization and claims management, raised $38.5 million in Series B equity, HIStalk reports.",
+          "url": "https://histalk2.com/2026/12/16/morning-headlines-12-17-26/",
+          "source": "HIStalk"
+        },
+        {
+          "headline": "STAT+: Epic’s lobbying over AI laws in its home state",
+          "summary": "STAT's health tech newsletter looks at Epic's lobbying over AI laws in its home state. The edition also covers a closer look at an AI heart analysis tool and a dispatch from NeurIPS.",
+          "url": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss",
+          "source": "STAT"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Amazon and Microsoft join AI pact after Trump “agreed” to let them in",
+          "summary": "Amazon and Microsoft have signed on to a voluntary White House AI safety pact that six other tech giants joined in September, the Seattle Times reports. The paper's headline says Trump 'agreed' to let them in.",
+          "whyItMatters": "The pact is voluntary, so its value will depend on what commitments the companies publish and how they are verified.",
+          "url": "https://www.seattletimes.com/business/amazon-and-microsoft-join-ai-pact-after-trump-agreed-to-let-them-in/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_business",
+          "source": "The Seattle Times",
+          "tags": [
+            "AMZN",
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "New York City Council votes on delivery bill Amazon has fought for months",
+          "summary": "The New York City Council voted on a delivery bill that Amazon has fought for months. Amazon has opposed it, threatening to levy a $5 surcharge and move operations out of the city, citing 5,000 jobs.",
+          "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+          "source": "CNBC",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "Microsoft data centers in New Jersey and France face lawsuits",
+          "summary": "Microsoft data centers in New Jersey and France face lawsuits. The complaints focus on noise and potential energy draw.",
+          "url": "https://www.datacenterdynamics.com/en/news/microsoft-data-centers-in-new-jersey-and-france-face-lawsuits/",
+          "source": "Data Center Dynamics",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "Research from UW Nobel laureate David Baker among publications flagged by AI for errors",
+          "summary": "A startup scanned more than a million papers for numbers that look like random-number-generator output rather than real measurements. It flagged 500, including two figures in a Nature paper from UW Nobel laureate David Baker.",
+          "url": "https://www.geekwire.com/2026/research-from-uw-nobel-laureate-david-baker-among-publications-flagged-by-ai-for-errors/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Lore Space comes out of stealth with $10M in funding and a plan for a Mars mission in 2028",
+          "summary": "Lore Space, a startup with a Seattle connection, came out of stealth with $10M in funding and a plan for a Mars mission in 2028. It aims to cut the cost and raise the tempo of deep-space exploration.",
+          "url": "https://www.geekwire.com/2026/lore-space-stealth-10m-mars-mission-2028/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+          "summary": "The European Commission fined TikTok about $2 billion, saying the company neglected the harmful impact of its addictive design on users' well-being. CNBC reports the decision targets features that keep users scrolling.",
+          "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Beijing says it’s working on extending trade truce with the US",
+          "summary": "China confirmed it is working to extend its trade truce with the US. It is Beijing's first official statement since President Trump mentioned an extension last week, the Seattle Times reports.",
+          "url": "https://www.seattletimes.com/business/beijing-says-its-working-on-extending-trade-truce-with-the-us/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_business",
+          "source": "The Seattle Times"
+        },
+        {
+          "headline": "White House denies Trump changed Taiwan, chips policy in Xi dinner",
+          "summary": "The Washington Post reports that White House officials denied that Trump changed Taiwan or chips policy at a dinner with Xi. They were pushing back on Beijing's claim that Trump did not support actions of Taiwan's leaders.",
+          "url": "https://www.washingtonpost.com/world/2026/12/16/white-house-pushes-back-china-account-trump-xi-dinner/",
+          "source": "The Washington Post"
+        },
+        {
+          "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+          "summary": "Ukrainian President Volodymyr Zelensky said Trump's remarks at the G20 summit in Miami were 'nonsense' and showed he was 'taking Russia's side'. Trump had said Ukraine does not want a peace deal.",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
+          "summary": "The Wall Street Journal reports that Iran has widened its strikes to hit vessels carrying cargoes from gas to goats. The escalation has left damage and injuries but has not stopped the U.S.-backed flow of oil.",
+          "url": "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
+          "summary": "The New York Times reports on a new study saying Russia is stepping up sabotage in Europe amid setbacks in Ukraine. The report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.",
+          "url": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "India-EU Investment Protection Agreement Negotiations in ‘Final Stages’: Goyal",
+          "summary": "Commerce minister Piyush Goyal said negotiations on the India-EU Investment Protection Agreement are in their final stages. On liberalised services trade, he said business visas would be facilitated for professionals moving temporarily across borders.",
+          "url": "https://www.thehindu.com/news/national/india-eu-investment-protection-agreement-negotiations-in-final-stages-goyal/article71827694.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Sensex snaps 3-day slide on buying in healthcare, bank stocks, optimism over EU trade deal",
+          "summary": "The Sensex snapped a three-day slide, helped by buying in healthcare and bank stocks and optimism over the EU trade deal. Foreign institutional investors bought equities worth ₹1,984.41 crore on December 16, according to exchange data.",
+          "url": "https://www.thehindu.com/business/markets/sensex-snaps-3-day-slide-on-buying-in-healthcare-bank-stocks-optimism-over-eu-trade-deal/article71826882.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Rupee settles 15 paise lower at 92.28 against U.S. dollar",
+          "summary": "The rupee settled 15 paise lower at 92.28 against the U.S. dollar. It opened at 92.30, touched a low of 92.43 and a high of 92.12.",
+          "url": "https://www.thehindu.com/business/markets/rupee-settles-15-paise-lower-at-9228-against-us-dollar/article71826894.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Adani explores entry into airline business, explores partnership with IndiGo co-founder Rakesh Gangwal, report says",
+          "summary": "Mint reports that the Adani Group is exploring entry into the airline business and is in talks with IndiGo co-founder Rakesh Gangwal, according to a report. The development comes as the group considers launching a new airline in India.",
+          "url": "https://www.livemint.com/news/india/adani-explores-entry-into-airline-business-explores-partnership-with-indigo-co-founder-rakesh-gangwal-report-says-11797516354016.html",
+          "source": "Mint"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Building AI agents with Angie Jones",
+          "summary": "The Pragmatic Engineer interviews Agentic AI Foundation VP Angie Jones, who explains why roughly 95% AI adoption barely moved shipping speed at Block. She also covers how engineers can build, test and secure their own agents.",
+          "whyItMatters": "Adoption figures alone say little; the design question is where the bottleneck moved once code got cheap to write.",
+          "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+          "source": "The Pragmatic Engineer"
+        },
+        {
+          "headline": "Owning the story and outsourcing visuals to AI",
+          "summary": "Martin Fowler's site argues that AI does its best work on slides and video after the author has settled the narrative. Writing the story as a speech or script gives the AI a tight specification to design against.",
+          "whyItMatters": "Writing the argument first is the same discipline as a design doc: the tool can only render what the author has already decided.",
+          "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+          "source": "Martin Fowler"
+        },
+        {
+          "headline": "One dev, a new language, three months: the story of Exact",
+          "summary": "The Pragmatic Engineer tells how the creator of Expo built a new 'AI-native' language and framework to address issues with React Native. It describes the project as pulled off almost solo in three months.",
+          "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+          "source": "The Pragmatic Engineer"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "System design",
+    "format": "explainer",
+    "title": "Ask whether it changed before you fetch it again",
+    "body": "Most of the work a crawler does is repeated work. Cloudflare reports that about one in three crawler requests fetches something the crawler already has. That is a system-design problem on both sides of the connection: the crawler pays for bandwidth and parsing, and the origin pays for serving bytes nobody needed.\n\nThe core idea is cheap revalidation. A server that labels each response with a validator, such as an ETag or a Last-Modified time, lets the client ask a smaller question the next time: has this changed since I last saw it? If not, the server answers with a short 304 and no body. The saving is the body, and the gain grows with page size and crawl frequency.\n\nRevalidation still costs a round trip per URL, so the better move is to avoid asking at all. Three signals help. Honest freshness headers tell the client how long a copy stays valid. A sitemap with accurate lastmod values lets a crawler skip URLs that have not moved. And a change feed, where the site publishes what changed since a given point, turns polling into reading a log.\n\nA concrete example: a news site with ten thousand archive pages and a few hundred new items a day. A crawler that recrawls everything weekly fetches roughly seventy thousand pages to find a few thousand changes. The same crawler reading a change feed fetches only the changed items, and one reading lastmod can check the sitemap alone and then pull only the pages whose dates moved.\n\nWhat to take into a design. First, emit validators and freshness headers by default, because they are nearly free and every cache benefits. Second, treat lastmod as a contract: a sitemap that stamps every page with today's date teaches crawlers to ignore it. Third, if you run an internal service that many clients poll, publish a change stream instead of letting them poll, and give each response a version so a client can resume. Fourth, measure the repeat-fetch rate on your own traffic before optimizing; Cloudflare's figure comes from its network, and yours may differ.",
+    "url": "https://blog.cloudflare.com/crawler-waste-freshness/"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "During the holiday season, plan ahead for respiratory illness: know how long people stay contagious, keep vaccines current, and agree on a household stay-home plan for when someone gets sick.",
+      "url": "https://theconversation.com/nearly-700-flu-cases-a-week-in-allegheny-county-why-the-holidays-are-sick-season-in-pittsburgh-299167"
+    },
+    "productivity": {
+      "tip": "To make a new habit stick, shrink it to a version that takes two minutes, so starting is easy and the routine builds from there.",
+      "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-23",
+      "note": "GDP for the third quarter, third estimate (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "U.S. stock markets close early, at 1:00 p.m. ET"
+    },
+    {
+      "date": "2026-12-25",
+      "note": "U.S. stock markets closed for Christmas"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 62,
+    "fetchesFailed": [
+      "The Next Platform",
+      "The Register",
+      "Fierce Healthcare",
+      "Netflix Tech Blog",
+      "Cloudflare Blog"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
