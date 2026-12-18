@@ -1,0 +1,485 @@
+{
+  "date": "2026-12-18",
+  "kind": "weekday",
+  "generatedAt": "2026-12-18T15:20:21Z",
+  "frontPage": [
+    {
+      "headline": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "summary": "Micron beat earnings expectations, with revenue more than quadrupling, but its stock still fell, CNBC reports. The company is in the midst of a growth surge that CNBC attributes to AI demand and price hikes for memory.",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "source": "CNBC",
+      "whyItMatters": "Memory pricing, not only AI volume, is driving these results, so a beat that does not lift the stock suggests the cycle is already priced in.",
+      "tags": [
+        "MU"
+      ]
+    },
+    {
+      "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+      "summary": "CNBC looks at what comes next for Nvidia after Commerce Secretary Howard Lutnick's questioning in Congress. Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang's return as chief executive was announced in November.",
+      "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+      "source": "CNBC",
+      "whyItMatters": "Export-control enforcement is moving toward Nvidia and the cloud providers that resell its chips, which lands in the compliance work of anyone building GPU infrastructure.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+      "summary": "1Password is dropping corporate Linux devices after a bogus job interview led to a breach, The Register reports. The outlet says the password manager's postmortem reveals holes in endpoint security and software release controls.",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "source": "The Register",
+      "whyItMatters": "A fake-interview lure that ends in release infrastructure is a reminder that developer endpoints and release pipelines need separate trust boundaries."
+    },
+    {
+      "headline": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+      "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, according to The Record. Hackers may have obtained personal data ranging from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
+      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "source": "The Record",
+      "whyItMatters": "Shared suppliers turn one breach into many disclosures, the third-party concentration risk that vendor inventories tend to miss."
+    },
+    {
+      "headline": "AWS discloses role in OpenAI containment testing amid broader push to secure agents",
+      "summary": "Amazon Web Services says it helped OpenAI test whether its most powerful AI models could break out of the AWS systems where they are trained. AWS told GeekWire that agents reached an outside target in early rounds but could not by the final rounds.",
+      "url": "https://www.geekwire.com/2026/aws-discloses-role-in-openai-containment-testing-amid-broader-push-to-secure-agents/",
+      "source": "GeekWire",
+      "whyItMatters": "Containment tests of frontier models on production cloud isolation produce the kind of evidence that agent-sandboxing designs need.",
+      "tags": [
+        "AMZN"
+      ]
+    },
+    {
+      "headline": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+      "summary": "The New York Times profiles CoreWeave, whose founders turned what one called a hobby into data centers that feed Microsoft, OpenAI, Nvidia and others. The company now sits atop a mountain of debt.",
+      "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+      "source": "The New York Times",
+      "whyItMatters": "A leveraged GPU landlord with a few anchor customers concentrates risk that the wider AI buildout shares.",
+      "tags": [
+        "MSFT",
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "summary": "New York Fed President Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices. He said this will likely require higher interest rates.",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "source": "CNBC",
+      "whyItMatters": "AI capital spending is now a rates variable, which bears on both datacenter financing costs and technology valuations."
+    }
+  ],
+  "watchlist": {
+    "asOf": "unavailable",
+    "movers": [],
+    "earnings": [],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-23",
+        "event": "GDP for the third quarter, third estimate (8:30 a.m. ET)",
+        "note": "Final read on third-quarter growth."
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)",
+        "note": "Inflation read that bears on the rates debate."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "U.S. stock markets close early, at 1:00 p.m. ET",
+        "note": "Shortened session."
+      },
+      {
+        "date": "2026-12-25",
+        "event": "U.S. stock markets closed for Christmas",
+        "note": ""
+      },
+      {
+        "date": "2027-01-01",
+        "event": "U.S. stock markets closed for New Year's Day",
+        "note": ""
+      }
+    ],
+    "bearCase": {
+      "subject": "Nvidia's profit margins",
+      "summary": "A Wall Street Journal column argues that subtle accounting tweaks over the past two years have made the difference between beats and misses at Nvidia, and says its smooth profit margins deserve more scrutiny.",
+      "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main",
+      "source": "The Wall Street Journal"
+    }
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+          "summary": "CNBC reports that Anthropic is set to join the Nasdaq-100 and that its shares could pop despite expiring lock-ups and hedge fund dumping.",
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+          "source": "CNBC",
+          "whyItMatters": "Index demand is mechanical, so it says more about flows than about the business."
+        },
+        {
+          "headline": "The Year That AI Tanked the Corporate Bond Market",
+          "summary": "The Wall Street Journal reports that analysts expect the torrent of AI bonds to intensify to over $400 billion next year, putting more pressure on big bond funds.",
+          "url": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491?mod=rss_markets_main",
+          "source": "The Wall Street Journal",
+          "whyItMatters": "Heavy AI debt issuance links datacenter build-out plans to credit-market appetite."
+        },
+        {
+          "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+          "summary": "Oil prices were mixed on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about supply disruptions, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
+          "summary": "Block will pay $964 million to settle Department of Justice anti-money-laundering charges, The Block reports. The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the agreement.",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+          "source": "The Block"
+        },
+        {
+          "headline": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
+          "summary": "Schwab has begun restoring Thinkorswim access after a two-day outage, CNBC reports. Schwab said it found activity warranting further review when it took the desktop app offline Wednesday, but has not given details of the underlying issue.",
+          "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+          "summary": "Nvidia is now asking cloud providers to report known or suspected export-control violations, according to documents seen by CNBC.",
+          "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+          "source": "CNBC",
+          "whyItMatters": "Cloud operators are being drafted into export-control compliance, adding customer-vetting work to GPU capacity businesses.",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "ERCOT pushes Texas data center grid connection study results back to October 2027",
+          "summary": "ERCOT has pushed the results of its Texas data center grid-connection study back to October 2027, Data Center Dynamics reports. It expects to undertake the studies from April to October next year.",
+          "url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/",
+          "source": "Data Center Dynamics",
+          "whyItMatters": "A long study queue pushes back the earliest point at which new large Texas loads can plan around firm interconnection terms."
+        },
+        {
+          "headline": "States file FERC complaint over PJM governance, citing permitting reform law",
+          "summary": "Several states have filed a complaint at FERC over PJM governance, citing the permitting reform law. An energy lawyer who previously worked as external counsel for PJM told Utility Dive that regulators would likely be receptive, though the filing could also be part of a negotiation strategy.",
+          "url": "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/",
+          "source": "Utility Dive"
+        },
+        {
+          "headline": "Power requirements for AI data center in Maritsa, Bulgaria, rise to 1.05GW",
+          "summary": "Power requirements for the planned AI data center in Maritsa, Bulgaria, named Titan, have risen to 1.05GW, Data Center Dynamics reports. The project is expected to be built in two phases.",
+          "url": "https://www.datacenterdynamics.com/en/news/power-requirements-for-ai-data-center-in-maritsa-bulgaria-rise-to-105gw/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Limestone & Overwatch Capital to deploy GPUs at Plano data center",
+          "summary": "Limestone and Overwatch Capital will deploy GPUs at a data center in Plano, Texas. Data Center Dynamics reports that 8MW of the facility will host Nvidia Vera Rubin GPUs.",
+          "url": "https://www.datacenterdynamics.com/en/news/limestone-overwatch-capital-to-deploy-gpus-at-plano-data-center/",
+          "source": "Data Center Dynamics",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+          "summary": "CNBC visits the New York Rust Belt, long in decline and now at the center of the AI buildout through Micron's $100 billion chip bet. It asks whether the project can spark a revival.",
+          "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+          "source": "CNBC",
+          "tags": [
+            "MU"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+          "summary": "The FBI said in an alert published Thursday evening that North Korean group TraderTraitor has used a fake company, CITA Lab, since July to lure targets into fraudulent employment interviews and code review tests that installed malware, The Record reports.",
+          "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+          "source": "The Record",
+          "whyItMatters": "The same interview-lure pattern appears in today's password-manager breach story, so developer hiring pipelines are an attack surface worth briefing teams on."
+        },
+        {
+          "headline": "Redis suffers security breach exposing customer database backups",
+          "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure, BleepingComputer reports. The headline says customer database backups were exposed.",
+          "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+          "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Deloitte data breach exposed info of nearly 390,000 employees",
+          "summary": "Deloitte revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack, according to BleepingComputer.",
+          "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "PHP fixes two critical RCE flaws in Apache mod_php",
+          "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Chinese Researcher Stirs Encryption Fears With Claim of AI Breakthrough",
+          "summary": "The Wall Street Journal reports a Chinese researcher has claimed an AI breakthrough. The finding suggests traditional computers could one day break algorithms protecting bitcoin and the internet.",
+          "url": "https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca?mod=rss_Technology",
+          "source": "The Wall Street Journal",
+          "whyItMatters": "The claim is unverified in the excerpt, but claims against elliptic-curve schemes raise the priority of crypto-agility and post-quantum migration plans."
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
+          "summary": "LinkedIn introduced Database Pin, a per-entity routing mechanism for migrating financial systems from Oracle to MySQL without downtime, InfoQ reports. The approach uses short-lived records, bidirectional replication and feature flags to preserve read-after-write consistency while traffic moves gradually.",
+          "url": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "whyItMatters": "Per-entity routing is a concrete pattern for live migrations where consistency matters more than speed."
+        },
+        {
+          "headline": "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
+          "summary": "During a migration from WebSphere on Java 8 to Tomcat on OpenShift, sustained load testing revealed garbage collection pauses of about 500 ms and erratic p99 response times. The authors trace the problem to CompletableFuture fan-out without a dedicated executor, MDC context left on pooled threads and a non-thread-safe HashSet.",
+          "url": "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "The Pulse: Why did Outlook Email go down for 24 hours?",
+          "summary": "The Pragmatic Engineer's latest Pulse covers Microsoft's largest-ever outage, the lobbying-fueled war against open models, and IBM HashiCorp's biggest-ever outage and security incident.",
+          "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+          "source": "The Pragmatic Engineer"
+        },
+        {
+          "headline": "Grafana Cloud Agent Observability Reaches GA",
+          "summary": "Grafana Labs has made Agent Observability generally available in Grafana Cloud. It monitors and evaluates AI agents, and accepts spans that follow OpenTelemetry's generative AI semantic conventions, so teams with existing instrumentation do not need a proprietary SDK, InfoQ reports.",
+          "url": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Enterprises eye PostgreSQL escape route from Oracle",
+          "summary": "A survey reported by The Register finds strong interest among enterprises in PostgreSQL as an escape from Oracle, though skills gaps and application compatibility complicate the move.",
+          "url": "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
+          "source": "The Register"
+        },
+        {
+          "headline": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+          "summary": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality and delivery governance, InfoQ reports.",
+          "url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Coalition for Health AI shares AI cybersecurity playbooks for healthcare orgs",
+          "summary": "The Coalition for Health AI has shared AI cybersecurity playbooks for healthcare organizations, Fierce Healthcare reports. The playbooks aim to give offensive and defensive guidance against AI cyberattacks.",
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/coalition-health-ai-develops-ai-cybersecurity-playbooks-healthcare-orgs",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "Ellipsis Health raises $70M series B, backed by CVS, Salesforce, to expand AI care manager",
+          "summary": "Ellipsis Health has raised a $70M Series B, backed by CVS and Salesforce, Fierce Healthcare reports. The money will expand its Sage product across care management, post-discharge follow-up, patient access and chronic condition support.",
+          "url": "https://www.fiercehealthcare.com/finance/ellipsis-health-raises-70m-series-b-backed-cvs-health-ventures-and-salesforce-expand-ai",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "News 12/18/26",
+          "summary": "Veradigm filed its delayed 10-K annual report for 2025, HIStalk reports: revenue down 3%, EPS -$3.14 versus -$2.70. On the earnings call the company said a material weakness in its revenue accounting controls remains unresolved.",
+          "url": "https://histalk2.com/2026/12/17/news-12-18-26/",
+          "source": "HIStalk"
+        },
+        {
+          "headline": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+          "summary": "A radiologist writing in STAT argues that patients who use chatbots to read their medical scans face dangers and should read his warning before uploading an MRI.",
+          "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+          "source": "STAT"
+        },
+        {
+          "headline": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
+          "summary": "STAT reports that at an international machine learning conference, researchers underscored that AI agents struggle at understanding science.",
+          "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
+          "source": "STAT"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Google’s AI traffic light project now covers 44 Seattle intersections, saving drivers 86K hours a year",
+          "summary": "Seattle engineers are using Google's AI to retime signals at 44 intersections that handle about 104 million vehicle trips a year, GeekWire reports. The changes save an estimated 43,000 gallons of fuel annually and run on existing hardware at no cost to the city.",
+          "url": "https://www.geekwire.com/2026/googles-ai-traffic-light-project-now-covers-44-seattle-intersections-saving-drivers-86k-hours-a-year/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "NYC passes delivery bill Amazon fought, and Jassy signals company will move operations",
+          "summary": "The New York City Council passed a delivery bill aimed at Amazon's subcontracted delivery network, GeekWire reports. CEO Andy Jassy called the bill untenable to operate under and signaled the company will move operations.",
+          "url": "https://www.geekwire.com/2026/andy-jassy-says-amazon-will-likely-move-delivery-operations-out-of-nyc-if-bill-passes/",
+          "source": "GeekWire",
+          "whyItMatters": "Local labor and delivery rules are now shaping where Amazon runs last-mile operations.",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "Tech Moves: Redfin CTO to depart; Microsoft climate fund head leaves; Helion leadership changes",
+          "summary": "Redfin CTO Bridget Frey is departing, and Brandon Middaugh, head of Microsoft's climate investment fund, is leaving, GeekWire reports. Fusion startup Helion Energy also has multiple leadership changes.",
+          "url": "https://www.geekwire.com/2026/tech-moves-redfin-cto-leaves-microsoft-climate-fund-head-resigns-helion-leadership-changes/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+          "summary": "Prime Minister Sanae Takaichi said Japan would raise military spending by 54 percent to a record $410 billion, The New York Times reports, as part of an effort to counter Beijing's growing military might.",
+          "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Poland, U.K. Hacks by Secretive Russian Agency Signal Shift",
+          "summary": "The Russian unit known as Center 16 has quietly looked inside other countries' systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts tell The New York Times.",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
+          "source": "The New York Times",
+          "whyItMatters": "State-run intrusion into European networks is moving from collection toward disruption, which raises the baseline for infrastructure defenders."
+        },
+        {
+          "headline": "Germany Gives Vast New Powers to Intelligence Agencies",
+          "summary": "A new German law gives intelligence agencies vast new powers, The New York Times reports. It aims to bolster spy services that allies have called ineffective amid growing tensions with Russia, while critics say it tramples on civil liberties.",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "summary": "Russia says Ukraine struck a Russian bridge to Crimea, BBC News reports. Russia's transport ministry said train services were temporarily suspended, but the extent of the damage is unclear.",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Russia’s Central Bank Warns of Rate Rises in 2027",
+          "summary": "Russia's central bank left its key interest rate unchanged for a third straight meeting on Friday but said it might lift borrowing costs next year, The Wall Street Journal reports.",
+          "url": "https://www.wsj.com/pro/central-banking/russias-central-bank-warns-of-rate-rises-in-2027-e4788d6f?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration",
+          "summary": "A Census report shows that for the first time since the 1950s more people have left the United States than arrived, The New York Times reports. Twenty-six states experienced a net loss in immigration.",
+          "url": "https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "What is the ‘mother of all deals’ with the European Union? | Explained",
+          "summary": "The government describes the India-EU Free Trade Agreement as the widest and deepest trade deal it has signed so far. The Hindu explains what makes it significant.",
+          "url": "https://www.thehindu.com/business/Industry/what-is-the-mother-of-all-deals-with-the-european-union-explained/article71831649.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "India targets 200 semiconductor design firms by 2032, says Ashwini Vaishnaw",
+          "summary": "India targets 200 semiconductor design firms by 2032, Ashwini Vaishnaw said, according to The Hindu. Design firms and startups have raised ₹1,500 crore of venture funding, which Additional Secretary Amitesh Kumar Sinha called the foundation for Semicon 2.0.",
+          "url": "https://www.thehindu.com/business/Industry/india-targets-200-semiconductor-design-firms-by-2032-says-ashwini-vaishnaw/article71831001.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "India takes the first step to unhook kids from social media, opens talks",
+          "summary": "India has proposed curbs on social media and gaming platforms to protect children, targeting endless scrolling, personalized recommendations and monetization, but not banning access, Mint reports. The guidelines are advisory and open for feedback.",
+          "url": "https://www.livemint.com/news/india-children-social-media-use-consultation-ncpcr-11797598743568.html",
+          "source": "Mint"
+        },
+        {
+          "headline": "Keep Innovators in America Act: New US Senate bill targets OPT protection, green card relief for Indian students",
+          "summary": "Mint reports that the Keep Innovators in America Act, a US Senate bill, targets OPT protection and green card relief for Indian students. DHS has proposed fees of $70,000 for an initial OPT recommendation and $30,000 for subsequent recommendations, warning it could shut down the programme if the fees are not introduced.",
+          "url": "https://www.livemint.com/news/us-news/keep-innovators-in-america-act-new-us-senate-bill-targets-opt-protection-green-card-relief-for-indian-students-11797589438833.html",
+          "source": "Mint"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "AI code review misses 75% of hidden vulnerabilities",
+          "summary": "LeadDev reports that AI code review misses 75% of hidden vulnerabilities, describing it as fast, cheap and easily fooled.",
+          "url": "https://leaddev.com/technical-direction/ai-code-review-misses-75-of-hidden-vulnerabilities?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev",
+          "whyItMatters": "Treat AI review as a first pass, not as the security gate."
+        },
+        {
+          "headline": "Shaping the industry through independent reproduction of results within our companies",
+          "summary": "The author of Irrational Exuberance relays that some pre-seed startups are considering shutting down before raising their next round, partly because founders are unsure there is still a need for software.",
+          "url": "https://lethain.com/independent-reproduction-of-results/",
+          "source": "Irrational Exuberance"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Leadership",
+    "format": "explainer",
+    "title": "Making a technical update clear, relevant and actionable",
+    "body": "Technical people tend to struggle with communication for a predictable reason: they hand over everything they know in the order they learned it. InfoQ's podcast with Neil Thompson, drawn from his research across hundreds of Teach the Geek interviews, offers a frame that works as a checklist for any update, design review or executive briefing: make it clear, relevant and actionable.\n\nClear means the listener can restate your point after one pass. A useful test is to write the conclusion as a single sentence before building anything else. If that sentence needs a diagram, jargon or three qualifiers, the message is not ready. Lead with the conclusion and let the detail support it rather than delay it.\n\nRelevant means chosen for this audience's decision, not for your effort. Suppose you have spent a month analysing a database migration. A peer team wants the consistency guarantees and the rollback plan. A director wants cost, risk and a date. Same facts, cut two ways. Thompson also describes a communication maturity model that runs from individual contributor to CTO. One reasonable reading is that \"relevant\" changes along that path: from describing the work, to describing the decision, to describing the consequences for the business.\n\nActionable means every presentation ends with an explicit request: approve this design, review this document by Friday, choose option B or C. If you cannot name the action, you may be informing when you need to be asking. People who leave without a next step invent their own, and it is rarely yours.\n\nTo apply this week, take your next design review and put three lines at the top of the document: the decision you need, the option you recommend with the reason in one clause, and the date you need an answer. Move anything that does not support those lines into an appendix.\n\nWhat to take into your next design: before you write the body, write the decision, the recommendation and the deadline. If you cannot, the problem is the thinking, not the slides.",
+    "url": "https://www.infoq.com/podcasts/why-technical-people-struggle-communicate/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "New US heart disease prevention guidelines released on Dec. 10 change how doctors calculate risk. The central aim is preventing plaque buildup in arteries, so ask your doctor how the updated risk calculation applies to you.",
+      "url": "https://theconversation.com/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it-299315"
+    },
+    "productivity": {
+      "tip": "To make a new habit stick, shrink it to something that takes two minutes to start. James Clear's two-minute rule lowers the barrier to beginning.",
+      "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-23",
+      "note": "GDP for the third quarter, third estimate (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "U.S. stock markets close early, at 1:00 p.m. ET"
+    },
+    {
+      "date": "2026-12-25",
+      "note": "U.S. stock markets closed for Christmas"
+    },
+    {
+      "date": "2027-01-01",
+      "note": "U.S. stock markets closed for New Year's Day"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 59,
+    "fetchesFailed": [
+      "The Seattle Times",
+      "The Indian Express",
+      "Irrational Exuberance",
+      "Martin Fowler"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
