@@ -1,0 +1,528 @@
+{
+  "date": "2026-12-19",
+  "kind": "saturday",
+  "generatedAt": "2026-12-19T15:18:36Z",
+  "frontPage": [
+    {
+      "headline": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "summary": "The Commerce Department added Megaspeed Indonesia and dozens more entities to its trade blacklist after Commerce Secretary Howard Lutnick's Senate hearing. CNBC notes the department has faced criticism over the diversion of advanced Nvidia chips to China.",
+      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "source": "CNBC",
+      "whyItMatters": "Export enforcement is moving down the chain to resellers and cloud intermediaries, which is where GPU-capacity buyers will feel it first.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+      "summary": "Nvidia is now asking AI cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "source": "CNBC",
+      "whyItMatters": "It turns tenant identity and end-use checks into a compliance duty for cloud operators, and so into a control-plane design problem.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "summary": "Micron predicted that revenue will almost triple year over year in the current quarter and suggested there is no slowdown in sight, CNBC reports. The story notes that skepticism about the AI buildout remains.",
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "source": "CNBC",
+      "whyItMatters": "Memory supply sits at the centre of AI cluster economics, so Micron's outlook is a read on how long the buildout keeps its pace.",
+      "tags": [
+        "MU"
+      ]
+    },
+    {
+      "headline": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+      "summary": "Microsoft has accelerated its post-quantum cryptography readiness target to 2027. CNBC reports the National Security Agency flagged AI discoveries as it urged vendors to speed adoption of quantum-hardened encryption.",
+      "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+      "source": "CNBC",
+      "whyItMatters": "A vendor of this size moving its date forward is a signal for anyone planning key-management and certificate migrations on a longer timeline.",
+      "tags": [
+        "MSFT"
+      ]
+    },
+    {
+      "headline": "1Password links November security breach to fake job interview",
+      "summary": "1Password says attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware during a fake job interview.",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "source": "BleepingComputer",
+      "whyItMatters": "The entry point was a personal device and a hiring pretext, so developer-endpoint controls and release access are part of the threat model."
+    },
+    {
+      "headline": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "summary": "Anthropic's shares rose 12% to close above a $2 trillion market cap for the first time, CNBC reports. The company carried out a record IPO in November, and trading got off to a rocky start after its Nasdaq debut.",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "source": "CNBC",
+      "whyItMatters": "A frontier-model vendor valued at this scale shapes pricing, platform risk and vendor concentration for anyone building on its models."
+    },
+    {
+      "headline": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+      "summary": "The New York Times describes CoreWeave as a data-center business that feeds Microsoft, OpenAI, Nvidia and others, and says it is now teetering atop a mountain of debt.",
+      "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+      "source": "The New York Times",
+      "whyItMatters": "Much AI capacity is financed through leveraged intermediaries, so a stress event there would reach cloud customers and chip suppliers alike.",
+      "tags": [
+        "MSFT",
+        "NVDA"
+      ]
+    }
+  ],
+  "watchlist": {
+    "asOf": "unavailable",
+    "movers": [],
+    "earnings": [],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-23",
+        "event": "GDP for the third quarter, third estimate (8:30 a.m. ET)",
+        "note": "Third-quarter growth, third estimate."
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)",
+        "note": "Includes the PCE inflation reading."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "U.S. stock markets close early, at 1:00 p.m. ET",
+        "note": "Shortened session."
+      },
+      {
+        "date": "2026-12-25",
+        "event": "U.S. stock markets closed for Christmas",
+        "note": ""
+      },
+      {
+        "date": "2027-01-01",
+        "event": "U.S. stock markets closed for New Year's Day",
+        "note": ""
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+          "summary": "U.S. stocks ended the week higher, WSJ reports, rallying on better consumer sentiment and renewed optimism around artificial intelligence.",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+          "summary": "CNBC reports Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since the announcement in November of Jensen Huang's return as chief executive.",
+          "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+          "source": "CNBC",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+          "summary": "Nvidia's board explained in a letter to Senator Cory Booker why Jensen Huang returned quickly as chief executive, and detailed some interactions with Trump administration officials, according to the New York Times.",
+          "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+          "source": "The New York Times",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Oil Futures End Week Higher on Stepped-Up Middle East Tensions",
+          "summary": "Crude futures ended Friday's session mixed but posted gains for the week after increased attacks on shipping in the Middle East, WSJ reports.",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+          "summary": "Binance is expanding its partnership with Circle with four new USDC-settled perpetual contracts on traditional assets, including chip stocks, gold and silver, The Block reports.",
+          "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+          "source": "The Block"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Nvidia begins to lay out terms for 'regional cloud providers'",
+          "summary": "Data Center Dynamics reports Nvidia is planning to lease systems rather than sell Vera Rubin GPUs to regional cloud providers, and has begun to lay out terms for them.",
+          "url": "https://www.datacenterdynamics.com/en/news/nvidia-begins-to-lay-out-terms-for-regional-cloud-providers/",
+          "source": "Data Center Dynamics",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Open-weight models as good as frontier LLMs for diagnosing outages",
+          "summary": "The Register reports that open-weight models can match frontier LLMs at diagnosing outages. It says models are far better at pinning down problems when the clues are already in context.",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+          "source": "The Register"
+        },
+        {
+          "headline": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
+          "summary": "Anthropic is offering scientists $100 million to test hundreds of unproven theories about the natural world generated by its AI, according to The Register.",
+          "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+          "source": "The Register"
+        },
+        {
+          "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "summary": "OpenAI describes a measurement of human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "source": "OpenAI News"
+        },
+        {
+          "headline": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+          "summary": "Construction has begun on the Broadwing Energy Center near Decatur, Illinois, a gas-fired plant backed by Google and designed to store more than 2 million tons of CO2 annually on site. Utility Dive cites a Jefferies analysis putting the build cost above $7,000/kW.",
+          "url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
+          "source": "Utility Dive",
+          "tags": [
+            "GOOGL"
+          ]
+        },
+        {
+          "headline": "Alice & Bob Reduces Logical Qubit Requirements for RSA-2048 Factoring",
+          "summary": "Alice & Bob has published research lowering the estimated logical resources needed for Shor's algorithm to factor an RSA-2048 key. Its time-efficient design requires 1,388 logical qubits, according to The Quantum Insider.",
+          "url": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/",
+          "source": "The Quantum Insider"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "Never-before-seen cyberweapon used in US water system attacks",
+          "summary": "Operational-technology security firm Dragos has spotted the tenth known strain of industrial control system malware, named Turntag, used in Iran-linked attacks on US water systems, The Register reports.",
+          "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+          "source": "The Register"
+        },
+        {
+          "headline": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+          "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack, and Tauron, a major Polish energy supplier, said it was investigating a data breach, according to The Record.",
+          "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+          "source": "The Record"
+        },
+        {
+          "headline": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+          "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, often through breaches at shared technology suppliers, The Record reports.",
+          "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+          "source": "The Record"
+        },
+        {
+          "headline": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+          "summary": "Britain's data protection watchdog reprimanded HMRC on Friday over its failure to patch CVE-2017-10271, an easily exploitable Oracle WebLogic flaw first disclosed in 2017, The Record reports. The headline says 8.5 million people were never told their data was stolen.",
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+          "source": "The Record"
+        },
+        {
+          "headline": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+          "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability that was patched on Thursday, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+          "summary": "The FBI says the North Korean group TraderTraitor has used a fake company, CITA Lab, to lure targets into fraudulent job interviews and code review tests that installed malware, The Record reports.",
+          "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+          "source": "The Record"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
+          "summary": "At QCon AI New York, OpenAI's Nancy Wang argued that authorization, not authentication, is the hard problem for agents in production. InfoQ says the keynote covered task-scoped grants that narrow as they are delegated, and revocation that services actually check.",
+          "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
+          "summary": "InfoQ publishes an article on a migration from WebSphere on Java 8 to Tomcat on OpenShift where garbage collection pauses of about 500 ms and erratic p99 times appeared under load. The authors trace them to CompletableFuture fan-out without a dedicated executor, MDC context left on pooled threads and a non-thread-safe HashSet.",
+          "url": "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+          "summary": "Cloudflare has introduced Spend Management in beta, letting pay-as-you-go customers set spending limits and receive alerts. InfoQ says it first covers Workers and Durable Objects and can pause billable activity when a limit is reached.",
+          "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Gitlab.com now supports post-quantum SSH keys",
+          "summary": "GitLab announced on its blog that GitLab.com now supports post-quantum SSH keys.",
+          "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+          "source": "Hacker News"
+        },
+        {
+          "headline": "New versions of CockroachDB are going to be closed source",
+          "summary": "Cockroach Labs says in a blog post that new versions of CockroachDB will be closed source.",
+          "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+          "source": "Hacker News"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+          "summary": "Quest Diagnostics has confirmed that a data breach disclosed in October exposed the personal and medical information of approximately 2.45 million individuals, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+          "summary": "FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program, STAT reports.",
+          "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
+          "source": "STAT"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Not just AI holdouts: Why some of Microsoft’s true believers are taking the voluntary exit offer",
+          "summary": "GeekWire reports that employees taking Microsoft's voluntary exit offer include engineers and managers who are all in on AI, not only those who are not on board. They cite family, startups, burnout and a severance package that made leaving less scary.",
+          "url": "https://www.geekwire.com/2026/not-just-ai-holdouts-why-some-of-microsofts-true-believers-are-taking-the-buyout/",
+          "source": "GeekWire",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "Amazon taps Zipline to deliver some ultrafast orders by drone",
+          "summary": "Starting in 2027, Zipline's electric drones will deliver orders from select Amazon sites, mostly for the 30-minute Amazon Now service. GeekWire says the deal brings in outside help as Amazon expands its own Prime Air program.",
+          "url": "https://www.geekwire.com/2026/amazon-taps-zipline-to-deliver-some-ultrafast-orders-by-drone/",
+          "source": "GeekWire",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "LinkedIn to drop job titles, employer info and emails from connection data exports after Sunday",
+          "summary": "LinkedIn will drop connections' job titles, employers and email addresses from data exports after Sunday, Dec. 20, leaving names, profile links and connection dates, GeekWire reports.",
+          "url": "https://www.geekwire.com/2026/linkedin-to-drop-job-titles-employer-info-and-emails-from-connection-data-exports-after-sunday/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Robotic barista maker Artly raises $8.8M to sell the AI that trains its coffee robots",
+          "summary": "Seattle startup Artly, whose robotic baristas have served more than 1 million cups of coffee, has raised $8.8M to sell the AI that trains its robots, according to GeekWire.",
+          "url": "https://www.geekwire.com/2026/robotic-barista-maker-artly-raises-8-8m-to-sell-the-ai-that-trains-its-coffee-robots/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Former SpaceX welder raises $4.5M to automate fluid line manufacturing for rockets, reactors and data centers",
+          "summary": "Autofac Industries of Kent, Wash., founded by a former SpaceX welder, has raised $4.5M to automate fluid line manufacturing and bring its first factory into operation next year, GeekWire reports.",
+          "url": "https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "With little progress breaking U.S. blockade, Iran escalates attacks",
+          "summary": "The Washington Post reports Iran has broadened the scope and intensity of strikes on vessels in the Strait of Hormuz and around the Persian Gulf, as talks to end the war have stalled.",
+          "url": "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
+          "source": "The Washington Post"
+        },
+        {
+          "headline": "France’s Government Survives No-Confidence Votes, Clearing Path for Budget",
+          "summary": "France's government survived no-confidence votes after lawmakers from Marine Le Pen's party kept it afloat, WSJ reports, clearing the way for €47 billion in spending cuts and tax increases to pass before year-end.",
+          "url": "https://www.wsj.com/world/europe/frances-government-survives-no-confidence-votes-clearing-path-for-budget-5bbe2f22?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+          "summary": "Japan approved a major defence spending boost, with its plan calling China its greatest strategic challenge. BBC News says Beijing accused Tokyo of threatening regional peace.",
+          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "summary": "Romania accuses Russia of attacking three cargo ships in its waters, BBC News reports, amid growing concern across Europe over Russian hybrid attacks.",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "summary": "Russia says Ukraine struck the bridge to Crimea and that train services were temporarily suspended. BBC News says the extent of the damage is unclear.",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+          "summary": "The Hindu reports that the RBI's December minutes show a 5-1 vote for a 50-bps hike, which raised the repo rate to 6% while keeping a calibrated tightening stance. The Governor called for a firm and forceful response to inflation.",
+          "url": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Aurobindo Pharma acquires 70% in U.S. supplements firm Lightning Intermediate for $115.5 million",
+          "summary": "Aurobindo Pharma, through its subsidiary Vespyr Brands, is acquiring 70% of the US supplements firm Lightning Intermediate for $115.5 million, with a potential $7 million milestone payment, The Hindu reports.",
+          "url": "https://www.thehindu.com/business/aurobindo-pharma-acquires-70-in-us-supplements-firm-lightning-intermediate-for-1155-million/article71834503.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Now, Bank Of Maharashtra Hit By A Cybersecurity Breach, Begins Assessment",
+          "summary": "State-owned Bank of Maharashtra has reported a cybersecurity incident and begun a detailed assessment of its extent, according to Inc42.",
+          "url": "https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/",
+          "source": "Inc42"
+        },
+        {
+          "headline": "Two VIT-AP University students flag critical flaw in NASA system, earn Letter of Recognition",
+          "summary": "Two VIT-AP University students flagged a critical flaw in a NASA system and received a Letter of Recognition, Mint reports.",
+          "url": "https://www.livemint.com/news/trends/two-vit-ap-university-students-flag-critical-flaw-in-nasa-system-earn-letter-of-recognition-11797688903377.html",
+          "source": "Mint"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+          "summary": "At QCon AI New York, OpenAI's Jason Zhou said the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. InfoQ reports it took about six years to reach one million pull requests and about six months to reach two million.",
+          "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "AI code review misses 75% of hidden vulnerabilities",
+          "summary": "LeadDev reports that AI code review misses 75% of hidden vulnerabilities, describing the tools as fast, cheap and easily fooled.",
+          "url": "https://leaddev.com/technical-direction/ai-code-review-misses-75-of-hidden-vulnerabilities?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "AI makes bad code look good",
+          "summary": "LeadDev offers guidance on keeping AI-generated bad code out of code review.",
+          "url": "https://leaddev.com/ai/ai-makes-bad-code-look-good?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "Owning the story and outsourcing visuals to AI",
+          "summary": "Martin Fowler's site carries a piece by Sumeet Gayathri Moghe arguing that AI generates slides and video best after the author has written the narrative as a script, which gives the AI a tight specification.",
+          "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+          "source": "Martin Fowler"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Paper or postmortem of the week",
+    "format": "postmortem",
+    "title": "Pinning each record to one database during a live migration",
+    "body": "A migration of a live financial system from one database to another has a hard constraint: a user who writes a record and reads it back a moment later must see that write. LinkedIn's engineers faced this moving financial systems from Oracle to MySQL without downtime, and InfoQ's report describes the mechanism they introduced, called Database Pin. I could not open the full article from this environment, so this piece rests on InfoQ's summary and general design reasoning, not on LinkedIn's own numbers.\n\nThe core idea is per-entity routing. Instead of switching all traffic at once, each entity is pinned to whichever database currently holds its authoritative copy. A request for that entity always goes to its pin, so a read after a write cannot land on a replica that has not yet caught up. According to InfoQ, the pin is a short-lived record, bidirectional replication keeps both databases in step, and feature flags control which traffic moves and when.\n\nThe takeaway for a design is to shrink the unit of cutover. A big-bang switch makes consistency a global property, and a global property is hard to verify. A per-entity pin makes it local: you can move one entity, check it, and move it back. Bidirectional replication is what makes reversal safe, because the old system never goes stale while the new one is proving itself.\n\nThree questions are worth asking before copying the pattern. What happens to an entity while its pin is changing? Who owns the pin record, and how long may it live before it is treated as stale? How will you detect a write that bypassed the router? Those are the failure modes of any routing-based migration, and the pin record is where each must be answered. For a financial workload, add an audit trail of every pin change, since that trail is what lets you reconstruct who owned an entity at a given time.",
+    "url": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  },
+  "liveWell": {
+    "productivity": {
+      "tip": "Make a new habit small enough to start in two minutes, so it is easy to begin and then easy to repeat. The two-minute rule, credited to James Clear, is one of the habit-building ideas revisited in this year-end episode.",
+      "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/"
+    },
+    "health": {
+      "tip": "If you are over 40, plan exercise around what your body can currently handle rather than what you remember it handling, since people tend to overestimate their capacity and that is how injuries happen.",
+      "url": "https://www.nytimes.com/2026/12/19/well/move/sports-injuries-aging-advice.html"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-23",
+      "note": "GDP for the third quarter, third estimate (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "U.S. stock markets close early, at 1:00 p.m. ET"
+    },
+    {
+      "date": "2026-12-25",
+      "note": "U.S. stock markets closed for Christmas"
+    },
+    {
+      "date": "2027-01-01",
+      "note": "U.S. stock markets closed for New Year's Day"
+    }
+  ],
+  "weekend": {
+    "weekInReview": "This was a week in which export controls, AI financing and security incidents shared the front page. U.S. stocks ended the week higher, WSJ reported on Friday, on better consumer sentiment and renewed optimism around artificial intelligence. Nvidia shares rose nearly 12% on Thursday, CNBC reported, after Commerce Secretary Howard Lutnick's Senate hearing, and Commerce then added dozens of entities, including Megaspeed Indonesia, to its trade blacklist. Nvidia is now asking cloud providers to report suspected export-control violations. Micron said revenue would almost triple year over year this quarter, while CNBC noted that skepticism about the buildout remains. Anthropic closed above a $2 trillion market cap for the first time, and the New York Times asked what would happen if CoreWeave, which is carrying a mountain of debt, were to falter.\n\nOn security, 1Password traced its November breach to malware delivered in a fake job interview, Dragos named a tenth known strain of industrial control system malware, and Polish energy firms Orlen and Tauron reported cyberattacks. Microsoft moved its post-quantum readiness target to 2027 after an NSA warning, and GitLab.com added post-quantum SSH keys.\n\nPrices and earnings data were unavailable at gather time, so this edition carries no watchlist moves. Markets close early on Dec. 24 and stay shut on Dec. 25. The next data releases are third-quarter GDP and November personal income and spending with PCE inflation, both on Dec. 23.",
+    "longReads": [
+      {
+        "headline": "Nvidia’s Unwind",
+        "summary": "The Net Interest newsletter takes up the theme that inside every company there is a bank dying to get out, in a piece on Nvidia.",
+        "url": "https://www.netinterest.co/p/nvidias-unwind",
+        "source": "Net Interest"
+      },
+      {
+        "headline": "DC needs a playbook for frontier AI lab financial distress",
+        "summary": "Semafor argues that frontier labs sitting on billions of dollars of cash may look like financial fortresses but are not, and that Washington should plan for their possible financial distress.",
+        "url": "https://www.semafor.com/article/12/18/2026/dc-needs-a-playbook-for-frontier-ai-lab-financial-distress",
+        "source": "Semafor"
+      },
+      {
+        "headline": "The Pulse: Why did Outlook Email go down for 24 hours?",
+        "summary": "The Pragmatic Engineer's newsletter looks inside Microsoft's largest-ever outage, which took Outlook email down for 24 hours, and covers an IBM HashiCorp outage and security incident.",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+        "source": "The Pragmatic Engineer"
+      },
+      {
+        "headline": "Approaching security as risks accelerate.",
+        "summary": "Will Larson argues that the rate of security findings will keep accelerating over the next several years and that every engineering organization needs a strategy for it, prompted by the NSA's advisory.",
+        "url": "https://lethain.com/security-strategy/",
+        "source": "Irrational Exuberance"
+      },
+      {
+        "headline": "2027 is the year the can-kicking will stop",
+        "summary": "Semafor argues that the story told about the American economy has run ahead of the substance and that the worrying facts will catch up in 2027.",
+        "url": "https://www.semafor.com/article/12/18/2026/the-year-the-can-kicking-will-stop",
+        "source": "Semafor"
+      },
+      {
+        "headline": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+        "summary": "The Pragmatic Engineer reports that open models threaten the business models of leading closed AI companies, which are lobbying for tough regulation.",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+        "source": "The Pragmatic Engineer"
+      },
+      {
+        "headline": "2026: The Most Surprising Year Ever in Tech",
+        "summary": "The New York Times Hard Fork podcast looks back at 2026 in tech, in an episode that also covers Lutnick.",
+        "url": "https://www.nytimes.com/2026/12/18/podcasts/hardfork-lutnick-year-in-tech.html",
+        "source": "The New York Times"
+      }
+    ],
+    "listen": {
+      "title": "Building AI agents with Angie Jones",
+      "summary": "Angie Jones, vice president of the Agentic AI Foundation, explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test and secure agents of their own.",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones"
+    }
+  },
+  "runReport": {
+    "sourcesReached": 59,
+    "fetchesFailed": [
+      "Cloudflare Blog",
+      "InfoQ",
+      "arXiv cs.DC",
+      "Don't Worry About the Vase",
+      "The Transcript",
+      "The Seattle Times",
+      "The Indian Express",
+      "Zen Habits"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
