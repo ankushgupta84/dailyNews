@@ -1,0 +1,417 @@
+{
+  "date": "2026-12-20",
+  "kind": "sunday",
+  "generatedAt": "2026-12-20T15:19:09Z",
+  "frontPage": [
+    {
+      "headline": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "summary": "Attackers are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command, which installs malware. BleepingComputer says the comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "whyItMatters": "Issue trackers have become a delivery channel for malware, so a fix pasted into a bug thread deserves the same suspicion as any unreviewed script."
+    },
+    {
+      "headline": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
+      "summary": "The Wall Street Journal reports that U.S. peace envoys floated to the Kremlin a plan to rethink Europe's security arrangements. The headline says Putin welcomes the idea, and the report says allies are asking whether America is still on their side.",
+      "url": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=rss_worldnews",
+      "source": "The Wall Street Journal",
+      "whyItMatters": "A reopening of European security terms would spill into export controls, energy policy and defense-tech procurement that chip and cloud companies plan around."
+    },
+    {
+      "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night, NPR reports. It was the largest rally since Prime Minister Gadi Eisenkot took office earlier this month, and authorities stepped up warnings against protest violence targeting Arab citizens.",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+      "source": "NPR",
+      "whyItMatters": "Sustained unrest in a major hub for cybersecurity companies is worth tracking for its effect on that sector's deals and staffing."
+    },
+    {
+      "headline": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+      "summary": "The New York Times reports that the Senate approved a surveillance extension while the National Defense Authorization Act stalled. The impasse threatened to end a more than six-decade streak of bipartisan action on the annual legislation.",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+      "source": "The New York Times",
+      "whyItMatters": "The annual defense bill is where much U.S. policy on chips, cloud and AI procurement ends up, so a delay leaves those rules unsettled."
+    },
+    {
+      "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Ukraine says fresh strikes on the Crimean Bridge halted rail traffic. The BBC reports that services across the bridge are suspended while officials inspect the structure for damage.",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "whyItMatters": "The bridge is a supply route for Russian forces, so the length of the closure will indicate how serious the damage is."
+    },
+    {
+      "headline": "DC needs a playbook for frontier AI lab financial distress",
+      "summary": "Semafor argues that frontier AI labs sitting on billions of dollars of cash may look like financial fortresses but are not, and that Washington should begin planning for the prospect of their financial distress.",
+      "url": "https://www.semafor.com/article/12/18/2026/dc-needs-a-playbook-for-frontier-ai-lab-financial-distress",
+      "source": "Semafor",
+      "whyItMatters": "Frontier labs are among the largest buyers of GPU clusters and cloud capacity, so their finances bear on the suppliers that build for them."
+    },
+    {
+      "headline": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+      "summary": "MarketWatch reports that within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year, and charts how the memory maker became one of America's biggest moneymakers.",
+      "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "whyItMatters": "Memory has moved from a cyclical afterthought to a gating component of AI hardware, which raises how much the supply of it matters to system designers.",
+      "tags": [
+        "MU",
+        "NVDA"
+      ]
+    }
+  ],
+  "watchlist": {
+    "asOf": "unavailable",
+    "movers": [],
+    "earnings": [],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-23",
+        "event": "GDP for the third quarter, third estimate (8:30 a.m. ET)",
+        "note": "First look at the third quarter's growth"
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)",
+        "note": "The November inflation reading to watch"
+      },
+      {
+        "date": "2026-12-24",
+        "event": "U.S. stock markets close early, at 1:00 p.m. ET",
+        "note": "Shortened trading session"
+      },
+      {
+        "date": "2026-12-25",
+        "event": "U.S. stock markets closed for Christmas",
+        "note": "No trading"
+      },
+      {
+        "date": "2027-01-01",
+        "event": "U.S. stock markets closed for New Year's Day",
+        "note": "No trading"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+          "summary": "Stocks surged out of correction territory, but MarketWatch says contrarian analysts continue to believe the market's trend is down.",
+          "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+          "summary": "MarketWatch asks whether stocks can finish December with a rally of a kind not seen in 18 years, framing the goal as simply breaking even for the month.",
+          "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+          "summary": "The full Senate voted on Sunday morning to confirm President Trump's commissioner picks at the SEC and CFTC, The Block reports, as oversight of crypto and prediction markets looms.",
+          "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+          "source": "The Block"
+        },
+        {
+          "headline": "The silver-lining lending playbook",
+          "summary": "Semafor reports that private credit's long-horizon funding base makes it more resilient than banks, though retail money may have come in too fast.",
+          "url": "https://www.semafor.com/article/12/18/2026/the-silver-lining-lending-playbook",
+          "source": "Semafor"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+          "summary": "The Pragmatic Engineer says open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. The headline asks whether Anthropic and Microsoft are teaming up to stop capable open models.",
+          "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+          "source": "The Pragmatic Engineer",
+          "whyItMatters": "Rules that restrict capable open models would change which models enterprises can run inside their own security boundary."
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "Corporate America Scrambles as Cyberattacks Disrupt Businesses Worldwide",
+          "summary": "The Wall Street Journal reports that corporate America is scrambling as cyberattacks disrupt businesses worldwide.",
+          "url": "https://www.wsj.com/business/corporate-america-scrambles-as-cyberattacks-disrupt-businesses-worldwide-7311e099?mod=rss_Technology",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "summary": "Australia's Home Affairs department was hit in the latest of a string of cyber-attacks that have affected a number of organisations across the country in recent weeks, the BBC reports.",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+          "summary": "Japanese gaming company Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. BleepingComputer reports that up to 2.24 million accounts are affected.",
+          "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+          "summary": "Audited DeFi protocols Panoptic and EVAA lost over $1.5 million in separate exploits. The Block says the attacks show the limits of security audits in finding novel vulnerabilities in commonly used protocols.",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+          "source": "The Block"
+        },
+        {
+          "headline": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+          "summary": "Canton Network activated post-quantum signatures 11 days after fast-tracking the rollout. The Block notes that holders are not protected yet, because they must move their assets to a compatible wallet to use the new signatures.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+          "source": "The Block"
+        },
+        {
+          "headline": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+          "summary": "Bitcoin developers revised their 'Waystone' quantum upgrade proposal and dropped Tripwire after community pushback, The Block reports. Dormant bitcoin addresses also moved $92 million after more than a decade.",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+          "source": "The Block"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
+          "summary": "PlanetScale developer educator Ahmed Darwich compared Go and Rust in a blog post, arguing that each language has its place for specific reasons. The Register frames the piece around AI making rewrites relatively easy.",
+          "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+          "source": "The Register",
+          "whyItMatters": "A cheaper rewrite makes the language choice a question of operating characteristics, not of migration cost."
+        },
+        {
+          "headline": "Presentation: Use For",
+          "summary": "Ethan Brierley presents an origin-based model for Rust lifetimes using Polonius and sets of loans, covering referencing, covariance, contravariance and invariance across structs and function pointers. The talk also covers higher-ranked trait bounds and DeserializeOwned.",
+          "url": "https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+          "source": "InfoQ Architecture"
+        },
+        {
+          "headline": "Google ML Kit Decisions API Brings Fast Text- and Image-Based Decisions to Android",
+          "summary": "Google's ML Kit Decisions API is now in alpha. It is designed for fast, structured, on-device decisions rather than open-ended text generation, with more complex tasks delegated to cloud-based Gemini models.",
+          "url": "https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+          "source": "InfoQ Architecture"
+        },
+        {
+          "headline": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "summary": "Simon Willison gives a behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are built using MacWhisper and Claude Code.",
+          "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+          "source": "Simon Willison"
+        },
+        {
+          "headline": "Fragments: November 20",
+          "summary": "Martin Fowler relays an experiment by Marcus Borg on whether healthy code is cheaper for agents to review. It put the difference between a typical unhealthy pull request (CodeHealth 2.8) and a healthy one (9.7) at 22 to 35%, across three LLMs and 465 pull requests on 246 open source repositories, with health measured by CodeScene.",
+          "url": "https://martinfowler.com/fragments/2026-11-20.html",
+          "source": "Martin Fowler",
+          "whyItMatters": "If code health changes what agents cost to review, it becomes a budget line as well as a quality goal."
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": []
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "UW Nobel laureate David Baker identifies 3 additional papers with ‘potentially concerning’ data",
+          "summary": "After a startup that uses AI to scan scientific literature for errors flagged a paper from David Baker's lab at the University of Washington, the Nobel laureate reviewed more than 200 publications and found potential problems in three more, GeekWire reports.",
+          "url": "https://www.geekwire.com/2026/uw-nobel-laureate-david-baker-identifies-3-additional-papers-with-potentially-concerning-data/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "We asked Claude to pick our top 5 podcast moments of the year, and then it joined the conversation",
+          "summary": "On the GeekWire Podcast, Claude picks the team's top five moments of 2026, from Bill Gates on the risks of AI to a police car pulling up mid-recording in Cleveland, then joins the show through voice mode to explain its choices and take pushback.",
+          "url": "https://www.geekwire.com/2026/we-asked-claude-to-pick-our-top-5-podcast-moments-of-the-year-and-then-it-joined-the-conversation/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "summary": "Tens of thousands of Hezbollah supporters protested in central Beirut, the BBC reports, amid what it calls the worst confrontation between the armed group and the Lebanese state in almost two decades.",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Serbia seeks international help to investigate factory explosion",
+          "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, and is seeking international help with the investigation. The BBC notes the allegation that U.S. officials blame Russian spies.",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+          "summary": "The Saudi-led coalition says a drone from the Iran-backed Houthis struck liquefied petroleum gas company Khazeen in the western Saudi port city of Jeddah, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+          "summary": "The New York Times reports that President Trump's highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+          "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "France deploys 70,000 police to stanch protests over high costs",
+          "summary": "The Washington Post reports that an estimated 73,000 protesters took part nationwide in France and about 650 people were arrested, but no major incidents of violence were reported.",
+          "url": "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/",
+          "source": "The Washington Post"
+        },
+        {
+          "headline": "We’re Finally Seeing a Desire for National AI Regulation",
+          "summary": "The Wall Street Journal writes that the week gave a preview of what to expect under a Democratic-controlled Congress, and sees a growing desire for national AI regulation.",
+          "url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?mod=rss_Technology",
+          "source": "The Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "How significant is the India-Canada CEPA | Explained",
+          "summary": "The Hindu explains that India and Canada completed negotiations on a trade deal in less than 10 months, a sharp turn from relations that were strained not long ago.",
+          "url": "https://www.thehindu.com/business/Economy/how-significant-is-the-india-canada-cepa-explained/article71831615.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
+          "summary": "The New York Times reports that many workers remain missing after what is already India's deadliest mine explosion in decades. Miners told the paper they had warned their bosses about dangerous conditions.",
+          "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Bank of Maharashtra reverses BCCI’s ₹3.5 crore: Weak 'maker-checker' system exploited? What police revealed",
+          "summary": "A cyberattack on Bank of Maharashtra caused losses of about ₹92.54 crore, including ₹3.92 crore taken from the BCCI, which the bank later reversed. Mint reports that police say attackers manipulated online banking roles and OTPs to carry out 1,113 transactions across 57 banks, and the investigation is ongoing.",
+          "url": "https://www.livemint.com/news/india/bank-of-maharashtra-reverses-bcci-s-rs-3-5-crore-weak-maker-checker-system-exploited-what-police-revealed-11797762175774.html",
+          "source": "Mint"
+        },
+        {
+          "headline": "Bank union opposes Bill to raise limit of FDI in PSU banks, threatens strike",
+          "summary": "The United Forum of Bank Unions says it opposes a Bill to raise the limit of foreign direct investment in public-sector banks, and threatens a strike, The Hindu reports.",
+          "url": "https://www.thehindu.com/business/Economy/bank-union-opposes-bill-to-raise-limit-of-fdi-in-psu-banks-threatens-strike/article71835513.ece",
+          "source": "The Hindu"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Junior engineers are shipping without learning",
+          "summary": "LeadDev asks how junior engineers learn when agents write the code.",
+          "url": "https://leaddev.com/software-quality/junior-engineers-are-shipping-without-learning?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev",
+          "whyItMatters": "If review and debugging are where juniors used to learn, teams need to put that practice back on purpose."
+        },
+        {
+          "headline": "The best engineers will write less code",
+          "summary": "LeadDev argues that AI is changing what it means to be a great engineer, and that the best engineers will write less code.",
+          "url": "https://leaddev.com/software-quality/the-best-engineers-will-write-less-code?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "What if AI goes dark tomorrow?",
+          "summary": "LeadDev asks what engineers actually know if AI goes dark tomorrow.",
+          "url": "https://leaddev.com/ai/what-if-ai-goes-dark-tomorrow?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev",
+          "whyItMatters": "The question works as a dependency review for skills: which of them could the team still perform unaided?"
+        },
+        {
+          "headline": "Shipping 100+ PRs to production in a week",
+          "summary": "Will Larson of Irrational Exuberance reports shipping 100+ pull requests to production in a week, reaching 115 the week of November 9th. His peak seven-day period reached 170 merged PRs, of which 17 were written on a harness running on his laptop.",
+          "url": "https://lethain.com/passing-100-prs-in-a-week/",
+          "source": "Irrational Exuberance"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "The long view",
+    "format": "explainer",
+    "title": "Sorting a system into fast variables and slow ones",
+    "body": "A common feeling among engineers is that everything has changed. Will Larson, writing at Irrational Exuberance, opens by describing it: each time he logs into X he is told the world has changed, replies on LinkedIn read as if a model wrote them, yet he is unsure the conversation itself has improved. He also says he is having more fun in software than in many years, so the sensation is not foreign to him. His excerpt then turns on the point that, set aside the memes and the mania, the tools have changed. The rest of that argument sits on a page I could not open, so this piece builds only on that opening and adds a method of my own.\n\nThe method is to sort a system into fast variables and slow variables. Fast variables are the tools: which model writes the code, which agent harness runs it, which vendor hosts it. They turn over in months, and any design that hard-codes them ages quickly. Slow variables are the things a tool operates on: the contracts between services, the data a business must keep correct, who is allowed to do what, how a failure gets noticed and rolled back. These change over years, and they decide whether a system survives a tool swap.\n\nTake an agent that opens pull requests. Its model and prompt are fast: expect to replace them. The slow part is the review gate, the test suite that defines correct behaviour, the credentials the agent holds, and the audit trail of what it changed. If those are sound, upgrading the agent is a routine change. If they are weak, a better agent only produces mistakes faster.\n\nA practical use of the split is a yearly design review with two columns. For each component, write down whether its failure modes come from a fast variable or a slow one, then spend design effort in proportion to how long the slow ones will last. The tools will keep changing, and the review should say where to put the design effort that outlasts them.",
+    "url": "https://lethain.com/everything-that-hasnt-changed/"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "People over 40 often overestimate how much their bodies can handle, so plan new exercise around your current ability rather than your expectations.",
+      "url": "https://www.nytimes.com/2026/12/19/well/move/sports-injuries-aging-advice.html"
+    },
+    "eating": {
+      "tip": "Fenugreek contains 4-hydroxyisoleucine, an amino acid that may help with blood sugar control, which makes the spice a candidate to add to home cooking.",
+      "url": "https://nutritionfacts.org/blog/how-fenugreek-may-help-prevent-and-treat-diabetes/"
+    },
+    "productivity": {
+      "tip": "To make a habit stick, shrink it until it takes two minutes to start. The \"two-minute rule\" comes from James Clear, author of Atomic Habits.",
+      "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-23",
+      "note": "GDP for the third quarter, third estimate (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "U.S. stock markets close early, at 1:00 p.m. ET"
+    },
+    {
+      "date": "2026-12-25",
+      "note": "U.S. stock markets closed for Christmas"
+    },
+    {
+      "date": "2027-01-01",
+      "note": "U.S. stock markets closed for New Year's Day"
+    }
+  ],
+  "weekend": {
+    "weekInReview": "Prices were unavailable when this edition was gathered, so there is no market recap, and the earnings calendar was also unavailable, so no company reports are listed. What the brief does show is a short, holiday-thinned week for markets.\n\nOn Dec. 23 the third estimate of third-quarter GDP and the November personal income and spending report, which includes PCE inflation, are both due at 8:30 a.m. ET. U.S. stock markets close early, at 1:00 p.m. ET, on Dec. 24, stay closed on Dec. 25 for Christmas, and are closed again on Jan. 1 for New Year's Day.\n\nGoing in, MarketWatch notes that stocks surged out of correction territory while contrarian analysts still believe the trend is down, and asks whether December can end with a rally not seen in 18 years. Beyond markets, the themes carried over from this week are the spread of cyberattacks, with Australia's Home Affairs department the latest victim and fake fixes aimed at developers on GitHub, plus the open question of how AI labs fund themselves, which Semafor frames as a matter for policy planning. Watch whether the PCE reading changes the tone before the early close.",
+    "longReads": [
+      {
+        "headline": "I Gave a Team of AI Agents $1,000 to Trade Stocks. They Lost a Third of It.",
+        "summary": "A Wall Street Journal reporter gave a team of AI agents $1,000 to trade stocks for weeks. The headline says they lost a third of it, with strategies that ranged from conservative to aggressive.",
+        "url": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main",
+        "source": "The Wall Street Journal"
+      },
+      {
+        "headline": "How Artex Became the Open-Source Weapon for Global Hackers",
+        "summary": "The Wall Street Journal tells how a researcher known online as Autumn-27 built Artex to help companies spot network flaws, and how hackers now use it to breach banks and insurers.",
+        "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc?mod=rss_Technology",
+        "source": "The Wall Street Journal"
+      },
+      {
+        "headline": "Trump wants a Venezuela gold rush, but armed groups control the mining regions",
+        "summary": "The Washington Post reports that widespread illegal mining by militants could challenge the administration's vision for Venezuela's gold, according to maps and satellite imagery.",
+        "url": "https://www.washingtonpost.com/world/2026/12/20/trump-wants-venezuela-gold-rush-armed-groups-control-mining-regions/",
+        "source": "The Washington Post"
+      }
+    ]
+  },
+  "runReport": {
+    "sourcesReached": 55,
+    "fetchesFailed": [
+      "Ground Truths",
+      "The Seattle Times",
+      "The Indian Express",
+      "Zen Habits",
+      "Irrational Exuberance"
+    ],
+    "sectionsShort": [
+      "ai-datacenter",
+      "health-tech"
+    ],
+    "fullReads": 0
+  }
+}
