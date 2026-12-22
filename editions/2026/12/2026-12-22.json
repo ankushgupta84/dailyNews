@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-22",
+  "kind": "weekday",
+  "generatedAt": "2026-12-22T17:00:00Z",
+  "frontPage": [
+    {
+      "headline": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "summary": "The House passed bills tightening export controls on advanced AI chips to China and sent them to President Trump. CNBC reports lawmakers renewed the push amid the scandal around Nvidia CEO Jensen Huang.",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "source": "CNBC",
+      "whyItMatters": "Tighter chip rules raise the odds of supply and compliance changes for GPU vendors, toolmakers and the cloud providers that buy from them.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "summary": "Ivanti suspended all of its IT Service Management cloud environments on Monday in response to an AI-powered cyberattack that first affected its Washington (WAZ) data center region.",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "source": "BleepingComputer",
+      "whyItMatters": "When a vendor's hosted management plane goes offline, every customer tenant shares the blast radius, which is the argument for tested fallbacks around SaaS control planes."
+    },
+    {
+      "headline": "AI agents used in hacking campaign targeting US, European defense industries",
+      "summary": "Cybersecurity firm Hunt.io reported evidence of an operation in which AI agents identified potential victims, exploited vulnerabilities, assessed whether attacks worked and decided next steps, often without human intervention. The Record says the campaign targeted US and European defense industries.",
+      "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+      "source": "The Record",
+      "whyItMatters": "Automated attack loops shorten the gap between exposure and exploitation, which favours patching and detection that do not wait for a person."
+    },
+    {
+      "headline": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "summary": "Apple released security updates for a high-severity zero-day flaw in MobileBackup. BleepingComputer reports it was exploited in \"extremely sophisticated\" targeted attacks against iOS devices.",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "whyItMatters": "Targeted exploitation of a device component is a reminder to keep managed mobile fleets on current releases.",
+      "tags": [
+        "AAPL"
+      ]
+    },
+    {
+      "headline": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+      "summary": "Nvidia CEO Jensen Huang told employees he will work tirelessly to earn back their trust, in a holiday letter that CNBC published in full.",
+      "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+      "source": "CNBC",
+      "whyItMatters": "Leadership credibility at the dominant GPU supplier bears on how customers and regulators treat its compliance claims.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Anthropic and OpenAI announce new models as safety debate intensifies",
+      "summary": "Anthropic and OpenAI announced new models, CNBC reports, as Anthropic faces backlash over safeguards it announced last week.",
+      "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+      "source": "CNBC",
+      "whyItMatters": "Rapid model releases alongside contested safeguards make model access policy a moving dependency for teams building agent systems."
+    },
+    {
+      "headline": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.",
+      "summary": "Oracle says its data center build-out is fully funded. The Wall Street Journal reports that getting paid back depends on its biggest AI customer, OpenAI.",
+      "url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?mod=rss_Technology",
+      "source": "The Wall Street Journal",
+      "whyItMatters": "Counterparty concentration is the main thing to watch in AI capacity buildouts, because the lender's risk sits with the customer's funding.",
+      "tags": [
+        "ORCL"
+      ]
+    }
+  ],
+  "watchlist": {
+    "asOf": "unavailable",
+    "movers": [],
+    "earnings": [],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-23",
+        "event": "GDP for the third quarter, third estimate (8:30 a.m. ET)",
+        "note": "Final look at third-quarter growth."
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)",
+        "note": "The inflation gauge investors are watching."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "U.S. stock markets close early, at 1:00 p.m. ET",
+        "note": ""
+      },
+      {
+        "date": "2026-12-25",
+        "event": "U.S. stock markets closed for Christmas",
+        "note": ""
+      },
+      {
+        "date": "2027-01-01",
+        "event": "U.S. stock markets closed for New Year's Day",
+        "note": ""
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Chip stocks fall after House passes bill tightening AI export controls",
+          "summary": "Chip stocks fell after the House passed a bill tightening AI export controls. ASML warned the legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "source": "CNBC",
+          "tags": [
+            "ASML"
+          ]
+        },
+        {
+          "headline": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+          "summary": "SAP is looking to buy AI business-planning startup Pigment, and a source puts the price at $3 billion, CNBC reports. The deal follows the company spending tens of billions of dollars on its cloud business.",
+          "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "How Dell’s stock defied the doubters to become one of the S&P 500’s biggest winners this year",
+          "summary": "MarketWatch reports Dell pushed past elevated memory-chip costs and a sluggish PC market, riding strong AI server demand to become one of the S&P 500's biggest winners this year.",
+          "url": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "summary": "The Federal Reserve Board said the additional capital requirement for the largest and most complex banks will stay at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect.",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "source": "Federal Reserve"
+        },
+        {
+          "headline": "Oil prices surge 3% amid fresh escalation in West Asia, attacks on vessels",
+          "summary": "Mint reports oil prices rose over 3% on Tuesday as the escalating conflict in West Asia and a record week of attacks on tankers in the Strait of Hormuz rattled global energy markets.",
+          "url": "https://www.livemint.com/news/oil-prices-surge-3-amid-fresh-escalation-in-west-asia-attacks-on-vessels-11797946768056.html",
+          "source": "Mint"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
+          "summary": "The EIA says data center demand is driving a planned 1GW expansion of US nuclear capacity through uprates. Data Center Dynamics notes the number could in fact be much bigger.",
+          "url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
+          "source": "Data Center Dynamics",
+          "whyItMatters": "Firm power added at existing plants matters to anyone planning large AI sites."
+        },
+        {
+          "headline": "Trane Technologies to pay $6.75bn for cooling vendor BAC",
+          "summary": "Trane Technologies will pay $6.75bn for cooling vendor BAC, Data Center Dynamics reports.",
+          "url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/",
+          "source": "Data Center Dynamics",
+          "whyItMatters": "Cooling vendors are changing hands for large sums as heat loads rise."
+        },
+        {
+          "headline": "Bringing real-time security oversight to AI agents",
+          "summary": "Google DeepMind published an early assessment of its built-in security oversight agent for AI agents.",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "source": "Google DeepMind",
+          "whyItMatters": "Runtime oversight agents are an emerging way to constrain autonomous agents, and how they are evaluated will matter."
+        },
+        {
+          "headline": "China’s Moonshot AI Launches Cheaper, Faster AI Model",
+          "summary": "China's Moonshot AI launched a cheaper, faster model. The Wall Street Journal reports the company said its coding and agentic ability still delivers top-level performance among Chinese AI models and western AI companies' prior-generation models.",
+          "url": "https://www.wsj.com/tech/ai/chinas-moonshot-ai-launches-cheaper-faster-ai-model-12acc869?mod=rss_Technology",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+          "summary": "The New York Times reports Nvidia's clout in Silicon Valley and Washington had put muscle behind alternatives to technology developed by OpenAI and Anthropic, and its political problems now complicate that effort.",
+          "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+          "source": "The New York Times",
+          "tags": [
+            "NVDA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+          "summary": "BleepingComputer reports an operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations and media entities.",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+          "summary": "Quest Diagnostics told the Securities and Exchange Commission that data stolen in a cyberattack on a key system used to manage medical test results affects more than 2.4 million people, The Record reports.",
+          "url": "https://therecord.media/quest-cyberattack-data-sec",
+          "source": "The Record"
+        },
+        {
+          "headline": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
+          "summary": "British lawmakers from three parties are criticizing HM Revenue & Customs over a 2023 hack that exposed 8.5 million people's data and the agency's decision not to tell them. The Record reports the agency rejects the cover-up claims.",
+          "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
+          "source": "The Record"
+        },
+        {
+          "headline": "Coinbase discloses vendor data breach exposing KYC verification info",
+          "summary": "Coinbase says attackers who hacked identity verification provider AU10TIX stole some of its customers' KYC verification information, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+          "source": "BleepingComputer",
+          "whyItMatters": "A verification vendor's breach becomes the platform's data exposure, so vendor data minimisation belongs in design reviews."
+        },
+        {
+          "headline": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+          "summary": "Krebs on Security reports the Department of Justice unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters. The alleged leader of the group faced murder-for-hire charges in a Netherlands court, accused of plotting to kill one of the French suspects and a Google security researcher.",
+          "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+          "source": "Krebs on Security"
+        },
+        {
+          "headline": "LastPass warns of new phishing attacks targeting master passwords",
+          "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+          "source": "BleepingComputer"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Introducing global rate limiting",
+          "summary": "Cloudflare introduced global rate limiting, which protects origin servers from highly distributed attacks. Its post describes a tiered, push-based replication system that synchronizes counters across the edge network without sacrificing performance.",
+          "url": "https://blog.cloudflare.com/global-rate-limiting/",
+          "source": "Cloudflare Blog",
+          "whyItMatters": "Counter synchronization across a distributed edge is a pattern that applies to any quota or abuse control."
+        },
+        {
+          "headline": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
+          "summary": "InfoQ reports Anthropic redesigned code review after pull request volume surged, building Claude Approvals, a beta policy engine that routes changes to zero, one or two human reviewers and runs daily audits of production outcomes. By November 2026, 96 per cent of changes needed one reviewer or fewer, and reverts fell from 4.9 to 1.6 per 1000 merges.",
+          "url": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Inside Honeycomb's Move From Lambda Functions to Managed Instances",
+          "summary": "Honeycomb moved the bulk of its query compute from AWS Lambda Functions to AWS Lambda Managed Instances, which runs Lambda execution environments on EC2 capacity the customer chooses. InfoQ reports the move reduced costs by up to 56%.",
+          "url": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns",
+          "summary": "Pinterest rebuilt Guardian, its real-time abuse detection platform, replacing a monolith with independent execution paths for analytics, continuous event processing and historical replay. InfoQ reports Guardian V2, built on StarRocks, Apache Flink and Apache Iceberg, cuts indexed dataset column scale from 20K to 1K.",
+          "url": "https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+          "source": "InfoQ Architecture"
+        },
+        {
+          "headline": "groundcover Launches Investigations for On-Call Engineers and AI Agents",
+          "summary": "groundcover Investigations gives on-call engineers and AI agents a shared record of production incidents. InfoQ reports a moderator checks agent conclusions against the evidence, and engineers can steer the investigation from Slack.",
+          "url": "https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "STAT+: HHS watchdog probes Epic over information blocking",
+          "summary": "STAT's Health Tech newsletter reports an HHS watchdog is looking into Epic's alleged information blocking. The edition also covers paying for AI tools in medicine.",
+          "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/?utm_campaign=rss",
+          "source": "STAT",
+          "whyItMatters": "Information-blocking enforcement shapes what EHR vendors must expose through interoperability interfaces."
+        },
+        {
+          "headline": "Morning Headlines 12/22/26",
+          "summary": "HIStalk reports a 'cyber event' disrupted computer systems and phone lines at 20-hospital Orlando Health and its affiliate Baptist Health in Alabama on Monday morning.",
+          "url": "https://histalk2.com/2026/12/21/morning-headlines-12-22-26/",
+          "source": "HIStalk"
+        },
+        {
+          "headline": "25,000-nurse Kaiser Permanente union launches 2-day strike over AI",
+          "summary": "The California Nurses Association said its demands for AI liability and data security protections were not being addressed in contract negotiations. Kaiser Permanente said its use of the technology is being mischaracterized and that striking during the holiday season is \"irresponsible.\"",
+          "url": "https://www.fiercehealthcare.com/providers/25000-nurse-kaiser-permanente-union-launches-2-day-strike-over-ai",
+          "source": "Fierce Healthcare"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Cisco acquires 6-month-old AI security startup Crimson Ray for its Splunk unit",
+          "summary": "Cisco has acquired Crimson Ray, which made AI software to help corporate security teams investigate alerts, for its Splunk unit. GeekWire reports co-founder Karim Fanous, a former Microsoft and StrongDM engineering leader, is staying in Seattle with Splunk.",
+          "url": "https://www.geekwire.com/2026/cisco-acquires-6-month-old-ai-security-startup-crimson-ray-for-its-splunk-unit/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Seattle biotech Sana raises $100M, gets FDA go-ahead to test one-time treatment for type 1 diabetes",
+          "summary": "Sana Biotechnology has FDA clearance to start testing a one-time cell therapy for type 1 diabetes in about 12 patients. GeekWire reports two investment firms are putting $100 million into the company, which said in November that it needed new funding to stay in business.",
+          "url": "https://www.geekwire.com/2026/seattle-biotech-sana-raises-100m-gets-fda-go-ahead-to-test-one-time-treatment-for-type-1-diabetes/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "China and EU criticise US move to restrict AI chip exports",
+          "summary": "Beijing's Commerce Ministry warned it will take countermeasures if the US presses ahead after passing new laws restricting AI chip exports, the BBC reports. The headline says the EU also criticised the move.",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+          "summary": "NPR reports current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
+          "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+          "source": "NPR"
+        },
+        {
+          "headline": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit",
+          "summary": "The Wall Street Journal reports Iraq said a drone strike killed a commander of an Iranian-backed militia, while Iran launched missiles at Kuwait.",
+          "url": "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+          "summary": "New Israeli Prime Minister Eisenkot flies to Florida to meet President Trump for the first time, with Iran high on the agenda, the BBC reports.",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+          "summary": "The BBC reports the death toll from a blast in Serbia has risen to 20. Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are baseless.",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Stock markets fall for second day amid rising crude oil prices; Sensex drops 446 points",
+          "summary": "The 30-share BSE Sensex dropped 446.26 points, or 0.54%, to settle at 82,831.56, The Hindu reports. During the day it fell 1,125.11 points, or 1.35%, to 82,152.71.",
+          "url": "https://www.thehindu.com/business/Industry/stock-markets-fall-for-second-day-amid-rising-crude-oil-prices-sensex-drops-446-points/article71844703.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "WhatsApp hit with CCI probe over its blocking of rival AI agents",
+          "summary": "India's antitrust watchdog will investigate allegations that Meta abused its market dominance by blocking rival AI agents on WhatsApp while launching its own Muse assistant, Mint reports.",
+          "url": "https://www.livemint.com/news/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents-11797931344282.html",
+          "source": "Mint",
+          "tags": [
+            "META"
+          ]
+        },
+        {
+          "headline": "Meta summoned as government seeks explanation for Facebook, Instagram post takedowns",
+          "summary": "India's Ministry of Electronics and IT summoned Meta on December 22 over the blocking and takedowns of posts on Facebook and Instagram, Mint reports.",
+          "url": "https://www.livemint.com/news/india/indian-government-summons-meta-over-takedowns-of-posts-on-facebook-instagram-11797936932995.html",
+          "source": "Mint",
+          "tags": [
+            "META"
+          ]
+        },
+        {
+          "headline": "India must move beyond IT services to own AI products, IP: NASSCOM chief",
+          "summary": "NASSCOM President Rajesh Nambiar says India's technology industry must move beyond volume-led hiring and traditional services models as AI changes the economics of technology delivery. He said the traditional IT pyramid is not broken but is being reshaped.",
+          "url": "https://www.thehindu.com/business/Industry/india-must-move-beyond-it-services-to-own-ai-products-ip-nasscom-chief/article71842395.ece",
+          "source": "The Hindu"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "The Pulse: Why did Outlook Email go down for 24 hours?",
+          "summary": "The Pragmatic Engineer's newsletter looks inside what it calls Microsoft's largest-ever outage, the Outlook email outage that lasted 24 hours. It also covers IBM HashiCorp's biggest-ever outage and a security incident.",
+          "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+          "source": "The Pragmatic Engineer"
+        },
+        {
+          "headline": "Building AI agents with Angie Jones",
+          "summary": "The Pragmatic Engineer interviews Agentic AI Foundation VP Angie Jones, who explains why roughly 95% AI adoption barely moved shipping speed at Block and how engineers can build, test and secure agents of their own.",
+          "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+          "source": "The Pragmatic Engineer"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Security",
+    "format": "explainer",
+    "title": "Why one connection can still race itself",
+    "body": "This is written from the post's summary and general background, because the page itself could not be opened during this run.\n\nGoogle Project Zero's post concerns a Linux kernel TCP race condition tracked as CVE-2026-98432. The bug can be triggered when incoming packets belonging to a single TCP connection are processed concurrently. The route discussed publicly so far is Multipath TCP. The post describes a second route, built from the interaction of Receive-Side Scaling and IP fragmentation. Its author says the goal is not to judge how practical exploitation is.\n\nThe lesson is about an assumption many designs make without saying so: that one connection is handled by one thread of execution at a time. Network stacks usually keep that assumption true by steering all packets of a flow to the same CPU. Receive-Side Scaling is the mechanism that spreads traffic across CPU queues, normally by hashing packet header fields. As general background, fragmented IP packets do not all carry the same transport-layer fields, so a scheme that hashes on them can place pieces of related traffic in different places. Whether that is what this post exploits is a question for the post itself.\n\nWhat to take into a design review:\n\nFirst, list the invariants your code relies on that are enforced somewhere else, such as one flow per CPU or one writer per record. Ask what happens if a neighbouring layer weakens that guarantee for a legitimate reason, such as a performance feature.\n\nSecond, treat the second path to a bug as separate news. A flaw reachable through one feature is often reachable through another, so a mitigation that disables only the first path leaves the root cause in place.\n\nThird, when a vulnerability report says the author is not assessing practicality, read it as a map of attack surface rather than a verdict on risk. Your own threat model decides how much it matters. Read the original post before acting on any detail here.",
+    "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "Expect your ability to lag your ambition after 40: build up exercise load gradually instead of training at the level you remember, since people often overestimate how much their bodies can handle.",
+      "url": "https://www.nytimes.com/2026/12/19/well/move/sports-injuries-aging-advice.html"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-23",
+      "note": "GDP for the third quarter, third estimate (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "U.S. stock markets close early, at 1:00 p.m. ET"
+    },
+    {
+      "date": "2026-12-25",
+      "note": "U.S. stock markets closed for Christmas"
+    },
+    {
+      "date": "2027-01-01",
+      "note": "U.S. stock markets closed for New Year's Day"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 59,
+    "fetchesFailed": [
+      "The Seattle Times",
+      "The Indian Express",
+      "Zen Habits",
+      "Google Project Zero"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
