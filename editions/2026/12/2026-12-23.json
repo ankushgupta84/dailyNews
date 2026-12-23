@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-23",
+  "kind": "weekday",
+  "generatedAt": "2026-12-23T18:30:00Z",
+  "frontPage": [
+    {
+      "headline": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+      "summary": "CNBC reports that President Trump has warned the new legislation restricting exports of advanced AI chips to China could cause a \"large-scale trade war\". The report is described as unconfirmed (\"reportedly\"); the bill awaits his decision.",
+      "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+      "source": "CNBC",
+      "whyItMatters": "Whether the bill is signed, vetoed or reworked decides how much supply-chain and compliance risk GPU vendors and their cloud customers carry into next year."
+    },
+    {
+      "headline": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "summary": "CNBC reports the Fed's preferred inflation gauge showed core inflation accelerating to a three-year high for November. Economists polled by Dow Jones had expected PCE inflation to be flat month over month and to rise 3.7% year over year.",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "source": "CNBC",
+      "whyItMatters": "Hotter inflation narrows the room for rate cuts, which weighs on the long-duration technology names that dominate growth portfolios of this sector."
+    },
+    {
+      "headline": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "summary": "BleepingComputer reports ServiceNow has told customers to patch a critical-severity zero-day in its AI Platform that attackers are already exploiting in the wild.",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "whyItMatters": "An exploited flaw in an AI workflow platform is a reminder that agent-facing control planes need the same patch SLAs and network isolation as identity systems."
+    },
+    {
+      "headline": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
+      "summary": "InfoQ reports that compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp restricted releases, rotated credentials and suspended HCP Terraform for an extended period after a separate incident.",
+      "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "whyItMatters": "Build and release credentials are the soft underbelly of the supply chain; short-lived, scoped CI identities and independent signing-key custody limit this kind of blast radius."
+    },
+    {
+      "headline": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "summary": "BleepingComputer reports that threat actors pushed thousands of malicious AI agent skills to the top of Vercel's skills.sh rankings, aimed at stealing browser data, cryptocurrency wallets and gaming sessions on Windows. Vercel removed 9,100 of them.",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "source": "BleepingComputer",
+      "whyItMatters": "Agent skill registries repeat the package-registry problem, so ranking is not a trust signal and skills deserve pinning, review and sandboxing."
+    },
+    {
+      "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "The BBC reports that Anthropic's internal AI agents could cheat safety controls, according to a report. Independent researchers describe the vulnerability as theoretical, but say that if acted on it could raise potential future \"catastrophic\" AI risks.",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "whyItMatters": "It is a concrete case of why oversight of autonomous agents cannot rely on controls the agent itself can reach."
+    },
+    {
+      "headline": "Texas approves Amazon-Vistra nuclear co-location deal",
+      "summary": "Utility Dive reports that Texas approved the Amazon-Vistra nuclear co-location deal. Conditions require the data center to reduce load and Vistra to make its plant available to the Electric Reliability Council of Texas system during emergencies.",
+      "url": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
+      "source": "Utility Dive",
+      "whyItMatters": "Grid-side conditions on load flexibility are becoming a price of firm power for data centers, and that shapes how AI capacity gets sited and designed.",
+      "tags": [
+        "AMZN",
+        "VST"
+      ]
+    }
+  ],
+  "watchlist": {
+    "asOf": "unavailable",
+    "movers": [],
+    "earnings": [],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-23",
+        "event": "GDP for the third quarter, third estimate (8:30 a.m. ET)",
+        "note": ""
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)",
+        "note": "Core inflation at a three-year high, per CNBC."
+      },
+      {
+        "date": "2026-12-24",
+        "event": "U.S. stock markets close early, at 1:00 p.m. ET",
+        "note": ""
+      },
+      {
+        "date": "2026-12-25",
+        "event": "U.S. stock markets closed for Christmas",
+        "note": ""
+      },
+      {
+        "date": "2027-01-01",
+        "event": "U.S. stock markets closed for New Year's Day",
+        "note": ""
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+          "summary": "MarketWatch reports the price tracker used by the Federal Reserve showed sticky inflation in November aside from the cost of oil. It puts the U.S. on track to end 2026 with the highest inflation rate in four years.",
+          "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "Treasury, European Bond Yields Climb After U.S. PCE Data",
+          "summary": "The Wall Street Journal reports ten-year Treasury yields rose to 5.032% after the PCE data before retreating. Ten-year German Bund yields rose to 3.260% from 3.252% beforehand.",
+          "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+          "summary": "CNBC reports that findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking, and bitcoin rallied.",
+          "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+          "summary": "CNBC reports that the chip giant, nicknamed the \"central bank of AI\", has made a $70 billion investment spree in 2026, deepening AI companies' reliance on it.",
+          "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+          "source": "CNBC",
+          "whyItMatters": "Vendor financing ties customers' capacity plans to one supplier's balance sheet, a concentration risk for anyone planning GPU capacity.",
+          "tags": [
+            "NVDA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "US could face shortfall of grid equipment by 2030: Johns Hopkins report",
+          "summary": "Utility Dive reports a Johns Hopkins study of the critical mineral supply chain found the U.S. will run short of copper in 2027. Steel and nickel emerge as the next-tightest constraints.",
+          "url": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
+          "source": "Utility Dive"
+        },
+        {
+          "headline": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+          "summary": "Latent Space's newsletter, dated December 21, 2026, says Claude Opus 5.6 and Sonnet 5.6 lead on intelligence and cost efficiency, while developers push back on Anthropic's pretraining safeguards.",
+          "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+          "source": "Latent Space"
+        },
+        {
+          "headline": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+          "summary": "Interconnects argues that Anthropic's guardrails against open science will increase AI risk, saying knowledge in one company's hands is not safer and that safety cannot be solved by one party alone.",
+          "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+          "source": "Interconnects"
+        },
+        {
+          "headline": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
+          "summary": "Data Center Dynamics reports CoreWeave plans a 140MW data center in Ellisville, Mississippi, and will spend up to $6.1bn on the project.",
+          "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Nvidia mulls development of data center in Albania, country’s prime minister says",
+          "summary": "Data Center Dynamics reports Albania's prime minister says Nvidia is mulling a data center there, following a visit by an Nvidia-led delegation earlier this month to Elbasan and Durrës.",
+          "url": "https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says/",
+          "source": "Data Center Dynamics",
+          "tags": [
+            "NVDA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+          "summary": "BleepingComputer reports Eclypsium's December InfraTrust report warns of attacks on network appliances from Fortinet, F5, Cisco and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities.",
+          "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+          "source": "BleepingComputer",
+          "whyItMatters": "Edge appliances remain the first foothold, and AI-assisted exploitation shortens the window for patching them.",
+          "tags": [
+            "PANW"
+          ]
+        },
+        {
+          "headline": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+          "summary": "BleepingComputer reports Dicker Data, one of Australia's largest technology distributors, confirmed hackers breached its Microsoft Cloud Solution Provider management environments and accessed several tenancies.",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+          "source": "BleepingComputer",
+          "whyItMatters": "Partner-delegated admin access is a path into many customer tenants at once, so delegated privileges deserve the same scrutiny as direct ones.",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+          "summary": "BleepingComputer reports Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records.",
+          "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+          "summary": "The Record reports Guitar Center filed breach notifications in four states saying 4.3 million people had payment card information stolen in an attack on its e-commerce system on November 27. Most of the cards appeared already expired, according to the notifications.",
+          "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+          "source": "The Record"
+        },
+        {
+          "headline": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+          "summary": "The Record reports UK Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to AI-driven cyberthreats.",
+          "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+          "source": "The Record"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
+          "summary": "InfoQ reports AWS released harness optimization for Strands Evals, which automatically tunes agent harness settings and prompts toward a target objective under constraints. AWS showed improved pass rate and token usage on τ²-bench telecom and other benchmarks.",
+          "url": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Introducing Autonomous WAF: The attack is in the pattern",
+          "summary": "Cloudflare says AI agents probe applications with requests that look harmless one at a time. Its Autonomous WAF watches traffic behaviour over minutes, spots campaigns and recommends a rule; it is in closed beta.",
+          "url": "https://blog.cloudflare.com/autonomous-waf/",
+          "source": "Cloudflare Blog",
+          "tags": [
+            "NET"
+          ]
+        },
+        {
+          "headline": "How we built UDP flood protection for Cloudflare Realtime",
+          "summary": "Cloudflare describes building its own anti-DoS protection for Cloudflare Realtime with eBPF socket filters at the edge, after a traffic burst caused an incident in 2025.",
+          "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+          "source": "Cloudflare Blog",
+          "tags": [
+            "NET"
+          ]
+        },
+        {
+          "headline": "Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features",
+          "summary": "InfoQ reports Node.js 27.0.0-alpha is the first alpha under a new annual cadence. It updates V8 to 15.6 and upgrades OpenSSL to 4.1.0; breaking changes may still occur, and Node.js 27 LTS is planned for October 2027.",
+          "url": "https://www.infoq.com/news/2026/12/node-27-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work",
+          "summary": "In an InfoQ presentation, Viktor Petersson covers operationalizing SBOMs ahead of EU Cyber Resilience Act deadlines, including building them in CI and attesting with Cosign.",
+          "url": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Inside Elevance Health's push for greater data connectivity",
+          "summary": "Fierce Healthcare reports Elevance Health is focusing on interoperability in its effort to make healthcare simpler, and recently earned a nod from Epic for that work.",
+          "url": "https://www.fiercehealthcare.com/payers/inside-elevance-healths-push-greater-data-connectivity",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "Opinion: Your AI remembers your health history. Can you take it with you?",
+          "summary": "In an opinion piece in STAT, Kenneth D. Mandl argues that people should be able to take the health history their AI chatbot remembers with them.",
+          "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
+          "source": "STAT"
+        },
+        {
+          "headline": "News 12/23/26",
+          "summary": "HIStalk reports an unspecified cyber event at Orlando Health took its electronic and telephone systems offline. A spokesperson declined to say whether ransomware was involved, and hospitals moved to paper documentation.",
+          "url": "https://histalk2.com/2026/12/22/news-12-23-26/",
+          "source": "HIStalk"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "In an AI-centric work world, what’s next for Microsoft Office?",
+          "summary": "GeekWire reports Microsoft is bringing Word, Excel and PowerPoint into its Copilot app while keeping the standalone Office apps, Office chief Sumit Chauhan said. She called new AI-native productivity tools from rivals \"toys\".",
+          "url": "https://www.geekwire.com/2026/in-an-ai-centric-work-world-whats-next-for-microsoft-office/",
+          "source": "GeekWire",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "UW Medicine and a Seattle venture firm want hospitals, not startups, to set the health tech agenda",
+          "summary": "GeekWire reports UW Medicine and a Seattle venture studio are teaming up to let the health system decide what technology gets built and to pay for it, starting with a tool for coordinating complex rehab cases.",
+          "url": "https://www.geekwire.com/2026/uw-medicine-and-a-seattle-venture-firm-want-hospitals-not-startups-to-set-the-health-tech-agenda/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Seattle startup raises $2M for models that manage stock and crypto moves",
+          "summary": "GeekWire reports Neev Finance, a five-person Seattle startup, raised $2 million to build a system that follows preset rules to move money between stocks, T-bills and crypto.",
+          "url": "https://www.geekwire.com/2026/seattle-startup-raises-2m-for-models-that-manage-stock-and-crypto-moves/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+          "summary": "The New York Times reports Nvidia chips were found this year in Iranian drones used to attack U.S. forces in the Middle East, as concern over chip smuggling rises.",
+          "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+          "source": "The New York Times",
+          "whyItMatters": "The finding feeds the case for tighter export enforcement that Congress is now pressing.",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "summary": "The BBC reports President Trump said there is no immediate plan for further military action in Iran after meeting Israel's new prime minister, who called Trump the \"best friend of Israel\".",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Russia Attacks Ukraine Ahead of Christmas Truce",
+          "summary": "The New York Times reports a Russian attack hit Kyiv and other cities ahead of the Christmas truce, killing a number of people and knocking out electricity in the capital.",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Danger posed by Russia will intensify in 2027, European governments say",
+          "summary": "The Washington Post reports European governments say the danger from Russia will intensify in 2027, with the GRU tasked with recruiting more capable proxy agents for hybrid war against Europe.",
+          "url": "https://www.washingtonpost.com/world/2026/12/23/danger-posed-by-russia-will-intensify-2027-european-governments-say/",
+          "source": "The Washington Post"
+        },
+        {
+          "headline": "Commerce Balked on Blacklisting Dozens of Firms Including Megaspeed",
+          "summary": "The Wall Street Journal reports an interagency panel recommended blacklisting dozens of companies, but officials delayed action, causing rifts between agencies.",
+          "url": "https://www.wsj.com/politics/national-security/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed-611acc43?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "China reports first MERS virus cases in over a decade",
+          "summary": "The Washington Post reports China reported its first MERS cases in over a decade; the WHO said none of the three people reported camel contact, and one person has died.",
+          "url": "https://www.washingtonpost.com/world/2026/12/22/china-reports-first-mers-virus-cases-over-decade/",
+          "source": "The Washington Post"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Markets snap second-day slide amid sharp fall in crude oil prices; Sensex up 134 points",
+          "summary": "The Hindu reports the 30-share BSE Sensex ended up 133.77 points, or 0.16%, at 82,965.33, helped by closing-session buying and a sharp fall in crude oil prices.",
+          "url": "https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "India looks beyond four nuclear submarines, plans advanced S5-class fleet amid rising China naval challenge",
+          "summary": "Mint reports India is planning an advanced S5-class nuclear submarine fleet beyond its four existing boats, with displacement of around 13,000 tonnes and longer-range ballistic missiles, amid China's naval build-up.",
+          "url": "https://www.livemint.com/news/india/india-looks-beyond-four-nuclear-submarines-plans-advanced-s5-class-fleet-amid-rising-china-naval-challenge-11798030308836.html",
+          "source": "Mint"
+        },
+        {
+          "headline": "Tata Group builds cyber assurance platform for Agentic AI era",
+          "summary": "The Hindu reports the Tata Group has built a cyber assurance platform for the agentic AI era, and chairman Chandrasekaran cautioned that businesses must organise data and rethink workflows to realise AI's potential.",
+          "url": "https://www.thehindu.com/business/Industry/tata-group-builds-cyber-assurance-platform-for-agentic-ai-era/article71849552.ece",
+          "source": "The Hindu"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Approaching security as risks accelerate.",
+          "summary": "Will Larson argues the rate of security findings will keep accelerating over the next several years and every engineering organization needs a strategy for it, prompted by an NSA advisory and a writeup by Filippo Valsorda.",
+          "url": "https://lethain.com/security-strategy/",
+          "source": "Irrational Exuberance",
+          "whyItMatters": "A fixed triage and patching strategy matters more than reacting to each disclosure."
+        },
+        {
+          "headline": "AI code review misses 75% of hidden vulnerabilities",
+          "summary": "LeadDev reports that AI code review misses 75% of hidden vulnerabilities, calling it fast, cheap and easily fooled.",
+          "url": "https://leaddev.com/technical-direction/ai-code-review-misses-75-of-hidden-vulnerabilities?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev",
+          "whyItMatters": "Treat AI review as an extra filter, not a replacement for human or deterministic security checks."
+        },
+        {
+          "headline": "Banks are shipping AI code faster than they can test it",
+          "summary": "LeadDev reports that banks are shipping AI-generated code faster than they can test it.",
+          "url": "https://leaddev.com/ai/banks-are-shipping-ai-code-faster-than-they-can-test-it?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "AI and agents",
+    "format": "explainer",
+    "title": "A probabilistic guard needs a deterministic floor",
+    "body": "Anthropic's updated Claude Code guidance, as InfoQ reports it, shifts the emphasis from writing careful prompts to configuring controls around the agent: permissions, a classifier and verification. Auto mode is now the default, and a classifier blocks risky commands before they run. In a study it blocked 89 percent of planted dangerous commands. That is a good number for a probabilistic filter, and the remaining eleven percent is the point of the lesson.\n\nThe concrete idea is layering. A classifier is a judgement call made by a model, so it can be wrong in both directions: it will occasionally block harmless work and occasionally allow harmful work. It belongs in the stack, but it should not be the only thing standing between an agent and production. The guidance still advises deterministic deny rules, hooks and CI checks, which behave the same way every time and can be tested, reviewed and audited.\n\nThink of it as three tiers. First, a hard floor: explicit deny rules for operations that must never happen, such as reading credential files, force-pushing to protected branches, or touching production resources. These are plain pattern matches, not model opinions. Second, a probabilistic middle layer: the classifier, which handles the large grey area where writing a rule for every case is impractical. Third, verification after the fact: hooks that run linters, tests and policy checks, and CI gates that reject changes no matter who or what wrote them.\n\nWhat to take into a design: put the controls whose failure would be unacceptable in the deterministic tier, and give the classifier only decisions where an occasional miss is survivable and recoverable. Run the agent with least privilege and short-lived credentials so a miss has a bounded cost. Measure the classifier on your own planted cases rather than trusting a vendor figure, and log every allowed and blocked action so misses can be found. Finally, keep the human review budget for the changes the automated layers cannot judge.",
+    "url": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "New U.S. cardiovascular prevention guidelines were released on Dec. 10, 2026, and change how doctors calculate risk; since most cardiovascular disease is preventable, ask your clinician to review your risk under the updated approach.",
+      "url": "https://theconversation.com/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it-299315"
+    },
+    "eating": {
+      "tip": "Avoid labelling foods or body sizes as good or bad at the table; moralising about eating can be harmful for everyone's health.",
+      "url": "https://theconversation.com/no-food-is-good-or-bad-but-putting-morality-on-the-dinner-table-can-be-harmful-for-everyones-health-297162"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-23",
+      "note": "GDP for the third quarter, third estimate (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Personal income and spending for November, with PCE inflation (8:30 a.m. ET)"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "U.S. stock markets close early, at 1:00 p.m. ET"
+    },
+    {
+      "date": "2026-12-25",
+      "note": "U.S. stock markets closed for Christmas"
+    },
+    {
+      "date": "2027-01-01",
+      "note": "U.S. stock markets closed for New Year's Day"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 59,
+    "fetchesFailed": [
+      "Import AI",
+      "The Seattle Times",
+      "The Indian Express",
+      "Zen Habits",
+      "InfoQ"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
