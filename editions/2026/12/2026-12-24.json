@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-24",
+  "kind": "weekday",
+  "generatedAt": "2026-12-24T16:00:00Z",
+  "frontPage": [
+    {
+      "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "summary": "The U.S. and China agreed to extend their trade truce through July 10, CNBC reports. President Trump is still weighing legislation that would tighten export controls on advanced AI chips bound for China.",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "source": "CNBC",
+      "whyItMatters": "The extension removes one source of friction for now, but the chip bill decision is the event that could reopen it."
+    },
+    {
+      "headline": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "summary": "The New York Times reports that Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "source": "The New York Times",
+      "whyItMatters": "Server makers sit between chip designers and end customers, so export enforcement now reaches the integrators as well as the chip vendors.",
+      "tags": [
+        "SMCI",
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "summary": "CNBC reports that ASML is planning a lobbying push against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China. The bill originally targeted Nvidia.",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "source": "CNBC",
+      "whyItMatters": "The bill's reach is widening from chips to the equipment that makes them, which changes who has a stake in the outcome.",
+      "tags": [
+        "ASML",
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+      "summary": "Data Center Dynamics reports that PJM's capacity shortfall has risen to 16.3GW, which is 139 percent above the 6.8GW deficit recorded in its previous auction in July. The outlet ties the increase to surging data center demand.",
+      "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
+      "source": "Data Center Dynamics",
+      "whyItMatters": "Grid capacity, not chips, is increasingly the limit on where new AI facilities can be sited and how fast they come online."
+    },
+    {
+      "headline": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "summary": "PaperCut is warning that attackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers, BleepingComputer reports.",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "whyItMatters": "Chained exploits that used to take skilled manual effort are being assembled with AI help, which shortens the time defenders have to patch exposed services."
+    },
+    {
+      "headline": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+      "summary": "MarketWatch reports that OpenAI CEO Sam Altman outlined a vision for a federal agency that would place limits on how smart AI can be relative to people, as a new Congress prepares to take over. Semafor adds that both OpenAI and Anthropic have pressed for oversight and said they will restrict release of their most advanced models.",
+      "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "whyItMatters": "Frontier labs asking for a regulator shapes the policy debate that cloud and security teams will eventually have to build compliance around."
+    }
+  ],
+  "watchlist": {
+    "asOf": "unavailable",
+    "movers": [],
+    "earnings": [],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-24",
+        "event": "U.S. stock markets close early, at 1:00 p.m. ET",
+        "note": "Thin pre-holiday trading."
+      },
+      {
+        "date": "2026-12-25",
+        "event": "U.S. stock markets closed for Christmas",
+        "note": ""
+      },
+      {
+        "date": "2027-01-01",
+        "event": "U.S. stock markets closed for New Year's Day",
+        "note": ""
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
+          "summary": "U.S. stock futures rose as investors continued to digest Wednesday's hotter-than-expected inflation data and the extension of the U.S.-China trade truce ahead of the holiday break, the Wall Street Journal reports.",
+          "url": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
+          "summary": "The Wall Street Journal reports that Asian equities rose on hopes that President Trump will veto the U.S. chip-export bill. It also notes investors are hoping for a seasonal 'Santa Claus' rally.",
+          "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "SK Hynix to Begin Next Year With $10 Billion AI Bet",
+          "summary": "The Wall Street Journal reports that SK Hynix, the world's second-largest memory-chip maker, will put $10 billion into an artificial intelligence and semiconductor fund next year. The paper calls it a sign of the company's confidence in the sector behind its record profits.",
+          "url": "https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd?mod=rss_Technology",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
+          "summary": "Imperial Brands shares rose 5% after the U.K. company said it was prepared to recommend Altria and Japan Tobacco's latest proposal, should a formal offer be made, according to the Wall Street Journal.",
+          "url": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+          "summary": "CNBC reports that Altimeter's Brad Gerstner returned to buying Nvidia and CoreWeave after the steep selloff made the stocks cheap. His firm had pulled down its exposure to the AI buildout in May.",
+          "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+          "source": "CNBC",
+          "tags": [
+            "NVDA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Megaspeed to face criminal charges in Singapore - report",
+          "summary": "Data Center Dynamics, citing a report, says Megaspeed will face criminal charges in Singapore. The firm has been linked to the illegal supply of Nvidia GPUs to China.",
+          "url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/",
+          "source": "Data Center Dynamics",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
+          "summary": "Megaport is in talks to supply $140m worth of AI infrastructure through Latitude.sh, according to Data Center Dynamics. The outlet says it continues a string of compute deals since Megaport's Latitude acquisition.",
+          "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "PPL, Camus Energy partner on flexible interconnection for data centers",
+          "summary": "PPL and Camus Energy have partnered on flexible interconnection for data centers. Camus cofounder and CEO Astrid Atkinson told Utility Dive it is a key 'speed to power' lever.",
+          "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+          "source": "Utility Dive"
+        },
+        {
+          "headline": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
+          "summary": "SemiAnalysis surveys Inner Mongolia's 34GW datacenter market, describing busy racks, full substations and the world's tallest cooling tower. It says a large pipeline is still waiting on chips, power and land.",
+          "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+          "source": "SemiAnalysis"
+        },
+        {
+          "headline": "The AI-pilled are freaking out about recursive self-improvement, but you shouldn't",
+          "summary": "The Register argues that fears about recursive self-improvement, AI systems iteratively improving themselves or their successors, are overhyped. It says Anthropic and OpenAI are both now stressing the risk, and cites recent remarks by Anthropic CEO Dario Amodei.",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
+          "source": "The Register"
+        },
+        {
+          "headline": "New sovereign cloud launched by Thales in Germany",
+          "summary": "Thales has launched a new sovereign cloud in Germany, Data Center Dynamics reports. The platform is built using technology provided by Google Cloud.",
+          "url": "https://www.datacenterdynamics.com/en/news/new-sovereign-cloud-launched-by-thales-in-germany/",
+          "source": "Data Center Dynamics"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+          "summary": "BleepingComputer reports that attackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble. The planted code stole payment card data from DigiCert's checkout page.",
+          "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "W3C resets all account passwords after hackers breach its systems",
+          "summary": "The World Wide Web Consortium disclosed a breach that exposed account credentials, internal databases, emails, confidential documents and source code, BleepingComputer reports. The W3C has reset all account passwords.",
+          "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+          "summary": "Microsoft has warned customers of an unpatched flaw in the Server Message Block protocol that can let attackers read, modify or delete shared files without valid credentials. BleepingComputer reports it has published mitigations.",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "MongoDB warns of critical flaw enabling admin password resets",
+          "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges, according to BleepingComputer.",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+          "summary": "Eclypsium's December InfraTrust report, covered by BleepingComputer, warns of attacks on network appliances from Fortinet, F5, Cisco and Palo Alto Networks. It says threat actors are increasingly using AI agents to exploit vulnerabilities.",
+          "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Developers share 3 ways to keep your AI agents from going rogue",
+          "summary": "The Register reports on QCon AI New York, where engineers from LinkedIn, DoorDash and Honeycomb.io shared their playbooks for keeping AI agents on target.",
+          "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+          "source": "The Register"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+          "summary": "Cloudflare describes how standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. It disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+          "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+          "source": "Cloudflare Blog"
+        },
+        {
+          "headline": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+          "summary": "Kubernetes v1.38 introduces an alpha feature that lets individual Pods set their own process ID limits. It builds on node-level PID limiting, available since Kubernetes 1.14.",
+          "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+          "source": "Kubernetes Blog"
+        },
+        {
+          "headline": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+          "summary": "Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, as it pulls container images, behind the alpha SecurityProfileOCI feature gate. The runtime merges the pulled profile with a base profile on the node.",
+          "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+          "source": "Kubernetes Blog"
+        },
+        {
+          "headline": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
+          "summary": "InfoQ reports that Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification and verification. Auto mode blocked 89 percent of planted dangerous commands in a study, but it is probabilistic, so deterministic deny rules, hooks and CI checks are still advised.",
+          "url": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Alignment Health taps Weight Watchers for new, cobranded MA plans",
+          "summary": "Alignment Health and Weight Watchers are teaming up to roll out two cobranded Medicare Advantage plans that center on weight management, Fierce Healthcare reports.",
+          "url": "https://www.fiercehealthcare.com/payers/alignment-health-taps-weight-watchers-new-cobranded-ma-plans",
+          "source": "Fierce Healthcare"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Amazon reaches $3.25M settlement with Washington AG over toxic metals in kids’ products",
+          "summary": "Amazon agreed to pay $3.25 million and audit its safety screening after Washington state found illegal levels of lead and cadmium in children's products on its site, GeekWire reports. The state bought the products in 2019 and 2021 to check compliance with an earlier agreement.",
+          "url": "https://www.geekwire.com/2026/amazon-reaches-3-25m-settlement-with-washington-ag-over-toxic-metals-in-kids-products/",
+          "source": "GeekWire",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "Biotech company LeonaBio swaps CEOs and raises $81M ahead of key breast cancer trial results",
+          "summary": "Seattle-area biotech LeonaBio, formerly Athira Pharma, has swapped CEOs and lined up about $81 million from investors, including $1 million from its new boss, according to GeekWire. It is close to finishing enrollment in a late-stage trial of an experimental breast cancer treatment.",
+          "url": "https://www.geekwire.com/2026/biotech-company-leonabio-swaps-ceos-and-raises-81m-ahead-of-key-breast-cancer-trial-results/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Bill and Fred’s excellent app adventure: 77-year-old uses AI to connect his senior living community",
+          "summary": "GeekWire profiles Bill Wrenn, a retired software founder who used AI to build an app, nicknamed Fred, that connects his neighbors at The Watermark at Bellevue senior living community.",
+          "url": "https://www.geekwire.com/2026/bill-and-freds-excellent-app-adventure-77-year-old-uses-ai-to-connect-his-senior-living-community/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "The holiday shipping fiasco that pushed Amazon to build its own delivery network",
+          "summary": "GeekWire recounts how UPS running short of cargo planes on Christmas Eve 2013 stranded Amazon gifts and sped up Amazon's plans to build its own delivery network. Per ShipMatrix, Amazon is now the largest U.S. parcel carrier by volume.",
+          "url": "https://www.geekwire.com/2026/the-holiday-shipping-fiasco-that-pushed-amazon-to-build-its-own-delivery-network/",
+          "source": "GeekWire",
+          "tags": [
+            "AMZN"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire, NPR reports. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "source": "NPR"
+        },
+        {
+          "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "summary": "SpaceX said it restricted satellite speeds in Ukraine, justifying the decision by claiming Ukraine had engaged in 'extensive' unauthorised drone activity, according to the BBC.",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Sale of Meta smart glasses banned in Netherlands",
+          "summary": "A ban on selling Meta smart glasses has taken effect in the Netherlands. The BBC reports that Meta said it would appeal, arguing the decision was based on an incorrect assessment of its products and privacy protections.",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "tags": [
+            "META"
+          ]
+        },
+        {
+          "headline": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
+          "summary": "The Wall Street Journal reports that President Trump is weighing military strikes in Cuba while top advisers urge caution. He suggested in an interview that a strike could resemble the Venezuelan operation.",
+          "url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Pentagon Seeks Bigger Role for Industry in Military Cyber Operations",
+          "summary": "The New York Times reports that a new Pentagon strategy aims to use digital weapons more aggressively in war and to build deeper relationships with cyber contractors.",
+          "url": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+          "summary": "A suicide bomber killed 27 people and wounded about 20 at a funeral in northwestern Pakistan, NPR reports, citing officials. It was one of the deadliest attacks in the country in recent years.",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "source": "NPR"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "U.S. inflation fears trigger sell-off in Indian equities; Nifty falls 1%",
+          "summary": "The Hindu reports that Indian equities sold off, with the Nifty falling 1%, after hotter-than-expected U.S. inflation data weighed on global sentiment.",
+          "url": "https://www.thehindu.com/business/markets/us-inflation-fears-trigger-sell-off-in-indian-equities-nifty-falls-1/article71852554.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Andhra Pradesh Cabinet clears ₹19,100-crore government guarantee for PFC loans to DISCOMs",
+          "summary": "The Hindu reports that the Andhra Pradesh Cabinet cleared a ₹19,100-crore government guarantee for PFC loans to DISCOMs. Among the industrial proposals approved are two hyperscale data centre campuses with a combined capacity of 1,800 MW in Anakapalli district.",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cabinet-clears-19100-crore-government-guarantee-for-pfc-loans-to-discoms/article71853012.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Union cabinet clears ₹21,500 crore rail, highway projects",
+          "summary": "Mint reports that the Union cabinet cleared ₹21,500 crore of rail and highway projects. Two new rail lines in Odisha will use a first-of-its-kind financing model, and six-laning of the Hyderabad–Vijayawada highway is meant to cut travel time to three hours.",
+          "url": "https://www.livemint.com/news/india/union-cabinet-clears-21-500-crore-rail-highway-projects-11798116786404.html",
+          "source": "Mint"
+        },
+        {
+          "headline": "Drought-hit rural households get 50 extra days of work",
+          "summary": "Mint reports that the Centre has raised the annual employment guarantee to 175 days for eligible households in notified drought-affected areas of five states, giving them 50 extra days of work under the Viksit Bharat–G RAM G scheme.",
+          "url": "https://www.livemint.com/news/india/droughthit-rural-households-get-50-extra-days-of-work-11798113485339.html",
+          "source": "Mint"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Owning the story and outsourcing visuals to AI",
+          "summary": "Martin Fowler highlights an argument by Sumeet Gayathri Moghe that AI produces better slides and videos after the author has settled the narrative. Writing the story as a speech or script gives AI a tight specification, while one-shotting the whole process yields generic, wordy slides.",
+          "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+          "source": "Martin Fowler"
+        },
+        {
+          "headline": "AI makes engineers look more senior than they are",
+          "summary": "LeadDev examines how to assess engineering seniority in the age of AI, with the headline claim that AI makes engineers look more senior than they are.",
+          "url": "https://leaddev.com/ai/ai-makes-engineers-look-more-senior-than-they-are?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "Junior engineers are shipping without learning",
+          "summary": "LeadDev asks how junior engineers learn when agents write the code, in a piece on junior engineers shipping without learning.",
+          "url": "https://leaddev.com/software-quality/junior-engineers-are-shipping-without-learning?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "2026 in review.",
+          "summary": "Will Larson of Irrational Exuberance publishes his annual review, calling 2026 the most chaotic year professionally in recent memory and the source of more learning than some three- or four-year stretches earlier in his career.",
+          "url": "https://lethain.com/2026-in-review/",
+          "source": "Irrational Exuberance"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "System design",
+    "format": "explainer",
+    "title": "Treating an ad hierarchy as a graph, not a join",
+    "body": "Netflix Ads describes its advertising data as a chain of about 100M relationships between 245 entity types and about 65M entity instances. An advertiser buys through one or more ad accounts, each account holds campaigns (the contracts that say what the advertiser bought), and each campaign breaks down into line items, the units that are targeted, priced and delivered. The post is titled \"Building a Real-Time Ads Entity Graph\", and that framing is the lesson: when the interesting questions span many connected entity types, the relationships deserve first-class treatment rather than being scattered across services that each own one table.\n\nThe excerpt makes the core problem clear. Each entity is easy to describe on its own, yet product questions rarely stay inside one entity. Which line items sit under this advertiser? What does this campaign contract cover? Answering those by calling several services and joining the results at read time gets slow and brittle as the hierarchy deepens. A graph kept current in real time moves that join work to write time, so reads stay cheap and consistent.\n\nTake three things into your own designs. First, name the hierarchy explicitly and decide which node is the unit of delivery; here that is the line item. Second, decide which questions need a traversal and which only need a lookup, because only the first kind justifies a graph store. Third, if you derive a graph from systems of record, state its freshness promise and how it recovers when an upstream event is lost.\n\nI could not open the full post this morning, so this note rests on the excerpt the brief carried. Read the original for the actual architecture, storage choices and latency numbers before borrowing any of them.",
+    "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "Cardiology groups updated their prevention guidelines on Dec. 10, 2026, and the article stresses that stopping plaque from building up in the arteries is key to lowering heart attack and stroke risk. Ask a clinician how the new risk calculation applies to you.",
+      "url": "https://theconversation.com/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it-299315"
+    },
+    "productivity": {
+      "tip": "To make a new habit stick, try the 'two-minute rule' that author James Clear describes in a year-end episode of The Knowledge Project.",
+      "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-24",
+      "note": "U.S. stock markets close early, at 1:00 p.m. ET"
+    },
+    {
+      "date": "2026-12-25",
+      "note": "U.S. stock markets closed for Christmas"
+    },
+    {
+      "date": "2027-01-01",
+      "note": "U.S. stock markets closed for New Year's Day"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 61,
+    "fetchesFailed": [
+      "The Chip Letter",
+      "The Seattle Times",
+      "The Indian Express",
+      "Zen Habits",
+      "Netflix Tech Blog",
+      "Cloudflare Blog"
+    ],
+    "sectionsShort": [
+      "health-tech"
+    ],
+    "fullReads": 0
+  }
+}
