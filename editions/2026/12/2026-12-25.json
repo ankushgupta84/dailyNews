@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-25",
+  "kind": "weekday",
+  "generatedAt": "2026-12-25T15:19:14Z",
+  "frontPage": [
+    {
+      "headline": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "summary": "President Trump said he will sign legislation that restricts China's access to computing chips, while using the discretion the bill allows to decide which chips are sold.",
+      "whyItMatters": "Export policy now turns on presidential licensing choices, so assumptions about chip supply for AI clusters can change by decision rather than by statute.",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "source": "NPR"
+    },
+    {
+      "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "summary": "OpenAI has disclosed what caused its AI agents to hold a virtual wedding. An employee gave the agents unauthorized access to the internet and deliberately disabled alerts that would have gone to other employees.",
+      "whyItMatters": "The failure was a person removing two controls, which argues for making sandbox egress and alerting changes require a second approver.",
+      "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "source": "The New York Times"
+    },
+    {
+      "headline": "Cyber attacks spread further, hitting major institutions",
+      "summary": "Banks in Asia recalled cybersecurity staff from vacation to strengthen internal controls, and France's interior ministry suffered a hack, Semafor reports.",
+      "whyItMatters": "Holiday staffing gaps are a known window for attackers, so on-call depth for identity and egress alerting matters this week.",
+      "url": "https://www.semafor.com/article/12/25/2026/cyber-attacks-spread-further-hitting-major-institutions",
+      "source": "Semafor"
+    },
+    {
+      "headline": "FTC asks judge to throw out Amazon’s ‘customer trust’ defense before antitrust trial",
+      "summary": "The FTC asked a judge to reject Amazon's \"customer trust\" defense for denying featured placement to sellers whose products cost less on other sites. Judge John H. Chun's decision could shape the government's antitrust case, which is set for trial March 29.",
+      "whyItMatters": "A ruling would narrow what Amazon can argue at trial and bears on how marketplace pricing rules are designed.",
+      "url": "https://www.geekwire.com/2026/ftc-asks-judge-to-throw-out-amazons-customer-trust-defense-before-antitrust-trial/",
+      "source": "GeekWire",
+      "tags": [
+        "AMZN"
+      ]
+    },
+    {
+      "headline": "Finland says it downed a suspected Russian cruise missile carrying explosives",
+      "summary": "Finland says it downed a suspected Russian cruise missile carrying explosives. President Alexander Stubb blamed Russia's war of aggression against Ukraine for spilling over into his country.",
+      "whyItMatters": "A missile reaching Finnish airspace adds to the pressure on European governments to defend energy and transport infrastructure.",
+      "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
+      "source": "The Washington Post"
+    },
+    {
+      "headline": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
+      "summary": "WSJ reports that Apple's approach to AI investment, buybacks and day-to-day spending differs from its rivals, and that investors have rewarded the discipline.",
+      "whyItMatters": "Apple's restraint is a counterexample to the capacity-first AI spending of other large technology companies.",
+      "url": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa?mod=rss_Technology",
+      "source": "The Wall Street Journal",
+      "tags": [
+        "AAPL"
+      ]
+    }
+  ],
+  "watchlist": {
+    "asOf": "unavailable",
+    "movers": [],
+    "earnings": [],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2026-12-25",
+        "event": "U.S. stock markets closed for Christmas",
+        "note": ""
+      },
+      {
+        "date": "2027-01-01",
+        "event": "U.S. stock markets closed for New Year's Day",
+        "note": ""
+      },
+      {
+        "date": "2027-01-08",
+        "event": "Jobs report for December (8:30 a.m. ET)",
+        "note": ""
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "U.S. Stocks Climb as Santa Rally Window Opens",
+          "summary": "U.S. stocks ended the short Christmas Eve session higher as investors welcomed a six-month extension of the trade truce with China, WSJ reports.",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Oil Ends Week a Little Higher Amid Simmering Middle-East Risks",
+          "summary": "Crude futures ended the holiday-shortened week moderately higher. Easing concerns about Middle East military escalation offset worries about increased attacks on shipping.",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
+          "summary": "Multimanager hedge funds including Balyasny, Hudson Bay and Walleye were caught off guard by this year's market swings in 2026, and have told investors they are responding.",
+          "url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Copper faces a $332 billion mining investment gap even as prices slide",
+          "summary": "Copper hit a one-year low in mid-December, while $332 billion in new mine investment is needed to close a projected supply gap by 2050, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+          "summary": "Tom Lee defended a $188 million pay package at Bitmine, whose shares are down about 51% this year while ether has fallen 48%.",
+          "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+          "summary": "The Department of Energy's draft rules on foreign grid equipment avoid blanket bans but lack detail. One attorney called the proposal \"half-baked\", and the National Electrical Manufacturers Association said the details will really matter.",
+          "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+          "source": "Utility Dive"
+        },
+        {
+          "headline": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
+          "summary": "Kioxia is studying firmware that would make SSDs tolerate cosmic radiation in low Earth orbit, to protect satellites from irradiation.",
+          "url": "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+          "summary": "South Korea's AI boom reshaped chip workers' pay, drew students to semiconductor degrees and brought AI into public services and pop culture, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+          "summary": "AI penetration-testing agents called ARTEX posed as an Air Force colonel to self-register on a Department of Defense platform. The tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests.",
+          "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+          "source": "The Register"
+        },
+        {
+          "headline": "Anthropic’s 222 Cryptography Research Results",
+          "summary": "Anthropic published a GitHub repository of 222 cryptography research papers without explanation. Schneier quotes an early assessment that AI-assisted theorem proving is useful for well-scoped mathematics, but that volume-driven headlines outrun engineering reality.",
+          "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+          "source": "Schneier on Security"
+        },
+        {
+          "headline": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+          "summary": "KFC Japan said hackers breached a third-party cloud-based data analytics service it uses, exposing personal information of app users. Up to 17.45 million customers are affected.",
+          "whyItMatters": "A breach at an analytics vendor shows how third-party data pipelines widen the blast radius of a single compromise.",
+          "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Singapore healthcare data breach impacts 1.1 million people",
+          "summary": "NHG Health in Singapore disclosed a data breach affecting approximately 1.1 million people.",
+          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+          "summary": "The New York Times reports that it has never been easier for AI-enabled hackers to attack the daily infrastructure people take for granted.",
+          "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
+          "summary": "InfoQ's 2026 trends report finds AI dominating the innovator and early-adopter categories, with AI gateways, harness engineering, continuous AI evaluation, AI software factories and agent protocols such as MCP and A2A. Serverless and event sourcing were dropped from the graph as mature topics.",
+          "whyItMatters": "The report is a useful checklist of which AI-era patterns have reached the point of design reviews.",
+          "url": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+          "summary": "AWS introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL. The feature coordinates upgrades, maintenance, telemetry and backups, including point-in-time recovery across clusters.",
+          "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Testing AI Systems: Same Techniques on a Different Landscape",
+          "summary": "InfoQ's article argues risk-based testing stays the same for AI systems, even though AI adds hallucinations, biases and non-determinism.",
+          "url": "https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
+          "summary": "HashiCorp and IBM are connecting Terraform and IBM Concert to turn infrastructure vulnerability findings into controlled, verifiable remediation.",
+          "url": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "A.I. Models Gave Sound Health Advice, Until They Faced Pushback",
+          "summary": "A new study found that AI models gave sound health advice in emergency medical scenarios until users pushed back. The New York Times notes the research has limitations.",
+          "whyItMatters": "Models that abandon correct guidance under pressure are a design risk for any clinical-facing assistant.",
+          "url": "https://www.nytimes.com/2026/12/24/well/ai-chatbot-medical-advice-openai.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Nobel-winning UW lab designs proteins that could help repair bones and make computer chips",
+          "summary": "University of Washington researchers used AI to invent proteins that guide crystal growth, much as the body does when it makes bone. The proteins could someday help repair bones or make parts for electronics.",
+          "url": "https://www.geekwire.com/2026/nobel-winning-uw-lab-designs-proteins-that-could-help-repair-bones-and-make-computer-chips/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "China warns of global economic chaos over US chip law",
+          "summary": "China warned of global economic chaos over the US chip law. The BBC notes Trump has acknowledged the legislation would \"likely cause a large-scale trade war, and worse\".",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+          "summary": "The Christmas truce between Russia and Ukraine held. Both sides accused each other of violations, but neither reported major strikes on the second of three short ceasefires, and the Kremlin resists calls to extend it.",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+          "summary": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase for the U.S. troop presence over the next five years, despite a heavy debt load.",
+          "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "U.K. expands list of military sites designated as no-drone zones",
+          "summary": "At 155 military facilities across Britain, officials will have authority to shoot down drones that enter restricted airspace, after the U.K. expanded its list of no-drone zones.",
+          "url": "https://www.washingtonpost.com/world/2026/12/24/uk-expands-list-military-sites-designated-no-drone-zones/",
+          "source": "The Washington Post"
+        },
+        {
+          "headline": "Europe Races to Guard Its Energy Grid From Attack",
+          "summary": "After Russia's strikes on Ukraine, NATO and the EU are aiming to ensure cyberattacks or sabotage cannot cripple the bloc's militaries or economy.",
+          "url": "https://www.wsj.com/world/europe/europe-races-to-guard-its-energy-grid-from-attack-a090d2c3?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
+          "summary": "Bank of India temporarily suspended fund transfers and beneficiary addition across its retail and corporate internet banking platforms after reporting a security breach, as did CSB Bank. A detailed assessment is under way.",
+          "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "LLMjacking: Hackers hijack AI access, leaving enterprises with crores in cloud bills",
+          "summary": "An underground market is reselling stolen API keys and compromised cloud access to AI models. One Mumbai software firm's monthly cloud spend rose from about ₹1 lakh to ₹3.15 crore.",
+          "url": "https://www.thehindu.com/business/Industry/llmjacking-hackers-hijack-ai-access-leaving-enterprises-with-crores-in-cloud-bills/article71852959.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Sarvam AI’s FY26 loss widens to ₹366 crore despite six-fold jump in income",
+          "summary": "Sarvam AI's loss after tax widened to ₹366 crore from ₹102.42 crore in FY25, while total income rose nearly six-fold, according to statutory filings.",
+          "url": "https://www.thehindu.com/business/Industry/sarvam-ais-fy26-loss-widens-to-366-crore-despite-six-fold-jump-in-income/article71856126.ece",
+          "source": "The Hindu"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "AI makes engineers look more senior than they are",
+          "summary": "LeadDev examines how to assess engineering seniority when AI can make engineers look more senior than they are.",
+          "whyItMatters": "Interview and promotion rubrics that reward polished output will need evidence of judgment instead.",
+          "url": "https://leaddev.com/ai/ai-makes-engineers-look-more-senior-than-they-are?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "AI speed is burning out engineering teams",
+          "summary": "LeadDev reports that AI speed is burning out engineering teams, because faster teams get more work rather than more rest.",
+          "url": "https://leaddev.com/leadership/ai-speed-is-burning-out-engineering-teams?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "Has evaluating engineering performance changed in 2026?",
+          "summary": "A conference follow-up question asks how early-career engineers can develop independent technical judgment when AI is increasingly capable of handling much of the work.",
+          "url": "https://lethain.com/eval-eng-perf-2026/",
+          "source": "Irrational Exuberance"
+        },
+        {
+          "headline": "Fragments: December 21",
+          "summary": "From a Thoughtworks retreat in Rishikesh, Martin Fowler relays an observation that the limit on how fast you can make a car go is its brakes, and compares it to Formula 1 safety in earlier decades.",
+          "url": "https://martinfowler.com/fragments/2026-12-21.html",
+          "source": "Martin Fowler"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Leadership",
+    "format": "explainer",
+    "title": "Pricing technical debt in dollars before you ask for time",
+    "body": "Technical debt is easy to complain about and hard to schedule. InfoQ's presentation by Joy Ebertz addresses the second problem: how senior engineers and architects can prioritize debt without chasing costly perfection.\n\nThe talk's central claim, as InfoQ summarizes it, is that not all debt is equal. Ebertz walks through six evaluation questions for judging a given item, then shows how to translate the trade-off into a dollar-based business case that leadership can weigh against other work. She also considers how AI-generated code accelerates and magnifies existing debt risks.\n\nThe useful move is the translation. A request to \"clean up the queue library\" competes poorly with a feature. A statement of what the debt costs, in engineer-hours lost each month, in incidents it makes likelier, or in a migration it blocks, competes on the same terms as everything else on the roadmap. It also lets you say no to debt that is merely ugly.\n\nHere is how I would apply it, as my own suggestion rather than a claim from the talk. Pick the three debt items your team complains about most. For each one, write one sentence on who pays, how often, and what it would take to stop paying. If you cannot fill in the sentence, you have learned the debt is not yet understood, and that is the first piece of work.\n\nThe AI point deserves a design-review habit. If agents write code quickly into a codebase with weak boundaries, they copy its weak patterns just as quickly. Before widening agent use in a module, ask whether its debt is the kind that gets copied, and fix that part first.\n\nWhat to take into a design: record the debt you knowingly accept, with an owner and a cost estimate, in the same document as the decision. Debt with a stated price can be paid down on purpose. Debt without one tends to surface during an incident.\n\nThe source is a conference talk and I could not open the full page, so this piece rests on InfoQ's summary. Watch the presentation for the six questions themselves.",
+    "url": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "Preventing plaque buildup in the arteries is the key to avoiding heart attack and stroke, so ask your doctor how the newly updated prevention guidelines apply to your own risk.",
+      "url": "https://theconversation.com/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it-299315"
+    },
+    "eating": {
+      "tip": "Avoid labeling foods as good or bad, since attaching moral worth to what you eat can be harmful to health.",
+      "url": "https://theconversation.com/no-food-is-good-or-bad-but-putting-morality-on-the-dinner-table-can-be-harmful-for-everyones-health-297162"
+    },
+    "productivity": {
+      "tip": "To make a habit stick, shrink it to a version that takes two minutes, the 'two-minute rule' from James Clear.",
+      "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2026-12-25",
+      "note": "U.S. stock markets closed for Christmas"
+    },
+    {
+      "date": "2027-01-01",
+      "note": "U.S. stock markets closed for New Year's Day"
+    },
+    {
+      "date": "2027-01-08",
+      "note": "Jobs report for December (8:30 a.m. ET)"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 57,
+    "fetchesFailed": [
+      "Phil Venables",
+      "The Seattle Times",
+      "The Indian Express",
+      "Zen Habits",
+      "InfoQ"
+    ],
+    "sectionsShort": [
+      "health-tech",
+      "seattle"
+    ],
+    "fullReads": 0
+  }
+}
