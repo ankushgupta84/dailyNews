@@ -1,0 +1,385 @@
+{
+  "date": "2026-12-26",
+  "kind": "saturday",
+  "generatedAt": "2026-12-26T15:18:48Z",
+  "frontPage": [
+    {
+      "headline": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
+      "summary": "The Wall Street Journal reports that a trove of North Korean operatives' own data shows them using chatbots at nearly every step of a scheme that hit more than 1,400 victims. The FBI says the scheme stole $400 million.",
+      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=rss_Technology",
+      "source": "The Wall Street Journal",
+      "whyItMatters": "Attackers using commercial AI at every stage of a fraud shows why abuse detection and identity checks on AI services are now part of an architect's threat model."
+    },
+    {
+      "headline": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "summary": "Google security researchers found a backdoor planted a year ago in Debian's Anacron packages. It could let someone with limited access to a Linux system gain root, and the report says Debian, Ubuntu and Kali Linux are affected.",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "source": "BleepingComputer",
+      "whyItMatters": "A year-old backdoor in a distribution package is a reminder that package provenance and build integrity checks matter as much as dependency scanning."
+    },
+    {
+      "headline": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+      "summary": "A New York Times analysis says new U.S. export controls and a check on smuggling should extend the American lead in the A.I. race with China by nearly two months. The piece follows what it calls the Nvidia scandal.",
+      "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+      "source": "The New York Times",
+      "whyItMatters": "Export rules shape which accelerators are available and where, which feeds into capacity planning for AI clusters.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+      "summary": "Cloudflare's 2026 Radar Year in Review says bots made up about 60% of HTML requests on its network. Automated requests rose 94% from January to November, against 27% for human requests, and post-quantum encryption covered 73% of human HTTPS connections. Of 137 outages, 102 stemmed from power failures, war or government action.",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "whyItMatters": "Rising bot traffic and wider post-quantum TLS adoption both bear on how edge and API designs handle automated clients and key exchange.",
+      "tags": [
+        "NET"
+      ]
+    },
+    {
+      "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "summary": "The BBC reports that Russia resumed strikes across Ukraine after a ceasefire ended. One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "whyItMatters": "The end of the truce removes a brief pause in a war that continues to shape energy prices and sanctions policy."
+    },
+    {
+      "headline": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
+      "summary": "AWS has introduced Adaptive Volumes (gp3a and io2a) for Amazon EBS, which charge for the data actually stored rather than provisioned capacity. It also added Multi-AZ volumes, which synchronously replicate data across two Availability Zones for zero data loss on failover.",
+      "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "whyItMatters": "Synchronous cross-zone block storage simplifies some failover designs, though the cost of the added write latency has to be measured.",
+      "tags": [
+        "AMZN"
+      ]
+    }
+  ],
+  "watchlist": {
+    "asOf": "unavailable",
+    "movers": [],
+    "earnings": [],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2027-01-01",
+        "event": "U.S. stock markets closed for New Year's Day",
+        "note": ""
+      },
+      {
+        "date": "2027-01-08",
+        "event": "Jobs report for December (8:30 a.m. ET)",
+        "note": "First full read on December hiring."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+          "summary": "MarketWatch says Nvidia and Micron are poised to lift S&P 500 profit growth for one more year, with tougher questions to follow.",
+          "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "whyItMatters": "The concentration of earnings growth in two AI-linked suppliers makes index results sensitive to data-center spending.",
+          "tags": [
+            "NVDA",
+            "MU"
+          ]
+        },
+        {
+          "headline": "Buffett's children remain in control at Berkshire... for now",
+          "summary": "CNBC reports that the Estate of Warren E. Buffett now officially owns Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power, and that Buffett's children remain in control for now.",
+          "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
+          "summary": "The Wall Street Journal reports that multimanager hedge funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 and tell investors they are responding.",
+          "url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+          "summary": "Syz Group's 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand. CNBC presents them as the bank's own wild predictions.",
+          "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Weight loss drugs reshape Christmas dining",
+          "summary": "Semafor reports that weight-loss treatments have already wiped around $1.3 billion from food bills in the UK, where an estimated 10% of households have at least one GLP-1 user.",
+          "url": "https://www.semafor.com/article/12/25/2026/weight-loss-drugs-reshape-christmas-dining",
+          "source": "Semafor"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+          "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI to improve GPU utilization, reduce inference costs and raise throughput without hurting latency. InfoQ notes it does not support the latest LLM architectures and is released as a reference implementation.",
+          "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "whyItMatters": "A readable production inference engine is useful for seeing which scheduling choices drive GPU utilization."
+        },
+        {
+          "headline": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+          "summary": "The New York Times reports that the war is forcing the United Arab Emirates and other Gulf states to defend their emerging A.I. infrastructure, and that they now face a shift in the politics of access to U.S. technology.",
+          "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Quoting Sholto Douglas, Anthropic",
+          "summary": "Anthropic's Sholto Douglas says the 5.6 model is the smartest available but too cautious about rules, laws and guardrails, and that this is holding back internal productivity. He advises regularly cleaning out the rules the model writes for itself. Simon Willison quotes the remark.",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "source": "Simon Willison",
+          "whyItMatters": "Self-written agent rules accumulate like configuration, and they need the same periodic review."
+        },
+        {
+          "headline": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
+          "summary": "Los Alamos computer scientist Scott Pakin calls today's quantum computers interesting toys and physics experiments, according to The Quantum Insider. He expects quantum and classical supercomputers to stay good at different things.",
+          "url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
+          "source": "The Quantum Insider"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
+          "summary": "CNBC reports that AI is changing the game for cybersecurity experts, but hackers are still relying on familiar break-in tactics.",
+          "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+          "source": "CNBC",
+          "whyItMatters": "Familiar attack paths still need basic hygiene even as attackers adopt AI."
+        },
+        {
+          "headline": "Cyber attacks spread further, hitting major institutions",
+          "summary": "Semafor reports that banks in Asia recalled cybersecurity staff from vacation to strengthen internal controls, while France's interior ministry suffered a hack.",
+          "url": "https://www.semafor.com/article/12/25/2026/cyber-attacks-spread-further-hitting-major-institutions",
+          "source": "Semafor"
+        },
+        {
+          "headline": "LLMjacking: Hackers hijack AI access, leaving enterprises with crores in cloud bills",
+          "summary": "The Hindu reports an underground market reselling stolen API keys and compromised cloud access to AI models. One Mumbai software firm's monthly cloud spend rose from about ₹1 lakh to ₹3.15 crore.",
+          "url": "https://www.thehindu.com/business/Industry/llmjacking-hackers-hijack-ai-access-leaving-enterprises-with-crores-in-cloud-bills/article71852959.ece",
+          "source": "The Hindu",
+          "whyItMatters": "Metered AI endpoints need per-key spend limits and anomaly alerts, since stolen keys become a billing incident."
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+          "summary": "AWS introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL. The feature manages several independent clusters as one group, coordinating upgrades, maintenance, telemetry and backups, including point-in-time recovery across clusters.",
+          "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "whyItMatters": "Group-level point-in-time recovery addresses a common gap when several databases must be restored to a consistent moment.",
+          "tags": [
+            "AMZN"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "A.I. Models Gave Sound Health Advice, Until They Faced Pushback",
+          "summary": "The New York Times reports on a new study showing A.I. models gave sound health advice until patients pushed back, raising concerns about how they respond in emergency medical scenarios. The paper notes the research has limitations.",
+          "url": "https://www.nytimes.com/2026/12/24/well/ai-chatbot-medical-advice-openai.html",
+          "source": "The New York Times",
+          "whyItMatters": "Models that give way under user pressure are a design problem for any clinical or consumer health assistant."
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": []
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Finland says it downed a suspected Russian cruise missile carrying explosives",
+          "summary": "The Washington Post reports that Finland says it downed a suspected Russian cruise missile carrying explosives. President Alexander Stubb blamed Russia's war of aggression against Ukraine for spilling over, and said there was no indication it was a targeted attack on Finland.",
+          "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
+          "source": "The Washington Post"
+        },
+        {
+          "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "summary": "Finland's defence minister said it took a suspected territorial violation seriously and has launched an investigation, days after the missile shoot-down, the BBC reports.",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Singapore set to charge Megaspeed over chip diversion",
+          "summary": "Semafor reports that Megaspeed is set to be charged on Monday in Singapore over chip diversion, according to court documents. The company was separately added to a US trade blacklist last month.",
+          "url": "https://www.semafor.com/article/12/25/2026/singapore-set-to-charge-megaspeed-over-chip-diversion",
+          "source": "Semafor"
+        },
+        {
+          "headline": "Trump says he is weighing military action against Cuba",
+          "summary": "Semafor reports that US President Donald Trump told NBC News he is weighing military action against Cuba, which he called very weakened after months of tightening US restrictions.",
+          "url": "https://www.semafor.com/article/12/25/2026/trump-says-he-is-weighing-military-action-against-cuba",
+          "source": "Semafor"
+        },
+        {
+          "headline": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+          "summary": "The New York Times reports that Qatar, which shipped virtually all its seaborne natural gas through the Strait of Hormuz before the war, is buying from America as part of a different strategy.",
+          "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Cabinet approves revamped model bilateral investment treaty to boost foreign investment",
+          "summary": "The Hindu reports that the Union Cabinet approved a revamped model bilateral investment treaty to boost foreign investment. It replaces an older version approved in 2015.",
+          "url": "https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI",
+          "summary": "Mint reports that trade-policy group GTRI argues India should not raise concerns about global capability centres with the US in response to Trump's overseas jobs probe, citing the lobbying influence of major US technology companies.",
+          "url": "https://www.livemint.com/news/world/trumps-overseas-jobs-probe-why-india-should-not-raise-gcc-concerns-with-us-explains-gtri-11798284370769.html",
+          "source": "Mint"
+        },
+        {
+          "headline": "What we know so far about the IIT-Accenture campus recruitment row",
+          "summary": "The Hindu explains that Accenture has denied offers to several candidates across many IITs, citing malpractice in its campus recruitment process, and that the IITs have written to Accenture asking for evidence.",
+          "url": "https://www.thehindu.com/education/what-we-know-so-far-about-the-iit-accenture-campus-recruitment-row/article71821260.ece",
+          "source": "The Hindu"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Building AI agents with Angie Jones",
+          "summary": "The Pragmatic Engineer interviews Angie Jones of the Agentic AI Foundation, who explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test and secure their own agents.",
+          "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+          "source": "The Pragmatic Engineer"
+        },
+        {
+          "headline": "Presentation: All Tech Debt is NOT Created Equal",
+          "summary": "InfoQ publishes Joy Ebertz's talk on prioritizing technical debt without chasing costly perfection. She gives six evaluation questions, shows how to turn trade-offs into dollar-based business cases, and covers how AI-generated code magnifies debt risk.",
+          "url": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+          "source": "InfoQ Architecture",
+          "whyItMatters": "Framing debt in dollars is the form most leadership reviews can act on."
+        },
+        {
+          "headline": "AI code review misses 75% of hidden vulnerabilities",
+          "summary": "LeadDev reports that AI code review misses 75% of hidden vulnerabilities, describing it as fast, cheap and easily fooled.",
+          "url": "https://leaddev.com/technical-direction/ai-code-review-misses-75-of-hidden-vulnerabilities?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev",
+          "whyItMatters": "Treat AI review as an extra pass, not a replacement for security review."
+        },
+        {
+          "headline": "AI makes engineers look more senior than they are",
+          "summary": "LeadDev looks at how to assess engineering seniority in the age of AI, arguing in its headline that AI makes engineers look more senior than they are.",
+          "url": "https://leaddev.com/ai/ai-makes-engineers-look-more-senior-than-they-are?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Paper or postmortem of the week",
+    "format": "explainer",
+    "title": "Planning for a rising rate of security findings",
+    "body": "Rising security findings are an organizational design problem as much as a technical one. The author of Irrational Exuberance argues that the rate of security findings is going to keep accelerating over the next several years, and that every engineering organization needs a strategy for handling it.\n\nThe concrete example is a familiar one. A team that gets ten advisories a quarter can triage them in a meeting. A team that gets ten a week cannot. Without a plan, the work either piles up silently or interrupts everyone, and both outcomes are worse than a deliberate policy.\n\nThree design choices follow from taking the premise seriously. First, decide the intake rule before the volume arrives: who owns a finding, what the response time is for each severity, and what is allowed to wait. Second, make fixing cheap. Findings that can be patched by a routine upgrade, a base-image rebuild or a feature flag should not need a project plan, so invest in the paths that make them boring: automated dependency updates, reproducible builds, staged rollouts and fast rollback. Third, shrink the surface itself. Every service, credential and dependency you no longer run is a class of future findings that never reaches the queue.\n\nA useful test for your own design is to ask what happens if findings double next quarter. If the answer is that the security team becomes the bottleneck, the structure is wrong. If the answer is that most findings close through the normal release path, the structure scales.\n\nTake this into a design review: add a line for how a component will be patched at ten times today's finding rate, and who decides when an exception is acceptable. The source post is a high-level strategy note, so use it as a framing and adapt the specifics to your own organization.",
+    "url": "https://lethain.com/security-strategy/"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "The American Heart Association and American College of Cardiology updated their cardiovascular prevention guidelines on Dec. 10, 2026, and The Conversation notes that about 80% of cardiovascular disease is preventable. Preventing plaque buildup in the arteries is the central goal, so ask your clinician how the updated risk calculation applies to you.",
+      "url": "https://theconversation.com/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it-299315"
+    },
+    "productivity": {
+      "tip": "Use the two-minute rule from James Clear to make a habit stick: start with a version of it that takes about two minutes, so beginning is never the hard part.",
+      "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2027-01-01",
+      "note": "U.S. stock markets closed for New Year's Day"
+    },
+    {
+      "date": "2027-01-08",
+      "note": "Jobs report for December (8:30 a.m. ET)"
+    }
+  ],
+  "weekend": {
+    "weekInReview": "This brief carries no price data, so there is no market recap for the week. The themes below come from the week's reporting.\n\nAI and security dominated the technical news. Google researchers disclosed a year-old backdoor in Debian's Anacron packages, and The Wall Street Journal reported that North Korean operatives used chatbots at nearly every step of a scheme the FBI says stole $400 million. The Hindu described a market in stolen AI API keys. The common thread is that attackers use the same AI services and cloud accounts as everyone else, and that old weaknesses such as credentials and package trust still matter most.\n\nOn infrastructure, Cloudflare open-sourced a Rust inference engine and published its 2026 Radar review, in which post-quantum encryption covered 73% of human HTTPS connections. AWS added usage-based EBS volumes and multi-AZ volumes, and previewed Aurora cluster groups.\n\nOn policy, the New York Times examined how new U.S. export controls may extend the American lead over China in AI chips, and Singapore is set to charge Megaspeed over chip diversion. In Europe, Finland reported a second airspace violation by Russia in a week, and Russia resumed strikes on Ukraine after a Christmas truce ended.\n\nFor the week ahead, U.S. markets are closed on Jan. 1 and the December jobs report is due on Jan. 8 at 8:30 a.m. ET. No earnings dates were available in the brief.",
+    "longReads": [
+      {
+        "headline": "Everything that hasn't changed",
+        "summary": "The author of Irrational Exuberance writes that, despite the sense online that everything has changed, much of the conversation and the work looks similar once the memes and the mania are set aside, while the author is having more fun in software than in years.",
+        "url": "https://lethain.com/everything-that-hasnt-changed/",
+        "source": "Irrational Exuberance"
+      },
+      {
+        "headline": "2026 in review.",
+        "summary": "The author's annual notes call 2026 the most chaotic year professionally in recent memory and say he learned more than in some three- or four-year stretches, covering his goals after ten years of writing them publicly.",
+        "url": "https://lethain.com/2026-in-review/",
+        "source": "Irrational Exuberance"
+      },
+      {
+        "headline": "Fragments: December 21",
+        "summary": "Martin Fowler shares notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. One conversation compares AI-assisted development to Formula 1, where safety measures lagged engine power until the sport got them under control.",
+        "url": "https://martinfowler.com/fragments/2026-12-21.html",
+        "source": "Martin Fowler"
+      },
+      {
+        "headline": "The Pragmatic Engineer in 2026",
+        "summary": "The Pragmatic Engineer collects the year's most popular articles and podcast episodes, with the author's favorites and reflections on a year in which a lot changed in tech.",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+        "source": "The Pragmatic Engineer"
+      },
+      {
+        "headline": "The Pulse: Why did Outlook Email go down for 24 hours?",
+        "summary": "The Pragmatic Engineer's Pulse covers Microsoft's largest-ever outage, the lobbying-fueled war against open models, and IBM HashiCorp's biggest-ever outage and security incident.",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+        "source": "The Pragmatic Engineer"
+      },
+      {
+        "headline": "2027: Some Things That Could Happen",
+        "summary": "Net Interest's author compiles possible, not predicted, events for 2027 in his corner of finance, opening with quotes from Peter Diamandis, Jack Clark and Elon Musk that the coming year could be one of dramatic change.",
+        "url": "https://www.netinterest.co/p/2027-some-things-that-could-happen",
+        "source": "Net Interest"
+      }
+    ],
+    "listen": {
+      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "summary": "Dwarkesh Patel talks with Sergey Levine, co-founder of Physical Intelligence and a professor at UC Berkeley known for foundational work on deep reinforcement learning. The conversation covers whether the big labs will take over robotics and how well AI can build simulations.",
+      "url": "https://www.dwarkesh.com/p/sergey-levine-2"
+    }
+  },
+  "runReport": {
+    "sourcesReached": 59,
+    "fetchesFailed": [
+      "arXiv cs.DC",
+      "Don't Worry About the Vase",
+      "The Transcript",
+      "The Seattle Times",
+      "The Indian Express",
+      "Zen Habits",
+      "The Pragmatic Engineer"
+    ],
+    "sectionsShort": [
+      "health-tech",
+      "seattle",
+      "engineering"
+    ],
+    "fullReads": 0
+  }
+}
