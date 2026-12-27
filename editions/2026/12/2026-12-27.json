@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-27",
+  "kind": "sunday",
+  "generatedAt": "2026-12-27T15:18:52Z",
+  "frontPage": [
+    {
+      "headline": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "summary": "Coinbase confirmed that attackers exploited a vulnerability in its platform on Christmas Day to steal corporate funds. BleepingComputer cites reports of more than $86 million in suspicious cryptocurrency withdrawals.",
+      "whyItMatters": "A flaw that lets withdrawals through is an application-layer failure, the kind design review is meant to catch in any system that moves money.",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source": "BleepingComputer"
+    },
+    {
+      "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "summary": "Orlando Health confirmed that its recent disruptions were caused by an AI-powered cyberattack tied to ARTEX. The attack forced the health system to take IT systems offline.",
+      "whyItMatters": "Attack tooling that is automated shortens the time defenders have to detect and contain an intrusion.",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source": "BleepingComputer"
+    },
+    {
+      "headline": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+      "summary": "The Block, citing the Wall Street Journal, reports that North Korean hackers breached the computers of two Binance executives before a separate group stole $6.3 billion. The hackers also reached sensitive data from investors, founders and staff of other crypto companies, including Tether.",
+      "whyItMatters": "Compromised executive endpoints are an identity and device-trust problem that comes before any theft.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+      "source": "The Block"
+    },
+    {
+      "headline": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+      "summary": "The Wall Street Journal reports that stock analysts expect Amazon and Alphabet, along with SpaceX and Oracle, to lead tech in 2027. It frames this as big tech returning to the top with a twist, rather than the Magnificent Seven grouping.",
+      "whyItMatters": "Analyst favour for cloud and AI-infrastructure owners is a view to test against capital spending and cloud revenue, not a result.",
+      "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
+      "source": "The Wall Street Journal",
+      "tags": [
+        "AMZN",
+        "GOOGL",
+        "ORCL"
+      ]
+    },
+    {
+      "headline": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, NPR reports. It was the closest Israeli attack to the Lebanese capital in several months.",
+      "whyItMatters": "An strike this close to Beirut tests the posture of Israel's new government and adds to regional risk.",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+      "source": "NPR"
+    }
+  ],
+  "watchlist": {
+    "asOf": "unavailable",
+    "movers": [],
+    "earnings": [],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2027-01-01",
+        "event": "U.S. stock markets closed for New Year's Day",
+        "note": ""
+      },
+      {
+        "date": "2027-01-08",
+        "event": "Jobs report for December (8:30 a.m. ET)",
+        "note": "The first major data release of the new year."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+          "summary": "The Block reports that the UAE 'spy sheikh' is giving up 49% stakes in Trump-backed World Liberty Financial and its proposed bank. Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X.",
+          "whyItMatters": "Ownership of a crypto firm and its proposed bank is a regulatory question as much as a commercial one.",
+          "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+          "source": "The Block"
+        },
+        {
+          "headline": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
+          "summary": "The Wall Street Journal reports that asset-backed lending has become private credit's recent growth engine. It is pushing these shadow lenders into obscure niche industries.",
+          "whyItMatters": "Credit moving into unusual collateral is the kind of opaque dependency worth watching.",
+          "url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Big Tech’s Worst Nightmare Is a Lawyer From New Mexico",
+          "summary": "Attorney General Raúl Torrez of New Mexico won billions from Meta and has compared the AI race to nuclear weapons, the Wall Street Journal reports. Critics say he is driving off jobs; supporters say he is filling a void Washington will not.",
+          "whyItMatters": "State-level litigation is turning into a material cost for platform companies.",
+          "url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?mod=rss_Technology",
+          "source": "The Wall Street Journal",
+          "tags": [
+            "META"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Endings and Beginnings",
+          "summary": "Simon Willison highlights Armin Ronacher's end-of-year review of agentic engineering and what needs to come next. He shares Ronacher's concern that people who have opted out of the new way of working are the ones whose experience is most needed to guide it.",
+          "whyItMatters": "Experienced architects shape agent practice better from inside it than from the sidelines.",
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+          "source": "Simon Willison"
+        },
+        {
+          "headline": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+          "summary": "The Register reports that supercomputing is becoming trendy as AI operators face the same problems HPC engineers have worked on for decades, including rack-breaking scale.",
+          "whyItMatters": "HPC lessons on scheduling, interconnects and failure handling carry over directly to GPU cluster design.",
+          "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+          "source": "The Register"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "summary": "MarketWatch reports that the National Security Agency warned AI's ability to improve itself could overwhelm current security defenses. The article answers a reader's worry that rogue AI agents could empty a bank account.",
+          "whyItMatters": "Defence that assumes human-speed attackers needs rethinking as agents get cheaper.",
+          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+          "summary": "Kali Linux released version 2026.4, its final update of the year. It adds five new hacking tools, the GNOME 51 desktop, numerous security updates and improved NetHunter support for smartwatches.",
+          "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+          "source": "BleepingComputer"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+          "summary": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform serving about one million requests per second across more than 300 models. They covered moving inference out of the JVM, replacing the Switchboard router with Lightbulb, and adding a Kubernetes backend for models too large for one eight-GPU node.",
+          "whyItMatters": "One shared inference platform trades per-team freedom for utilisation and a single place to fix problems.",
+          "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
+          "summary": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root image only triggers a rebuild.",
+          "whyItMatters": "Agent tooling that ships its own VM is a new local attack and data-retention surface to account for.",
+          "url": "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+          "summary": "Evil Martians published an empirical study concluding that static types may not change coding agents' pass rate. InfoQ notes the result may not extend beyond the samples studied.",
+          "whyItMatters": "A reminder to test assumptions about agents against evidence before building process around them.",
+          "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+          "summary": "Victor Taelin presented Bend 2 at the SF Lean Meetup. It is a Python-like language with automatic parallelism that compiles to native code or GPU kernels, with no threads, locks, mutexes or CUDA in the code.",
+          "url": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "The Pulse: Why did Outlook Email go down for 24 hours?",
+          "summary": "The Pragmatic Engineer's weekly Pulse looks inside Microsoft's largest-ever outage, which took Outlook email down for 24 hours. It also covers IBM HashiCorp's biggest-ever outage and security incident.",
+          "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+          "source": "The Pragmatic Engineer"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": []
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Microsoft’s buyouts, Zuck’s superyacht, Seattle’s ‘third act,’ and more of the year’s top stories",
+          "summary": "GeekWire's Todd Bishop and John Cook look back at the year's top stories, from Microsoft's voluntary exit offer to Zuckerberg's superyacht arriving as Meta cut Seattle jobs. They also discuss the defense tech boom, taxes, departing founders and forward-deployed engineers.",
+          "url": "https://www.geekwire.com/2026/microsofts-buyouts-zucks-superyacht-seattles-third-act-and-more-of-the-years-top-stories/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Apparent Russian missile was flying toward arms depot in Finland, military says",
+          "summary": "The commander of the Finnish Air Force said F/A-18 Hornet fighter jets were scrambled to shoot down a missile approaching a weapons depot. The Washington Post reports the missile was apparently Russian.",
+          "url": "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/",
+          "source": "The Washington Post"
+        },
+        {
+          "headline": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "summary": "Serbia voted in a presidential election after deadly factory blasts, NPR reports. The vote matters for the student movement, which now controls the administration after toppling the government of Aleksandar Vucic following 14 years of his party's rule.",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+          "source": "NPR"
+        },
+        {
+          "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+          "summary": "Two women were killed in Riyadh by debris from an intercepted Houthi missile, officials said. BBC News says they are the first deaths in the Saudi capital from the fighting with the Iran-backed group since October.",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+          "summary": "Riot police used stun grenades as hundreds of demonstrators broke through barricades onto Tel Aviv's main highway, BBC News reports. The protesters were backing Benjamin Netanyahu against Israel's new government.",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering military action against Cuba, BBC News reports. The headline says he called the Cuban regime 'shaky'.",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "See How China’s Navy Is Advancing in the Pacific",
+          "summary": "The Wall Street Journal analysed more than a decade of ship movements to show how Chinese naval vessels are extending their reach in the Pacific.",
+          "url": "https://www.wsj.com/world/asia/see-how-chinas-navy-is-advancing-in-the-pacific-30807f7d?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
+          "summary": "The Hindu reports that SEBI Chairman Tuhin Kanta Pandey said trust attracts capital. The market regulator is exploring a domestic market AI model and preparing new AI security guidelines.",
+          "whyItMatters": "Regulator-set AI security guidelines will shape how Indian financial firms build and audit AI systems.",
+          "url": "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%",
+          "summary": "The Hindu reports that new H-1B approvals for Infosys and TCS jumped in FY26, while registrations plunged by more than 90%. It notes the numbers are not individual employees, since a visa holder may be approved several times a year if they change locations.",
+          "url": "https://www.thehindu.com/business/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71860084.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Chips are rolling out; now India has to build an industry",
+          "summary": "A Hindu piece argues that India's chip effort now moves from financial to commercial measures of success: whether facilities win global customers, domestic firms build competitive products and the ecosystem generates its own IP.",
+          "url": "https://www.thehindu.com/business/Industry/chips-are-rolling-out-now-india-has-to-build-an-industry/article71855963.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Srinagar sees heaviest single-day snowfall in over a decade; all flights cancelled, highway shut, 7 dead",
+          "summary": "Srinagar had its heaviest single-day snowfall in over a decade, Mint reports. All flights were cancelled, the Srinagar-Jammu highway was shut and 7 people died; Indian Railways deployed special trains for stranded tourists.",
+          "url": "https://www.livemint.com/news/india/srinagar-sees-heaviest-single-day-snowfall-in-over-a-decade-all-flights-cancelled-highway-shut-7-dead-11798365236304.html",
+          "source": "Mint"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+          "summary": "The Pragmatic Engineer publishes category winners from its essay challenge, covering building software factories, organisational change from the inside and reflections from veteran software engineers. It links 36 more essays by hands-on professionals.",
+          "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+          "source": "The Pragmatic Engineer"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "The long view",
+    "format": "explainer",
+    "title": "Telling tool changes from constraints that stay put",
+    "body": "Most technology coverage asks what is new. Today's Learn piece asks the opposite question, which suits a Sunday: what stays the same when the tools change. It starts from a post on Irrational Exuberance, titled \"Everything that hasn't changed\". We could not open the full page this morning, so this piece works from the post's opening and its framing, and the design takeaways below are the editor's own.\n\nThe post's setup is easy to recognise. Social feeds insist the world has changed, and replies on professional networks read as if a language model wrote them, yet the quality of the conversation seems little different. The author adds that he is having more fun in software than in years, so he accepts that something has shifted. His point is that once you step away from the memes and the mania, the tools have changed, and that is a narrower claim than \"everything\".\n\nThat distinction is a useful lens for an architect. Tools change quickly: editors, deployment targets, the way code gets written. Constraints change slowly: a network partition still forces a choice between availability and consistency, a dependency still has an owner, a credential still needs a lifetime, and an outage still needs someone who understands the system well enough to reason about it.\n\nTwo habits follow. First, when a new capability arrives, list what it changes and what it leaves alone before redesigning anything. A coding agent changes who types the code; it does not change the need for a threat model, a review that someone is accountable for, or a rollback path. Second, anchor design reviews on invariants, such as who can act, what they can reach, and how you would know, rather than on the product of the month. Controls written at that level survive tool churn.\n\nA caution on method. Arguments from continuity can become complacency, and the post itself concedes the tools have changed. The test is whether you can name the specific thing that has not moved and why. If you cannot, the claim is a mood, not a principle.\n\nTo take away: write down three invariants your architecture depends on, and check whether any recent tool change has quietly altered one of them.",
+    "url": "https://lethain.com/everything-that-hasnt-changed/"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "The American Heart Association and American College of Cardiology issued updated cardiovascular prevention guidelines on Dec. 10, 2026. The central idea is to prevent plaque from building up in the arteries, so ask your doctor how the new risk calculation applies to you.",
+      "url": "https://theconversation.com/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it-299315"
+    },
+    "productivity": {
+      "tip": "Use the two-minute rule to build habits that stick: make the first step of a new habit small enough to start in two minutes.",
+      "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2027-01-01",
+      "note": "U.S. stock markets closed for New Year's Day"
+    },
+    {
+      "date": "2027-01-08",
+      "note": "Jobs report for December (8:30 a.m. ET)"
+    }
+  ],
+  "weekend": {
+    "weekInReview": "Price data could not be fetched this morning, so this edition carries no market moves and no earnings calendar; the earnings feed was also unavailable. The week ahead is short on scheduled events. U.S. stock markets close on January 1 for New Year's Day, and the December jobs report arrives on January 8 at 8:30 a.m. ET. With little scheduled, the news flow is likely to come from the stories above: the Christmas Day exploit at Coinbase, the reported North Korean breach of Binance executives' computers, and analyst forecasts naming Amazon, Alphabet and Oracle among tech's 2027 leaders. On the technical side, the questions to carry into the new year are how far agent tooling should reach on a local machine and how security teams cope with AI-assisted attackers, both raised in this edition. Readers who want a longer view will find it in the two long reads below.",
+    "longReads": [
+      {
+        "headline": "Approaching security as risks accelerate.",
+        "summary": "The author argues that the rate of security findings will keep accelerating over the next several years and that every engineering organisation needs a strategy for it. The post was prompted by an NSA advisory and a write-up by Filippo Valsorda.",
+        "url": "https://lethain.com/security-strategy/",
+        "source": "Irrational Exuberance"
+      },
+      {
+        "headline": "The Pragmatic Engineer in 2026",
+        "summary": "The Pragmatic Engineer's look back at the year's most popular articles and podcast episodes, plus personal favourites and reflections on a year in which a lot changed in tech.",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+        "source": "The Pragmatic Engineer"
+      }
+    ]
+  },
+  "runReport": {
+    "sourcesReached": 55,
+    "fetchesFailed": [
+      "Ground Truths",
+      "The Seattle Times",
+      "The Indian Express",
+      "Zen Habits",
+      "Irrational Exuberance",
+      "Epoch AI",
+      "IACR ePrint",
+      "Google DeepMind"
+    ],
+    "sectionsShort": [
+      "health-tech",
+      "seattle",
+      "career"
+    ],
+    "fullReads": 0
+  }
+}
