@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-28",
+  "kind": "weekday",
+  "generatedAt": "2026-12-28T15:50:00Z",
+  "frontPage": [
+    {
+      "headline": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+      "summary": "The New York Times reports that the U.S. strike on Cuba was ordered without congressional authorization. It draws rebukes from lawmakers and sets up a fight over presidential war powers just days before Democrats take control of Congress.",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+      "source": "The New York Times",
+      "whyItMatters": "A contested use of force a week before the new Congress sits makes the policy and market backdrop for early January less predictable."
+    },
+    {
+      "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Donald Trump said the bill would damage the U.S. relationship with China, but that he would still let it move forward without his signature. The bill puts tight limits on AI chip exports, and BBC News reports he will not sign it.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "whyItMatters": "Hard export limits would shape which accelerators can be shipped where, which feeds into capacity planning for AI infrastructure.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "summary": "Singapore charged Megaspeed with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime. CNBC describes Megaspeed as a former Nvidia customer.",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "source": "CNBC",
+      "whyItMatters": "Enforcement against diversion of AI servers shows how export rules are likely to be policed, including through third countries.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "Stocks Slip, Dollar Strengthens After U.S. Strikes Cuba",
+      "summary": "All three major U.S. stock indexes opened lower after President Trump announced the strike on a military facility and naval shipyard in Havana, the Wall Street Journal reports. The dollar strengthened.",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+      "source": "The Wall Street Journal",
+      "whyItMatters": "Early-session moves are minutes old and can reverse; the more durable question is whether geopolitical risk persists into the thin year-end holiday week."
+    },
+    {
+      "headline": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "summary": "President Trump called the Federal Reserve the country's biggest and most dangerous enemy, ahead of China or Russia, and called for lower interest rates, CNBC reports.",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "source": "CNBC",
+      "whyItMatters": "Open pressure on the central bank adds a policy-credibility variable to rate expectations that already look unsettled."
+    }
+  ],
+  "watchlist": {
+    "asOf": "unavailable",
+    "movers": [],
+    "earnings": [],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2027-01-01",
+        "event": "U.S. stock markets closed for New Year's Day",
+        "note": "Trading is closed for the holiday."
+      },
+      {
+        "date": "2027-01-08",
+        "event": "Jobs report for December (8:30 a.m. ET)",
+        "note": "The first jobs data of the new year."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Oil Futures Edge Up as U.S. Strike on Cuba Adds Some Risk",
+          "summary": "Oil futures started the week slightly higher, with the U.S. strike on a Cuban military base in Havana adding another geopolitical focal point, the Wall Street Journal reports.",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Gold, Silver Prices Fall in Post-Holiday Trading",
+          "summary": "Precious metals futures were lower as the U.S. dollar firmed and the market kept its expectations of more Fed interest rate increases, according to the Wall Street Journal.",
+          "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+          "summary": "MarketWatch reports that Goldman Sachs expects the Fed to squeeze in a rate cut by the end of 2027. The bank is less optimistic about the labor and housing markets.",
+          "url": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+          "summary": "The Block reports that Mt. Gox moved $1.66 billion worth of bitcoin to fresh wallets after a six-month pause. The receiving wallets have since forwarded the coins to other new addresses with no prior transaction history.",
+          "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+          "source": "The Block"
+        },
+        {
+          "headline": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+          "summary": "Bitcoin mining difficulty fell 5.9%, making 2026 the first down year ever, The Block reports. Miner revenue hit an all-time low earlier this month by Luxor's hashprice estimate, as more miners pivot to AI.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+          "source": "The Block"
+        },
+        {
+          "headline": "Big Deals Dominated 2026. Can 2027 Repeat That Success?",
+          "summary": "The New York Times says giant takeovers and I.P.O.s, largely tied to the artificial intelligence boom, drove the year in deal-making, but major challenges loom for 2027.",
+          "url": "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+          "summary": "Google DeepMind launched two machine-learning models intended to relieve power congestion for grid operators, Data Center Dynamics reports. They have yet to be deployed in live grid operations.",
+          "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+          "summary": "Data Center Dynamics' opinion piece notes that many hyperscale campuses plan to run on on-site gas turbines for years, which creates a new engineering problem when the on-site plant is the utility.",
+          "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Soaring AI costs fuel a new market for stolen computing power",
+          "summary": "The Seattle Times, in a piece on AI costs, describes a new market for stolen computing power. It frames computing power as the economic engine of the AI boom, used to train and run models.",
+          "url": "https://www.seattletimes.com/business/soaring-ai-costs-fuel-a-new-market-for-stolen-computing-power/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_business",
+          "source": "The Seattle Times"
+        },
+        {
+          "headline": "US-Gulf ties face key test over chips",
+          "summary": "Semafor reports that Gulf states have tied their AI ambitions to American technology, but looming rules, a Democratic Congress and cheaper Chinese options are testing the relationship.",
+          "url": "https://www.semafor.com/article/12/28/2026/us-gulf-ties-face-key-test-over-chips",
+          "source": "Semafor"
+        },
+        {
+          "headline": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+          "summary": "The Register's column looks at researchers learning to trace the inner workings of models, an effort it frames as AI forensics.",
+          "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+          "source": "The Register"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+          "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack, The Record reports. A ransomware group had claimed responsibility.",
+          "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+          "source": "The Record"
+        },
+        {
+          "headline": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+          "summary": "A cyberattack on city hall in Krakow, Poland's second-largest city, has disrupted most of the municipal administration's electronic services, The Record reports. Residents are struggling to obtain documents, make payments and use public transport services.",
+          "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+          "source": "The Record"
+        },
+        {
+          "headline": "Academic publishing giant Springer Nature hit by cyberattack",
+          "summary": "Springer Nature took some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Vodafone data breach exposes banking details of some UK customers",
+          "summary": "Vodafone confirmed a breach affecting fewer than 25,000 UK customers, BleepingComputer reports. Exposed data may include personal information, bank account details and partial payment card information.",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Microsoft to disable Exchange Online basic auth by default in January",
+          "summary": "Microsoft warned that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027, according to BleepingComputer.",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+          "source": "BleepingComputer",
+          "whyItMatters": "Teams with legacy mail-sending scripts or devices should inventory them now and move to modern authentication before the cutoff."
+        },
+        {
+          "headline": "AI firm Mistral hit by cyberattack, underscoring hacking threats",
+          "summary": "Semafor reports that AI firm Mistral was hit by a cyberattack, which it says underscores hacking risk even for firms at the forefront of AI.",
+          "url": "https://www.semafor.com/article/12/28/2026/ai-firm-mistral-hit-by-cyberattack-underscoring-hacking-threats",
+          "source": "Semafor"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+          "summary": "InfoQ reports that Uber built a way to continuously test whether production services can survive regional failovers using live traffic. The approach avoids relying only on large-scale disaster recovery exercises or simulated workloads.",
+          "url": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "whyItMatters": "Continuous failover tests turn disaster recovery from an annual drill into a regression check on real traffic."
+        },
+        {
+          "headline": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
+          "summary": "Grab redesigned its Merchant Data Service to contain cache failures, per InfoQ. The changes use admission control, workload isolation, circuit breakers, traffic controls and client-side caching to protect critical reads and limit cascading failures.",
+          "url": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "whyItMatters": "The mix of isolation and admission control is a reusable pattern for any shared read path with a cache in front."
+        },
+        {
+          "headline": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
+          "summary": "The AWS Architecture Blog describes building one CDK or Terraform codebase and one pipeline that deploy the same workload to AWS Regions and to the AWS European Sovereign Cloud. It covers four principles and introduces esc-preflight, an open source CLI that scans templates or plans before deployment.",
+          "url": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
+          "source": "AWS Architecture Blog"
+        },
+        {
+          "headline": "Publishing Git repos with a static site generator",
+          "summary": "Simon Willison highlights Alex Chan's move of public projects from GitHub to their own static hosting, using Git's dumb protocol to serve a read-only copy of a repository over plain HTTP.",
+          "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+          "source": "Simon Willison"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+          "summary": "A California law taking effect January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers, STAT reports. It extends protections to life and disability insurance.",
+          "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
+          "source": "STAT"
+        },
+        {
+          "headline": "Morning Headlines 12/28/26",
+          "summary": "HIStalk's headlines report that Orlando Health says its cyberattack is contained. The health system, which took systems offline on December 20, is focusing on protection from the Artex AI hacking tool.",
+          "url": "https://histalk2.com/2026/12/27/morning-headlines-12-28-26/",
+          "source": "HIStalk"
+        },
+        {
+          "headline": "STAT+: 3 major trends to watch in telehealth",
+          "summary": "STAT+ lists three telehealth trends to watch: insurance coverage policy, what comes after the drug-first marketing trend, and the role of AI.",
+          "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss",
+          "source": "STAT"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "What the dot-com frenzy looked like up close, and what it says about AI",
+          "summary": "GeekWire recalls that Seattle went all in on the dot-com boom at the end of 1999 and most of its high flyers crashed in 2000. It draws lessons for today as IPOs set another record in 2026, led by Anthropic.",
+          "url": "https://www.geekwire.com/2026/what-the-dot-com-frenzy-looked-like-up-close-and-what-it-says-about-ai/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Inside Elon Musk’s relationship with Jensen Huang",
+          "summary": "The Seattle Times looks at the relationship between Elon Musk and Jensen Huang, saying each relies in part on the other for the health of their companies, and that this has raised tensions.",
+          "url": "https://www.seattletimes.com/business/inside-elon-musks-relationship-with-jensen-huang/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_business",
+          "source": "The Seattle Times"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+          "summary": "NPR reports that international condemnation of the U.S. strike on Cuba was swift, from ally France to regional powers Mexico and Brazil.",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+          "source": "NPR"
+        },
+        {
+          "headline": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+          "summary": "The New York Times reports that Vance and Bessent sent a joint letter in early December to Iran's leaders seeking direct talks, which U.S. officials say aimed to move beyond the status quo of neither peace nor war.",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Secret Report Found Air Force Was Unprepared for Iran War",
+          "summary": "The New York Times reports on a secret Air Force-commissioned study that found failures in the first weeks of the Iran conflict. It warns that if unfixed they would leave the U.S. vulnerable in any war with China.",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+          "summary": "CNBC reports that Trump could raise tariffs on Canadian vehicles and auto parts to 50% on Jan. 1, a deadline he announced in August amid a lack of progress in trade talks.",
+          "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "L&T, NVIDIA join hands to build gigawatt-scale AI factory in India",
+          "summary": "The Hindu reports that L&T and Nvidia will build a gigawatt-scale AI factory in India. The venture, LTN Compute, will offer a platform covering power, AI infrastructure, computing, cloud, software and managed services.",
+          "url": "https://www.thehindu.com/business/Industry/lt-nvidia-join-hands-to-build-gigawatt-scale-ai-factory-in-india/article71865398.ece",
+          "source": "The Hindu",
+          "whyItMatters": "Gigawatt-scale ambitions put power supply, not chips, at the center of India's AI buildout."
+        },
+        {
+          "headline": "Cyber incidents puts India's banking defences to the test",
+          "summary": "Mint reports that fresh cyber incidents at Axis Bank, Bank of India and Saraswat Bank have heightened concerns over the sector's cyber preparedness, technology investment and credit risks.",
+          "url": "https://www.livemint.com/news/cyber-incidents-puts-indias-banking-defences-to-the-test-11798461211954.html",
+          "source": "Mint"
+        },
+        {
+          "headline": "Harness AI, brace for quantum threats: RBI sets tech agenda for banks",
+          "summary": "Mint reports that the RBI has set a technology agenda for banks around using AI and preparing for quantum threats, as AI-driven attacks test their defences.",
+          "url": "https://www.livemint.com/news/harness-ai-brace-for-quantum-threats-rbi-sets-tech-agenda-for-banks-11798464021845.html",
+          "source": "Mint"
+        },
+        {
+          "headline": "Rupee slumps 50 paise to close at 93.51 against U.S. dollar",
+          "summary": "The Hindu reports that the rupee fell 50 paise to close at 93.51 against the U.S. dollar. Forex traders cite broad dollar strength, elevated U.S. Treasury yields and thin year-end liquidity.",
+          "url": "https://www.thehindu.com/business/markets/rupee-slumps-50-paise-to-close-at-9351-against-us-dollar/article71864810.ece",
+          "source": "The Hindu"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Junior engineers are shipping without learning",
+          "summary": "LeadDev asks how junior engineers learn when agents write the code.",
+          "url": "https://leaddev.com/software-quality/junior-engineers-are-shipping-without-learning?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "Banks are shipping AI code faster than they can test it",
+          "summary": "LeadDev reports that banks cannot test AI-written code as fast as they are shipping it.",
+          "url": "https://leaddev.com/ai/banks-are-shipping-ai-code-faster-than-they-can-test-it?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Distributed systems",
+    "format": "explainer",
+    "title": "Why model checking finds the failures tests miss",
+    "body": "Distributed systems fail in the gaps between steps: a message arrives late, a node crashes between two writes, a retry lands after a timeout. Ordinary tests exercise expected paths, so they rarely hit these corners. Humans are also poor at imagining all of the interleavings in advance.\n\nModel checking attacks this directly. You describe a system as states and transitions, then a tool explores every reachable ordering of events, including crashes and network partitions, and reports any sequence that violates a property you stated. The classic example is a leader election protocol. A test might show that one leader is chosen. A model checker can find a trace in which a delayed message, a restart and a second election leave two nodes both believing they lead.\n\nThe hard part has always been the model. Writing a specification by hand is slow, and the spec can drift away from the code that actually ships. The two Murat Demirbas posts from this month, Specular and REFLEX, describe efforts to close that gap: checking real-world systems with little manual effort, and verifying implementations written in Rust against their specifications through refinement. I could not open the pages today, so this piece rests on their titles and the opening of the Specular post, not on the papers' results.\n\nWhat to take into a design:\n\nFirst, write down your invariants before you write the retry logic. \"At most one writer holds the lease\" is checkable. \"Handles failures gracefully\" is not.\n\nSecond, spend model-checking effort where coordination lives: leases, leader election, membership changes, and anything that retries a non-idempotent operation.\n\nThird, treat a counterexample trace as a test case. Replaying it against the real code turns an abstract bug into a regression test.\n\nFinally, remember the limit: a checker proves only the properties you stated, against the model you built. It complements fault-injection and failover testing in production; it does not replace them.",
+    "url": "https://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "The American Heart Association and American College of Cardiology issued updated prevention guidelines on Dec. 10, 2026. Preventing plaque buildup in the arteries is the key step, so ask a doctor how the updated risk calculation applies to you.",
+      "url": "https://theconversation.com/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it-299315"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2027-01-01",
+      "note": "U.S. stock markets closed for New Year's Day"
+    },
+    {
+      "date": "2027-01-08",
+      "note": "Jobs report for December (8:30 a.m. ET)"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 60,
+    "fetchesFailed": [
+      "The Next Platform",
+      "Fierce Healthcare",
+      "Zen Habits",
+      "Murat Demirbas"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
