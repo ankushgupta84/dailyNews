@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-29",
+  "kind": "weekday",
+  "generatedAt": "2026-12-29T18:20:00Z",
+  "frontPage": [
+    {
+      "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "summary": "Google disclosed that a threat actor breached a cloud testing environment and stole code from two of its Gemini AI models, BleepingComputer reports. The report gives no detail on how the attacker got in.",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "source": "BleepingComputer",
+      "whyItMatters": "Pre-production environments often hold production-grade assets with weaker controls, so this is a reminder to hold test tenants to the same identity and egress standards.",
+      "tags": [
+        "GOOGL"
+      ]
+    },
+    {
+      "headline": "Citrix discloses breach, urges customers to rotate credentials",
+      "summary": "Citrix told customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. The company is urging customers to rotate credentials.",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "source": "BleepingComputer",
+      "whyItMatters": "Device-management credentials sit close to the root of an organisation's fleet, so customers need to treat rotation and a review of recent management actions as one task."
+    },
+    {
+      "headline": "Red Hat takes Ansible Galaxy offline following security breach",
+      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that the security firm Lava reported over the weekend. BleepingComputer gives no further detail yet.",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "source": "BleepingComputer",
+      "whyItMatters": "Galaxy distributes automation content that runs with high privilege, so teams that pull roles or collections from it should pin versions and hold off on fresh pulls until Red Hat reports."
+    },
+    {
+      "headline": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "summary": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said, after a privacy backlash.",
+      "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+      "source": "CNBC",
+      "whyItMatters": "Agent and desktop tools run with broad local access, so what they collect and how they disclose it deserves the same review as any other endpoint software."
+    },
+    {
+      "headline": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+      "summary": "Treasury yields rose on Tuesday, and the headline puts the 10-year yield above 5%. Investors were waiting for the Federal Reserve's December meeting minutes, due Wednesday.",
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "source": "CNBC",
+      "whyItMatters": "Higher long-term yields raise the discount rate applied to growth and technology earnings, which is why the AI trade is sensitive to this move."
+    },
+    {
+      "headline": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
+      "summary": "The New York Times live coverage reports that Britain's prime minister said his country “can’t support” the U.S. strikes on Cuba without directly criticizing the United States. The U.N. Security Council was holding an emergency session on the attack in Havana.",
+      "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+      "source": "The New York Times",
+      "whyItMatters": "Allies' muted but visible distance from Washington adds geopolitical risk to energy, shipping and supply-chain planning going into January."
+    },
+    {
+      "headline": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+      "summary": "The New York Times reports, citing internal documents, that Megaspeed executive Alice Huang turned her obscure Singaporean company into a conduit for American AI chips to China, with help from Mr. Huang and others. Singapore has since charged the company.",
+      "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+      "source": "The New York Times",
+      "whyItMatters": "Diversion cases like this raise pressure on chip makers and cloud providers for stricter customer verification, which affects how GPU capacity is sold and audited.",
+      "tags": [
+        "NVDA"
+      ]
+    }
+  ],
+  "watchlist": {
+    "asOf": "unavailable",
+    "movers": [],
+    "earnings": [],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2027-01-01",
+        "event": "U.S. stock markets closed for New Year's Day",
+        "note": "No trading session."
+      },
+      {
+        "date": "2027-01-08",
+        "event": "Jobs report for December (8:30 a.m. ET)",
+        "note": "First read on December hiring."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Crude Futures Steady in Light Holiday Trading",
+          "summary": "Oil futures were steady in light year-end trading, according to the Wall Street Journal. Iran's rejection of direct talks with the U.S. and continuing attacks on shipping weighed against comfortable supplies.",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "The Wall Street Capital Bonanza Is About to Get More Intense",
+          "summary": "The Wall Street Journal reports that markets absorbed trillions in stocks, corporate bonds and Treasurys thanks to the AI boom. Another wave of new issuance is coming, which will test their limits.",
+          "url": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main",
+          "source": "The Wall Street Journal",
+          "whyItMatters": "Heavy issuance competes for the same capital that funds data-center buildouts, so financing terms are worth watching."
+        },
+        {
+          "headline": "The Misguided Government Rule Creating AI Blind Spots",
+          "summary": "The Wall Street Journal reports that circular deals and chip-smuggling probes have made customer names important to investors, while company disclosures now force them to guess.",
+          "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
+          "summary": "The Block reports that Strategy skipped bitcoin purchases and spent $243 million on an STRC buyback, while Strive added 94 BTC. Both are selling more common stock.",
+          "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+          "source": "The Block"
+        },
+        {
+          "headline": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+          "summary": "The New York Times reports that Wall Street's forecasts largely failed to anticipate the volatile market run in 2026, and it collects what strategists say could make or break markets in 2027.",
+          "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
+          "summary": "HPE chief executive Antonio Neri told The Register he sees strong demand through 2030, provided someone keeps paying for it, and that the risk is a shortage of money rather than a bubble.",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
+          "source": "The Register",
+          "whyItMatters": "The constraint he names is financing, not demand, which ties the pace of capacity builds to credit conditions."
+        },
+        {
+          "headline": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+          "summary": "A Register columnist who tracks AWS contract documents describes a PDF called “Ineligible Services” that is incorporated by reference into contracts worth many billions of dollars. The column argues it gives AWS a new way to raise prices, with GPUs possibly the first target.",
+          "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+          "source": "The Register",
+          "whyItMatters": "Terms incorporated by reference can change without a renegotiation, so architects should know which documents their contracts point to."
+        },
+        {
+          "headline": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
+          "summary": "The Register lists efficiency, economics and physics as the reasons for a mini-boom in HPC cooling systems, and says supply chains and vendors need plentiful standards and flexible access to several technologies.",
+          "url": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
+          "source": "The Register"
+        },
+        {
+          "headline": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+          "summary": "CNBC's Diana Olick interviews Blackstone's global co-head of real estate, David Levine, about data centers, entertainment real estate and what the firm is buying now.",
+          "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "CISA confirms SonicWall auth bypass now exploited in attacks",
+          "summary": "The US Cybersecurity and Infrastructure Security Agency confirmed that a recently patched SonicWall authentication bypass flaw is now exploited in attacks. It ordered federal agencies to secure their systems by Thursday.",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+          "source": "BleepingComputer",
+          "whyItMatters": "A patched but exploited authentication bypass on an edge device is a patch-now item for anyone running one."
+        },
+        {
+          "headline": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+          "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after exploit code became publicly available. HaloPSA is urging self-hosted users to go offline.",
+          "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Mistral AI discloses breach, asks users to rotate credentials",
+          "summary": "Paris-based Mistral AI notified customers that attackers accessed their Vibe sandboxes in early November. It asked users to rotate credentials.",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "source": "BleepingComputer",
+          "whyItMatters": "Sandboxes that hold customer secrets belong in the same blast-radius analysis as any other credential store."
+        },
+        {
+          "headline": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+          "summary": "The attorneys general of New York, Connecticut and Massachusetts allege a hacker reached Yale New Haven Health data on about 5.83 million patients after a firewall engineer temporarily turned off multifactor protections on its VPN in October 2024. The system will pay $7 million.",
+          "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+          "source": "The Record",
+          "whyItMatters": "Temporary control exceptions need an expiry and an alert, since a short bypass can become the entry point."
+        },
+        {
+          "headline": "Japan suspends some online services after My Number Portal breach",
+          "summary": "Japan's Digital Agency disclosed unauthorized access to government application systems that potentially exposed the data of 300,000 people, and suspended some online services after the My Number Portal breach.",
+          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Asian banks scramble over AI-assisted hacks",
+          "summary": "Semafor reports that weekend disruptions hit numerous lenders' operations in Hong Kong and mainland China, in what it calls AI-assisted hacks.",
+          "url": "https://www.semafor.com/article/12/29/2026/asian-banks-scramble-over-ai-assisted-hacks",
+          "source": "Semafor"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+          "summary": "Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta. Vendor benchmarks show faster crawls and lower memory use than headless Chrome, but protocol support is incomplete, so InfoQ says teams should test their own workloads.",
+          "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+          "summary": "Evil Martians published an empirical study concluding that static types may not change coding agents' pass rate on coding problems. InfoQ notes the result may or may not extend beyond the samples studied.",
+          "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+          "source": "InfoQ Architecture"
+        },
+        {
+          "headline": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+          "summary": "An InfoQ article describes a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for search and retrieval-augmented generation, with graph-aware crawling, incremental synchronization, and an MCP integration that exposes traceable search results to AI clients.",
+          "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "The recovery of the Morris Worm's original source code, after 38 years",
+          "summary": "Hacker News is discussing the recovery of the original source code of the Morris Worm after 38 years. The entry carries no excerpt, so no further detail is reported here.",
+          "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+          "source": "Hacker News"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Morning Headlines 12/29/26",
+          "summary": "HIStalk's morning roundup reports that the ransomware group Rhysida claims it stole 325 GB of data from Ohio-based University Hospitals and is selling it. It also carries an update on Orlando Health's cyber event.",
+          "url": "https://histalk2.com/2026/12/28/morning-headlines-12-29-26/",
+          "source": "HIStalk"
+        },
+        {
+          "headline": "California clears NorthBay Health's $450M hospital purchase from Providence",
+          "summary": "California cleared NorthBay Health's purchase of a 198-bed Napa County hospital from Providence, the largest expansion in NorthBay Health's history. The deal is set to close on Jan. 1.",
+          "url": "https://www.fiercehealthcare.com/providers/california-clears-northbay-healths-450m-hospital-purchase-providence",
+          "source": "Fierce Healthcare"
+        },
+        {
+          "headline": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+          "summary": "STAT asked experts to nominate the most important clinical AI research published in 2026 and explains why each paper made the list.",
+          "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
+          "source": "STAT"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Bill Gates has a new $10B nonprofit with more leeway than the Gates Foundation",
+          "summary": "Bill Gates gave $10.2 billion last year to Gates Global Philanthropy, a new nonprofit that can lobby more freely than the Gates Foundation, GeekWire reports. The gift arrived as stock in two companies that the group's tax return does not identify.",
+          "url": "https://www.geekwire.com/2026/bill-gates-has-a-new-10b-nonprofit-with-more-leeway-than-the-gates-foundation/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Satya Nadella’s unease about AI: Microsoft CEO openly wonders if people will be better off",
+          "summary": "Microsoft chief executive Satya Nadella wrote on Sunday that he sometimes wonders whether AI will leave people better off. GeekWire notes his essays this year have focused more on AI's risks and who benefits, while also reflecting Microsoft's business interests.",
+          "url": "https://www.geekwire.com/2026/satya-nadellas-unease-about-ai-microsoft-ceo-openly-wonders-if-people-will-be-better-off/",
+          "source": "GeekWire",
+          "whyItMatters": "A chief executive's public framing of AI's costs is a signal of the regulatory and reputational context that product teams will work in.",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "Mystery solved: Who’s taking over the big Seagen drug plant left empty by Pfizer",
+          "summary": "Danish biotech Genmab has leased the never-opened Seagen drug plant in Everett, Wash., that Pfizer left empty, property records confirm. Genmab calls it its first internal site for making biologic drugs.",
+          "url": "https://www.geekwire.com/2026/mystery-solved-whos-taking-over-the-big-seagen-drug-plant-left-empty-by-pfizer/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+          "summary": "The New York Times reports that President Trump has said twice that Taiwan is a part of China, which goes against a half-century of U.S. policy and reinforces the Chinese Communist Party's claims to the island.",
+          "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+          "source": "The New York Times",
+          "whyItMatters": "Any shift in U.S. language on Taiwan bears directly on the chip supply chain and on export-control policy."
+        },
+        {
+          "headline": "Gaza death toll passes 75,000, Health Ministry says",
+          "summary": "The Gaza Health Ministry says the death toll has passed 75,000, according to the Washington Post, with more than 1,850 killed since Israel and Hamas agreed a ceasefire deal in October 2025.",
+          "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
+          "source": "The Washington Post"
+        },
+        {
+          "headline": "Putin tells Finland’s president a malfunction sent missile into Finnish territory",
+          "summary": "The Washington Post reports that Russian President Putin told Finland's president a malfunction sent a missile into Finnish territory, where the Finnish air force shot it down. President Stubb demanded an account of what happened.",
+          "url": "https://www.washingtonpost.com/world/2026/12/28/putin-tells-finlands-president-malfunction-sent-missile-into-finnish-territory/",
+          "source": "The Washington Post"
+        },
+        {
+          "headline": "How Ukrainian Commanders Adapted to the ‘Uncontrolled Chaos’ of Robot Warfare",
+          "summary": "The Wall Street Journal reports that the Azov Group of Forces' soldier-first approach to robot warfare has helped halt the Russian army in the fifth year of the conflict.",
+          "url": "https://www.wsj.com/world/europe/how-ukrainian-commanders-adapted-to-the-uncontrolled-chaos-of-robot-warfare-b907a245?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+          "summary": "A New York Times investigation found that Hezbollah rebuilt using the wreckage of Bashar al-Assad's ousted Syrian regime, after the regime's fall had been seen as a blow to the group and its backer, Iran.",
+          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "summary": "The UN humanitarian chief has raised an alarm over casualties in Sudan, and thousands of people are fleeing fighting near the Ethiopia border, BBC News reports.",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "India is not prepared for comprehensive regulation of cryptos, finds Parliamentary Standing Committee",
+          "summary": "The Parliamentary Standing Committee on Finance found that India is not prepared for comprehensive regulation of cryptos. It recommended that the tax department review the current taxation of cryptos and that the government prioritise investor protection.",
+          "url": "https://www.thehindu.com/business/Economy/india-is-not-prepared-for-comprehensive-regulation-of-cryptos-finds-parliamentary-standing-committee/article71868849.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "SBI digital services restored after overnight outage; shares slip over 1%",
+          "summary": "State Bank of India said its digital banking services resumed early Tuesday after an overnight outage caused by a technical error. The Hindu reports its shares slipped over 1%.",
+          "url": "https://www.thehindu.com/business/Industry/sbi-digital-services-restored-after-overnight-outage-shares-slip-over-1/article71867774.ece",
+          "source": "The Hindu",
+          "whyItMatters": "A single technical error taking down a national bank's digital channels is a useful case study in dependency and recovery design."
+        },
+        {
+          "headline": "Sanctions-hit Banco Exterior de Cuba, Exim Bank in contact for recast of New Delhi’s credit lines: Cuban envoy Aguilera",
+          "summary": "Mint reports that Exim Bank and Cuba's sanctioned Banco Exterior de Cuba are in contact over $243 million in Indian loans, according to Cuba's envoy, though any restructuring is unconfirmed.",
+          "url": "https://www.livemint.com/news/sanctionshit-banco-exterior-de-cuba-exim-bank-in-contact-for-recast-of-new-delhi-s-credit-lines-cuban-envoy-aguilera-11798547890735.html",
+          "source": "Mint",
+          "whyItMatters": "Sanctions exposure on sovereign lending is a live compliance question for firms with ties to either side."
+        },
+        {
+          "headline": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
+          "summary": "The RBI says households account for 58.3% of deposits and that banks remained resilient amid global uncertainties. Credit growth continued to outpace deposit growth, pushing banks to rely more on certificates of deposit.",
+          "url": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece",
+          "source": "The Hindu"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Owning the story and outsourcing visuals to AI",
+          "summary": "Martin Fowler writes that AI can generate slides and videos, but does best after the narrative is settled. Writing the narrative as a speech or script gives the AI a tight specification to design against.",
+          "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+          "source": "Martin Fowler"
+        },
+        {
+          "headline": "AI speed is burning out engineering teams",
+          "summary": "LeadDev reports that faster teams get more work rather than more rest, and that AI speed is burning out engineering teams.",
+          "url": "https://leaddev.com/leadership/ai-speed-is-burning-out-engineering-teams?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        },
+        {
+          "headline": "Fragments: December 21",
+          "summary": "Martin Fowler shares notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. One participant observed that the limit on how fast a car can go is its brakes, which he compares to Formula 1's early safety record.",
+          "url": "https://martinfowler.com/fragments/2026-12-21.html",
+          "source": "Martin Fowler"
+        },
+        {
+          "headline": "Junior engineers are shipping without learning",
+          "summary": "LeadDev asks how junior engineers learn when agents write the code, in a piece titled as above.",
+          "url": "https://leaddev.com/software-quality/junior-engineers-are-shipping-without-learning?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Security",
+    "format": "explainer",
+    "title": "Why weak software, not broken math, is the likelier way in",
+    "body": "Bruce Schneier says he is not very worried about AIs breaking the cryptographic systems in use today. His argument is about ordering. AI will find theoretical results, and perhaps some practical ones, but conventional software security is so much worse that attackers have easier ways in long before the mathematics gives way.\n\nHe points to an essay by Peter Gutmann and to a 2012 episode in which researchers independently found that many sites were protecting email with extremely weak DKIM keys. The lesson drawn from that kind of case is that real failures usually come from how cryptography is deployed, configured and maintained, not from the primitive itself.\n\nA concrete way to apply this is to rank your own exposure by how an attacker would get in, cheapest path first. A weak or never-rotated key, an old library, a misconfigured service or a stolen credential costs an attacker far less than breaking an algorithm. If you have a list of cryptographic risks, put key length, rotation, certificate lifetimes and library versions at the top, and the exotic attacks below them.\n\nFor design reviews, this suggests three checks. First, inventory where keys are generated, stored and renewed, and who can read them. Second, make weak parameters impossible by policy in code, not by guidance in a wiki. Third, give every key a rotation path that has been exercised, so replacing one is routine rather than an incident.\n\nNone of this argues against post-quantum migration or against watching AI-assisted cryptanalysis. It argues for sequencing: fix the ordinary, high-probability weaknesses first, because they are the ones being exploited now, and treat algorithm-level risk as the next layer once the basics hold.\n\nRead this piece as Schneier's opinion framed by the excerpt of his post that the brief carried; the page itself could not be opened for this edition, so go to the source for his full argument and the Gutmann essay.",
+    "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "Heart disease prevention centres on stopping plaque from building up in the arteries. New American Heart Association and American College of Cardiology guidelines change how doctors calculate risk, so ask for a risk estimate under the updated approach.",
+      "url": "https://theconversation.com/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it-299315"
+    },
+    "eating": {
+      "tip": "Try not to label foods as good or bad. The Conversation notes that putting morality on the dinner table can harm everyone's health, so describe food by what it does for you instead.",
+      "url": "https://theconversation.com/no-food-is-good-or-bad-but-putting-morality-on-the-dinner-table-can-be-harmful-for-everyones-health-297162"
+    },
+    "productivity": {
+      "tip": "To make a habit stick, use the two-minute rule: scale it down until it takes two minutes to start, as James Clear describes in a Farnam Street episode.",
+      "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2027-01-01",
+      "note": "U.S. stock markets closed for New Year's Day"
+    },
+    {
+      "date": "2027-01-08",
+      "note": "Jobs report for December (8:30 a.m. ET)"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 59,
+    "fetchesFailed": [
+      "The Seattle Times",
+      "The Indian Express",
+      "Zen Habits",
+      "Schneier on Security"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
