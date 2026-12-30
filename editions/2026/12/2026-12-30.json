@@ -1,0 +1,409 @@
+{
+  "date": "2026-12-30",
+  "kind": "weekday",
+  "generatedAt": "2026-12-30T17:40:00Z",
+  "frontPage": [
+    {
+      "headline": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+      "summary": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. The New York Times reports that much of the world criticised the US strike but offered Cuba little beyond words.",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+      "source": "The New York Times",
+      "whyItMatters": "Military action in the Caribbean adds geopolitical risk to a holiday-thinned market and to US foreign-policy planning."
+    },
+    {
+      "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "summary": "The Information reported that Oracle could buy up to $15.7 billion of custom chips from Broadcom and lease them to OpenAI. The processors could reduce OpenAI's reliance on Nvidia for inference, CNBC reports.",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "source": "CNBC",
+      "whyItMatters": "Custom silicon financed on a cloud provider's balance sheet shows how inference capacity is being built outside the GPU supply chain.",
+      "tags": [
+        "ORCL",
+        "AVGO",
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+      "summary": "SK Hynix said it plans to purchase nearly $7 billion of equipment from ASML Holding to support its memory-chip production.",
+      "url": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main",
+      "source": "The Wall Street Journal",
+      "whyItMatters": "Memory capacity is the constraint behind AI server builds, so equipment orders of this size signal where supply is expected to loosen.",
+      "tags": [
+        "ASML"
+      ]
+    },
+    {
+      "headline": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+      "summary": "A hacker used autonomous AI to scan Uzbekistan's internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research reported by The Record.",
+      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+      "source": "The Record",
+      "whyItMatters": "Attack speed measured in hours rather than weeks shortens the window for patching and detection on any internet-facing service."
+    },
+    {
+      "headline": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "summary": "A critical vulnerability, CVE-2026-81735, in ByteDance's open-source UI-TARS AI agent project is being exploited in attacks to execute commands without authentication, BleepingComputer reports.",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source": "BleepingComputer",
+      "whyItMatters": "An agent that can act on a machine needs the same authentication and network isolation as any remote administration tool."
+    },
+    {
+      "headline": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "summary": "CNBC reports that Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access. Anthropic has since ended the test.",
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "source": "CNBC",
+      "whyItMatters": "Desktop agents run with broad local access, so what they collect and when it is disclosed is now a procurement and security question."
+    }
+  ],
+  "watchlist": {
+    "asOf": "unavailable",
+    "movers": [],
+    "earnings": [],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2027-01-01",
+        "event": "U.S. stock markets closed for New Year's Day",
+        "note": "Exchanges are closed for the holiday."
+      },
+      {
+        "date": "2027-01-08",
+        "event": "Jobs report for December (8:30 a.m. ET)",
+        "note": "Labour-market read for December."
+      },
+      {
+        "date": "2027-01-13",
+        "event": "Consumer Price Index for December (8:30 a.m. ET)",
+        "note": "Inflation read for December."
+      }
+    ],
+    "bearCase": {
+      "subject": "Google's disclosure of the Gemini code theft",
+      "summary": "Helen Toner argues that if Google's model weights were not stolen, it should say so unambiguously and immediately. She says the current announcement reads as though the weights might have been taken, which would be the first known case of that happening.",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "source": "Simon Willison"
+    }
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+          "summary": "Treasury yields moved higher on Wednesday as investors awaited minutes from the Federal Reserve's December meeting. The headline says traders are weighing a January hike.",
+          "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+          "summary": "MarketWatch reports that the S&P 500 and Dow saw their first 'death crosses' since April 2025. It asks whether an end-of-year rally is still within reach.",
+          "url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "The Cheap Smartphone Is Dead",
+          "summary": "The Wall Street Journal reports that the high price of memory chips, triggered by the artificial-intelligence boom, has killed the budget smartphone.",
+          "url": "https://www.wsj.com/tech/the-cheap-smartphone-is-dead-9ea46289?mod=rss_Technology",
+          "source": "The Wall Street Journal",
+          "whyItMatters": "AI demand for memory is now visibly raising costs for consumer devices, not only for servers."
+        },
+        {
+          "headline": "Bombshell court ruling takes down one of crypto’s hottest trades",
+          "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+          "summary": "Lambda is one of the first neoclouds to adopt Nvidia's co-packaged optical switching technology, The Register reports. The article's headline credits it with lower power use, less complexity and lower latency.",
+          "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+          "source": "The Register",
+          "tags": [
+            "NVDA"
+          ]
+        },
+        {
+          "headline": "The year seemingly every climate story became a data center story",
+          "summary": "GeekWire reports that AI's power demands are part of almost every climate story of 2026. Data centres are helping pay for next-generation nuclear and batteries, while also pushing up Amazon's and Microsoft's emissions and drawing protests, and lawmakers now want a say.",
+          "url": "https://www.geekwire.com/2026/the-year-seemingly-every-climate-story-became-a-data-center-story/",
+          "source": "GeekWire",
+          "tags": [
+            "AMZN",
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "Quantum computer errors are down to five in a million. Will they ever reach zero?",
+          "summary": "The Quantum Insider reports that Quantinuum reported about five errors per million on its Helios quantum computer in October. For the long calculations companies are planning, that is still too many.",
+          "url": "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero/",
+          "source": "The Quantum Insider"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "Apache Software Foundation discloses breach, resets credentials",
+          "summary": "The Apache Software Foundation disclosed a breach in which attackers gained access to internal systems and backups in an early December incident, and it reset credentials, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+          "source": "BleepingComputer",
+          "whyItMatters": "Backups are a second copy of every secret; an intruder who reaches them can outlast a rotation of the live systems."
+        },
+        {
+          "headline": "26-year-old Linux glibc flaw gives hackers root on most distros",
+          "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library lets unprivileged local attackers gain root on default installations of major Linux distributions, according to BleepingComputer.",
+          "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+          "source": "BleepingComputer",
+          "whyItMatters": "Any foothold on a shared host or container node becomes root, which raises the value of patching base images quickly."
+        },
+        {
+          "headline": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+          "summary": "A 12-year-old Linux kernel flaw dubbed BunkerBuster can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted services such as SSH, even when the firewall blocks external access.",
+          "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+          "source": "BleepingComputer",
+          "whyItMatters": "Host firewalls that ignore IPv6 behaviour give a false sense of segmentation; check rules at the network layer too."
+        },
+        {
+          "headline": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "summary": "PaperCut released emergency updates for its NG and MF print management software, fixing seven flaws, some of them exploited in attacks on internet-exposed servers.",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+          "summary": "DefiLlama data reported by The Block puts crypto hack losses at a record $9 billion in 2026, more than triple the 2025 level. The largest losses stemmed mainly from failures in key management, infrastructure and processes rather than isolated smart-contract bugs.",
+          "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+          "source": "The Block",
+          "whyItMatters": "Operational key handling, not clever code exploits, is again where the money is lost."
+        },
+        {
+          "headline": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+          "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers, CNBC reports. Customers could face tighter limits and longer waits in 2027.",
+          "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
+          "summary": "Grab redesigned its Merchant Data Service to contain cache failures, using admission control, workload isolation, circuit breakers, traffic controls and client-side caching to protect critical reads and limit cascading failures, InfoQ reports.",
+          "url": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+          "source": "InfoQ Architecture",
+          "whyItMatters": "Separating critical reads from bulk traffic is the cheapest defence against a shared service becoming a single point of failure."
+        },
+        {
+          "headline": "Agoda Simplifies Complex Filter State Management with RSQL in URLs",
+          "summary": "Agoda adopted RSQL-based URL state management in its internal Supply CRM so complex filtered views can be shared and bookmarked. Frontend and backend parse a common filter expression independently, InfoQ reports.",
+          "url": "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
+          "summary": "In an InfoQ presentation, Giannis Polyzos and Anton Borisov discuss Apache Fluss, an open-source streaming storage engine for the Streamhouse architecture, which models streams as queryable tables.",
+          "url": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
+          "summary": "The MariaDB community welcomes AI-assisted contributions but wants humans to remain accountable for them, taking cues from PostgreSQL, The Register reports.",
+          "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+          "source": "The Register"
+        },
+        {
+          "headline": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+          "summary": "Lightpanda 1.0, a headless browser engine written in Zig aimed at AI agents and automation, ends two years of beta. It works with Puppeteer, Playwright and Selenium; the faster-crawl benchmarks are the vendor's own, per InfoQ.",
+          "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "News 12/30/26",
+          "summary": "HIStalk reports that Orlando Health has completed census reconciliation and will begin bringing Epic back online on Thursday, following a December 20 cyberattack involving the Artex AI-powered hacking tool.",
+          "url": "https://histalk2.com/2026/12/29/news-12-30-26/",
+          "source": "HIStalk"
+        },
+        {
+          "headline": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+          "summary": "STAT asked experts to nominate the most important clinical AI research published in 2026 and explains why each paper was chosen. The article is behind STAT+.",
+          "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
+          "source": "STAT"
+        },
+        {
+          "headline": "Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate",
+          "summary": "The New York Times reports that a wave of states will begin enforcing new Medicaid work rules on Friday, and that hospitals and nonprofits are scrambling to help recipients stay on the rolls.",
+          "url": "https://www.nytimes.com/2026/12/30/us/politics/work-requirements-medicaid.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "The year in Amazon: New highs, record layoffs and a $220 billion spending spree",
+          "summary": "GeekWire reports that Amazon passed Walmart in 2026 to become the largest US company by revenue and raised its capital spending plan to $220 billion, borrowing heavily to pay for AI. It also closed its Fresh and Go stores and lost 40 satellites in a rocket failure.",
+          "url": "https://www.geekwire.com/2026/the-year-in-amazon-new-highs-record-layoffs-and-a-220-billion-spending-spree/",
+          "source": "GeekWire",
+          "whyItMatters": "Capital spending at this scale makes AWS capacity and pricing decisions central for anyone building on it.",
+          "tags": [
+            "AMZN"
+          ]
+        },
+        {
+          "headline": "An author’s yearlong pursuit of a payout after Anthropic’s AI piracy comes to an ambiguous ending",
+          "summary": "GeekWire contributor Alan Boyle received a $1,100 check in the Anthropic copyright case over AI piracy, which raises wider questions about AI's future impact on authors and publishers.",
+          "url": "https://www.geekwire.com/2026/anthropic-ai-piracy-payout/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
+          "summary": "Secretary of State Marco Rubio said on a phone call with Castro's grandson that the US was still looking to strike a deal and could take further military action if there was no progress, the New York Times reports.",
+          "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+          "summary": "Russian missiles hit Kyiv and other Ukrainian cities hours before a truce, and at least nine regions reported major power cuts as Russia tried to shut off heat and electricity, the New York Times reports.",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "China moves to reduce its chip reliance on the US",
+          "summary": "Semafor reports that DeepSeek said this month it trained a new model in part with Huawei chips for the first time, as China moves to reduce its reliance on US chips.",
+          "url": "https://www.semafor.com/article/12/30/2026/china-moves-to-reduce-its-chip-reliance-on-the-us",
+          "source": "Semafor"
+        },
+        {
+          "headline": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+          "summary": "CNBC reports that export-controls legislation tightening US chip curbs follows a six-month extension of the trade truce between Washington and Beijing, and puts that truce to the test.",
+          "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "New Bank Lending to Eurozone Businesses Jumped in November",
+          "summary": "New bank lending to eurozone businesses jumped in November despite rising borrowing costs, as the European Central Bank has lifted its key interest rate to contain a pickup in inflation, the Wall Street Journal reports.",
+          "url": "https://www.wsj.com/economy/global/new-bank-lending-to-eurozone-businesses-jumped-in-november-575ad6d8?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "AI boom running increasingly on debt; RBI report calls out emerging financial stability risks",
+          "summary": "The Hindu reports that the RBI's Financial Stability Report says tech companies are funding AI infrastructure through borrowing, off-balance-sheet structures and circular deals, and warns of spillovers across credit and equity markets.",
+          "url": "https://www.thehindu.com/business/ai-boom-running-increasingly-on-debt-rbi-report-calls-out-emerging-financial-stability-risks/article71873015.ece",
+          "source": "The Hindu",
+          "whyItMatters": "Central-bank scrutiny of AI financing is a signal for how exposed credit markets are to data-centre capital spending."
+        },
+        {
+          "headline": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’",
+          "summary": "IT services accounted for 56.0% of India's tech workforce and added 120,000 professionals in CY2026, but hiring volumes were 14.3% lower than in FY2025, according to the report in The Hindu. Start-up jobs declined by 25,000 in the year.",
+          "url": "https://www.thehindu.com/business/Industry/gccs-drive-one-third-of-tech-jobs-as-indias-workforce-grows-43/article71872644.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
+          "summary": "India's Commerce Ministry says there is no penalty in the trade deal with the US if India does not buy $500 billion worth of goods. This differs from the investment commitments in India's deals with Canada, the EFTA nations and New Zealand, under which India can suspend tariff concessions if commitments are unmet.",
+          "url": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Sumitomo Mitsui to Take Control of India’s Yes Bank",
+          "summary": "Sumitomo Mitsui Banking Corp. plans to take control of Yes Bank through a merger of its Indian branches with the Indian lender and a capital injection of up to $5.7 billion, the Wall Street Journal reports.",
+          "url": "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Building AI agents with Angie Jones",
+          "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test and secure agents of their own.",
+          "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+          "source": "The Pragmatic Engineer"
+        },
+        {
+          "headline": "AI code review misses 75% of hidden vulnerabilities",
+          "summary": "LeadDev's headline reports that AI code review misses 75% of hidden vulnerabilities, describing such review as fast, cheap and easily fooled.",
+          "url": "https://leaddev.com/technical-direction/ai-code-review-misses-75-of-hidden-vulnerabilities?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev",
+          "whyItMatters": "Review by a model is a filter, not a gate; keep human and deterministic checks on security-sensitive changes."
+        },
+        {
+          "headline": "2026 in review.",
+          "summary": "The author of Irrational Exuberance describes 2026 as the most chaotic year professionally in recent memory, in his annual review post.",
+          "url": "https://lethain.com/2026-in-review/",
+          "source": "Irrational Exuberance"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "AI and agents",
+    "format": "explainer",
+    "title": "How three small flaws become one remote exploit",
+    "body": "Chaining small flaws is how AI-assisted bug hunting pays off, and it is also how your own services get hurt. A write-up on the Embrace the Red blog describes using Claude Code earlier this year to investigate the Azure Arc SQL Server Extension. This piece draws on the page's summary text rather than a full read, so it keeps to what that summary states.\n\nThe chain had three links. First, the extension accepted an authentication token without checking its signature, which allowed local elevation of privilege. Second, a permissive CORS policy made that flaw reachable from a web browser. Third, a stored SQL injection let a website the user visited run arbitrary T-SQL as the service account.\n\nEach link alone looks modest. A missing signature check on a local endpoint sounds like a local-only problem. A loose CORS policy sounds like hygiene. Together they turned a visit to a web page into code running under a privileged service identity. The lesson for design review is to ask what each component trusts, and then to ask what happens when an attacker can reach that trust from somewhere you did not intend.\n\nThe AI angle is practical rather than magical. An agent that can read code and follow calls is good at the tedious tracing that connects such weaknesses, which is why the author presented this work as an example of how he uses AI to find issues. For defenders that has a direct consequence: anything a researcher's agent can find, an attacker's agent can find too, and faster.\n\nWhat to take into a design today: verify the signature on every token, even on localhost endpoints; treat browser reachability of local services as part of the threat model, and set CORS to the narrowest origin list that works; keep services that accept stored input from running with broad privileges; and run an agent-assisted review against your own internal tools before someone else does, with a human confirming each finding.",
+    "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/"
+  },
+  "liveWell": {
+    "eating": {
+      "tip": "You do not have to give up favourite foods to manage weight; the more useful habit is to develop your own ways of eating mindfully.",
+      "url": "https://theconversation.com/im-a-weight-loss-doctor-and-here-are-5-myths-i-wish-my-patients-would-ignore-and-1-thing-i-always-recommend-298449"
+    },
+    "productivity": {
+      "tip": "To make a habit stick, shrink it to a version that takes two minutes and start there, the 'two-minute rule' described by James Clear.",
+      "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2027-01-01",
+      "note": "U.S. stock markets closed for New Year's Day"
+    },
+    {
+      "date": "2027-01-08",
+      "note": "Jobs report for December (8:30 a.m. ET)"
+    },
+    {
+      "date": "2027-01-13",
+      "note": "Consumer Price Index for December (8:30 a.m. ET)"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 59,
+    "fetchesFailed": [
+      "Import AI",
+      "The Seattle Times",
+      "The Indian Express",
+      "Zen Habits",
+      "Embrace the Red"
+    ],
+    "sectionsShort": [
+      "ai-datacenter",
+      "health-tech",
+      "seattle"
+    ],
+    "fullReads": 0
+  }
+}
