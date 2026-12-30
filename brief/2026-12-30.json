@@ -1,0 +1,2458 @@
+{
+  "date" : "2026-12-30",
+  "kind" : "weekday",
+  "learnTrack" : "AI and agents",
+  "asOf" : "unavailable",
+  "movers" : [ ],
+  "moverNews" : [ ],
+  "prices" : [ ],
+  "pricesMissing" : [ "AAPL", "AMD", "AMZN", "ANET", "APLD", "ASML", "AVGO", "CRWD", "DRAM", "GOOG", "GOOGL", "HOOD", "IMSR", "INFQ", "IONQ", "MARA", "META", "MSFT", "MU", "NET", "NFLX", "NVDA", "OKLO", "ONDS", "ORCL", "PANW", "PATH", "PLTR", "RBRK", "SMCI", "SOFI", "TSLA", "VST", "WDC", "CBRS", "CRCL", "DEFT", "DOCN", "INTC", "LKNCY", "MP", "NVTS", "QBTS", "QUBT", "RELY", "RGTI", "SKHY", "SNDK", "SPCX", "STX", "UBER", "USAR", "VOO" ],
+  "earnings" : [ ],
+  "reportedYesterday" : [ ],
+  "earningsResults" : [ ],
+  "macro" : [ {
+    "date" : "2027-01-01",
+    "event" : "U.S. stock markets closed for New Year's Day"
+  }, {
+    "date" : "2027-01-08",
+    "event" : "Jobs report for December (8:30 a.m. ET)"
+  }, {
+    "date" : "2027-01-13",
+    "event" : "Consumer Price Index for December (8:30 a.m. ET)"
+  } ],
+  "candidates" : [ {
+    "beat" : "engineering",
+    "source" : "Hacker News",
+    "title" : "Debunking the cats vs. snakes response time myth",
+    "url" : "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+    "published" : "2026-12-30T14:28:52Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "engineering",
+    "source" : "Hacker News",
+    "title" : "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+    "url" : "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+    "published" : "2026-12-30T13:37:33Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "engineering",
+    "source" : "Hacker News",
+    "title" : "Show HN: Websites that closed for the holidays for security reasons",
+    "url" : "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+    "published" : "2026-12-30T10:37:45Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "engineering",
+    "source" : "Hacker News",
+    "title" : "A fast, formally verified, and trustworthy Wasm compiler",
+    "url" : "https://arxiv.org/abs/2612.42643",
+    "published" : "2026-12-30T07:55:12Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "engineering",
+    "source" : "Hacker News",
+    "title" : "Beating Neural Nets with Code",
+    "url" : "https://trinkle23897.github.io/beating-neural-nets/",
+    "published" : "2026-12-30T06:35:19Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "engineering",
+    "source" : "Hacker News",
+    "title" : "Beating Super Mario Bros. In Under 1 Minute",
+    "url" : "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+    "published" : "2026-12-30T05:06:33Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "engineering",
+    "source" : "Hacker News",
+    "title" : "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "url" : "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "published" : "2026-12-30T04:39:27Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "engineering",
+    "source" : "Hacker News",
+    "title" : "Happy 17th Birthday to Krebsonsecurity.com",
+    "url" : "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "published" : "2026-12-29T23:33:38Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "engineering",
+    "source" : "Hacker News",
+    "title" : "String operations are evil",
+    "url" : "https://boppreh.com/strings",
+    "published" : "2026-12-29T21:29:12Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "engineering",
+    "source" : "Hacker News",
+    "title" : "Ask HN: Best short but information dense books?",
+    "url" : "https://news.ycombinator.com/item?id=51109767",
+    "published" : "2026-12-29T20:50:58Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "engineering",
+    "source" : "Hacker News",
+    "title" : "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "url" : "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "published" : "2026-12-29T20:17:47Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "engineering",
+    "source" : "Hacker News",
+    "title" : "A 26-year-old glibc bug that gives you root without a password",
+    "url" : "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "published" : "2026-12-29T20:01:30Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "engineering",
+    "source" : "Hacker News",
+    "title" : "We have forgotten that privacy is a means, not a goal [video]",
+    "url" : "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+    "published" : "2026-12-29T19:14:09Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "engineering",
+    "source" : "Hacker News",
+    "title" : "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+    "url" : "https://pentester.ca/blog/troomi",
+    "published" : "2026-12-29T19:11:52Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "engineering",
+    "source" : "Hacker News",
+    "title" : "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "url" : "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "published" : "2026-12-29T17:06:32Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "engineering",
+    "source" : "Hacker News",
+    "title" : "Europe's Electricity, Live",
+    "url" : "https://380kv.eu/",
+    "published" : "2026-12-29T16:56:17Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "engineering",
+    "source" : "InfoQ",
+    "title" : "Agoda Simplifies Complex Filter State Management with RSQL in URLs",
+    "url" : "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published" : "2026-12-30T14:49:00Z",
+    "excerpt" : "Agoda adopted RSQL-based URL state management in its internal Supply CRM to make complex filtered views shareable and bookmarkable. The approach uses a common filter expression that the frontend and backend independently parse, while application-controlled mappings and SQL parameter binding protect dynamic query execution. By Leela Kumili"
+  }, {
+    "beat" : "engineering",
+    "source" : "InfoQ",
+    "title" : "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
+    "url" : "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published" : "2026-12-30T11:00:00Z",
+    "excerpt" : "Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modeling streams as queryable tables backed by Apache Arrow, RocksDB, and zero-copy lakehouse tiering simplifies stateful Flink processing, cuts network costs via server-side pruning, and unifies real-time analytics and AI workloads. By Giannis Polyzos, Anton Borisov"
+  }, {
+    "beat" : "engineering",
+    "source" : "InfoQ",
+    "title" : "Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races",
+    "url" : "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published" : "2026-12-30T09:00:00Z",
+    "excerpt" : "In this article, we will examine how to manage asynchronous state update involving shared network requests and late responses. We will explore why actor isolation and Sendable alone cannot guarantee correct UI state and how ownership and cancellation govern an operation’s lifetime, while commit authority determines whether its result is still valid for the current request and session. By Abhishek Gang Deb"
+  }, {
+    "beat" : "engineering",
+    "source" : "InfoQ",
+    "title" : "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
+    "url" : "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published" : "2026-12-30T07:52:00Z",
+    "excerpt" : "Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js. The project reports much faster cold builds and lower memory use than Parcel 2. It supports native plugins and a QuickJS runtime for JavaScript plugins. Scope hoisting and some features are removed or missing. A December benchmark showed mixed results. By Daniel Curtis"
+  }, {
+    "beat" : "engineering",
+    "source" : "InfoQ",
+    "title" : "QCon AI New York 2026: The Future of the Engineering Org",
+    "url" : "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published" : "2026-12-29T18:06:00Z",
+    "excerpt" : "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers. By Daniel Dominguez"
+  }, {
+    "beat" : "engineering",
+    "source" : "InfoQ",
+    "title" : "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+    "url" : "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published" : "2026-12-29T11:00:00Z",
+    "excerpt" : "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF conversion, link rewriting, and incremental synchronization, followed by SQLite-based chunking and hybrid retrieval. An MCP integration exposes traceable search results to AI clients. By Gabor Koos"
+  }, {
+    "beat" : "engineering",
+    "source" : "InfoQ",
+    "title" : "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+    "url" : "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published" : "2026-12-29T06:03:00Z",
+    "excerpt" : "Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta. It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Selenium. Vendor benchmarks show faster crawls and lower memory use than headless Chrome, but protocol support is incomplete, so teams should test their own workloads. By Daniel Curtis"
+  }, {
+    "beat" : "security",
+    "source" : "The Record",
+    "title" : "Slovakia confirms cyberattack on government systems",
+    "url" : "https://therecord.media/slovakia-cyberattack-government-office",
+    "published" : "2026-12-30T13:15:00Z",
+    "excerpt" : "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack."
+  }, {
+    "beat" : "security",
+    "source" : "The Record",
+    "title" : "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+    "url" : "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+    "published" : "2026-12-30T13:00:00Z",
+    "excerpt" : "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research."
+  }, {
+    "beat" : "security",
+    "source" : "The Record",
+    "title" : "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+    "url" : "https://therecord.media/wyoming-state-government-cyberattacks",
+    "published" : "2026-12-29T21:19:00Z",
+    "excerpt" : "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”"
+  }, {
+    "beat" : "security",
+    "source" : "The Record",
+    "title" : "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+    "url" : "https://therecord.media/playstation-privacy-policy-ai",
+    "published" : "2026-12-29T19:45:00Z",
+    "excerpt" : "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence."
+  }, {
+    "beat" : "security",
+    "source" : "The Record",
+    "title" : "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+    "url" : "https://therecord.media/starlink-hack-vienna-students",
+    "published" : "2026-12-29T16:45:00Z",
+    "excerpt" : "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX."
+  }, {
+    "beat" : "security",
+    "source" : "BleepingComputer",
+    "title" : "Apache Software Foundation discloses breach, resets credentials",
+    "url" : "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "published" : "2026-12-30T13:58:29Z",
+    "excerpt" : "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]"
+  }, {
+    "beat" : "security",
+    "source" : "BleepingComputer",
+    "title" : "Webinar: Why protecting passwords is no longer enough",
+    "url" : "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+    "published" : "2026-12-30T13:10:18Z",
+    "excerpt" : "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]"
+  }, {
+    "beat" : "security",
+    "source" : "BleepingComputer",
+    "title" : "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "url" : "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "published" : "2026-12-30T12:51:52Z",
+    "excerpt" : "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]"
+  }, {
+    "beat" : "security",
+    "source" : "BleepingComputer",
+    "title" : "Coinbase says Christmas Day hack didn't affect customer funds",
+    "url" : "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "published" : "2026-12-30T09:16:32Z",
+    "excerpt" : "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]"
+  }, {
+    "beat" : "security",
+    "source" : "BleepingComputer",
+    "title" : "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+    "url" : "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "published" : "2026-12-30T08:14:11Z",
+    "excerpt" : "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]"
+  }, {
+    "beat" : "security",
+    "source" : "BleepingComputer",
+    "title" : "PaperCut patches seven flaws exploited in zero-day attacks",
+    "url" : "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "published" : "2026-12-29T20:36:45Z",
+    "excerpt" : "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]"
+  }, {
+    "beat" : "security",
+    "source" : "BleepingComputer",
+    "title" : "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "url" : "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "published" : "2026-12-29T19:17:32Z",
+    "excerpt" : "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
+  }, {
+    "beat" : "security",
+    "source" : "BleepingComputer",
+    "title" : "Wyoming declares state of emergency after flood of cyberattacks",
+    "url" : "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "published" : "2026-12-29T16:32:43Z",
+    "excerpt" : "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]"
+  }, {
+    "beat" : "security",
+    "source" : "BleepingComputer",
+    "title" : "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "url" : "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "published" : "2026-12-29T15:00:16Z",
+    "excerpt" : "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]"
+  }, {
+    "beat" : "security",
+    "source" : "BleepingComputer",
+    "title" : "Hidden Claude Code data collector used on less than 10% of users",
+    "url" : "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "published" : "2026-12-29T14:43:10Z",
+    "excerpt" : "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]"
+  }, {
+    "beat" : "security",
+    "source" : "Schneier on Security",
+    "title" : "On the AI Cryptography “Crisis”",
+    "url" : "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+    "published" : "2026-12-29T12:04:28Z",
+    "excerpt" : "I am not very worried about AIs &#8220;breaking&#8221; the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results&#8230;but conventional software security is so much worse. Peter Gutmann wrote a nice essay about this: Let’s go back in time a bit. In 2012 a number of researchers independently discovered that the keys that a great many sites were using for DKIM email protection were extremely weak, going as low as…"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "Simon Willison",
+    "title" : "Quoting Helen Toner",
+    "url" : "https://simonwillison.net/2026/Dec/30/helen-toner/",
+    "published" : "2026-12-30T12:44:22Z",
+    "excerpt" : "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. &mdash; Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "Simon Willison",
+    "title" : "Jarvis",
+    "url" : "https://simonwillison.net/2026/Dec/30/jarvis/",
+    "published" : "2026-12-30T01:28:11Z",
+    "excerpt" : "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "Simon Willison",
+    "title" : "Quoting Amos Wenger",
+    "url" : "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+    "published" : "2026-12-30T01:19:23Z",
+    "excerpt" : "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . &mdash; Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "Simon Willison",
+    "title" : "Datasette video advent calendar retrospective",
+    "url" : "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "published" : "2026-12-29T20:24:35Z",
+    "excerpt" : "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript…"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "Data Center Dynamics",
+    "title" : "From coal and Bitcoins to sandwiches and AI",
+    "url" : "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+    "published" : "2026-12-30T12:00:44Z",
+    "excerpt" : "DCD visits TeraWulf’s Lake Mariner campus in Buffalo, New York"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "Data Center Dynamics",
+    "title" : "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+    "url" : "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+    "published" : "2026-12-30T08:00:49Z",
+    "excerpt" : "Environmental groups voice concern over turbines' portable status"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "Data Center Dynamics",
+    "title" : "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+    "url" : "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+    "published" : "2026-12-29T08:01:00Z",
+    "excerpt" : "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "The Register",
+    "title" : "Airport departure board has lost the GPS plot",
+    "url" : "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595",
+    "published" : "2026-12-30T14:40:59Z",
+    "excerpt" : "A seasonal reminder to all administrators to check their Windows settings or find a lump of coal in their stocking, courtesy of an unexpected pop-up. Today's airbork was spotted by eagle-eyed Register reader DJ Finseltown in Manchester Airport's Terminal 3. A chunk of departures is obscured by Google Chrome asking permission to access some system resources. A click of a mouse is all it would take to dismiss the message, but alas, in the Ryanair base, nobody can find a USB. Indeed, this being a…"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "The Register",
+    "title" : "International Space Station chills out during the holidays",
+    "url" : "https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603",
+    "published" : "2026-12-30T14:36:40Z",
+    "excerpt" : "It took three spacewalks and some quick thinking from engineers, but the International Space Station (ISS) is back up to full cooling capacity after a pump failure knocked one of two coolant loops out of commission. A pair of astronauts, NASA's Anil Menon and the Canadian Space Agency's (CSA's) Joshua Kutryk, kicked off proceedings on December 24, with a spacewalk to remove the faulty pump. The duo managed to loosen bolts on both the failed and spare pump modules, disconnect three of five…"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "The Register",
+    "title" : "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+    "url" : "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+    "published" : "2026-12-30T13:11:00Z",
+    "excerpt" : "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "The Register",
+    "title" : "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
+    "url" : "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+    "published" : "2026-12-30T11:59:00Z",
+    "excerpt" : "Open source database community takes cues from PostgreSQL as it courts developers"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "The Register",
+    "title" : "Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee",
+    "url" : "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
+    "published" : "2026-12-30T10:41:00Z",
+    "excerpt" : "Twenty-seven years after development began, Freenet 1.0 was released on Christmas Day, marking a backward-compatibility milestone after a year of live testing. An alternative to the World Wide Web, Freenet is a peer-to-peer network in which each peer, or user’s computer, serves as a node to ferry traffic to its destination. No web servers required. Freenet version 1.0 has a design far different from what was originally envisioned, even as it remains a decentralized alternative to the web.…"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "The Register",
+    "title" : "Many are queued, few are chosen in the scrap for public supercomputer time",
+    "url" : "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
+    "published" : "2026-12-30T09:26:00Z",
+    "excerpt" : "Public supercomputers have a problem that has little to do with floating-point arithmetic: more people want to use them than there are computing hours to go around. University researchers want to simulate everything from molecules to the universe. Manufacturers need to test designs they cannot easily build. AI startups want access to GPUs they could not otherwise afford. Governments paying for the machines would also like some scientific discoveries and economic returns for their money. The…"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "The Register",
+    "title" : "Google cries thief as attacker steals code from two AI models",
+    "url" : "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+    "published" : "2026-12-29T23:24:30Z",
+    "excerpt" : "Google said in a government filing on Tuesday that an unidentified attacker broke into a cloud testing environment and obtained copies of code from two of its proprietary AI models, Gemini 4 Hydrogen and Carbon. This is a particularly embarrassing gaffe as, like most proprietary software companies, the Chocolate Factory jealously guards the source code for its most important commercial products, even as it makes open source contributions where advantageous to do so. Indeed, the transformer…"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "The Register",
+    "title" : "AI-free Haiku OS seeing lots of AI-related activity",
+    "url" : "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
+    "published" : "2026-12-29T19:58:57Z",
+    "excerpt" : "The Haiku Project, which aims to recreate the magic of BeOS in an open source operating system, explicitly bans LLM-generated contributions, but even so, a bug’s a bug, whatever found it. What’s new, though, is a whole family of forks which are embracing LLM-driven enhancements. Whether you’re pro or anti, there are goodies to try. The Haiku Project’s November activity report mentions lots of small improvements in recent weeks, and says that more is to come in the December report. One that…"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "Latent Space",
+    "title" : "[AINews] AI Engineer Europe: the Major Themes of 2027",
+    "url" : "https://latent.space/p/ainews-gemini-4-breach/",
+    "published" : "2026-12-30T10:40:07Z",
+    "excerpt" : "While AINews usually focuses on making a browsable “first draft of history” on a daily basis, something I get do once per quarter is to round up the most important themes of the most recent few months, including some less “sexy” topics that don’t necessarily get #1 attention on any particular day, but are important nonetheless. With the full 2027 slate announced , the first AIE of 2027 will be our chance to convene on the clearly emerging industry themes: Outcome Engines: after AIE CODE…"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "Latent Space",
+    "title" : "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+    "url" : "https://latent.space/p/dailygram/",
+    "published" : "2026-12-29T21:57:06Z",
+    "excerpt" : "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui..."
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "Latent Space",
+    "title" : "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+    "url" : "https://latent.space/p/ainews-declaude/",
+    "published" : "2026-12-29T06:27:20Z",
+    "excerpt" : "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic."
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "Latent Space",
+    "title" : "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+    "url" : "https://latent.space/p/ai-media-2026/",
+    "published" : "2026-12-28T15:00:00Z",
+    "excerpt" : "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time."
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "Interconnects",
+    "title" : "2026 Interconnects year in review",
+    "url" : "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+    "published" : "2026-12-29T21:40:05Z",
+    "excerpt" : "This was an unexpected transition year for me. I left Ai2 , where I felt we were going from strength to strength in building great Olmo models, to my new path at Trillium Labs . This took much longer than I expected. I’ve learned many lessons on how long it takes, and how much hard work it takes, to get momentum on new impactful things. In this time, from when I knew I was bound to leave Ai2 and start something new (around March of this year), until when we launched Trillium in October was…"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "Embrace the Red",
+    "title" : "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
+    "url" : "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+    "published" : "2026-12-29T06:17:26Z",
+    "excerpt" : "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user visits could run arbitrary T-SQL as the service account. I talked about this in my NahamCon and Prompt2Pwn keynote in November as an example of how I use AI to find issues. But I realized I had never…"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "The Quantum Insider",
+    "title" : "The Quantum Insider’s Seven Predictions for 2027",
+    "url" : "https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/",
+    "published" : "2026-12-30T13:14:38Z",
+    "excerpt" : "Uncertainty is at the very heart of quantum mechanics. The more precisely we know a particle’s position, the less precisely we can know its momentum. And vice versa. It’s a pretty good analogy for trying to predict future trends in the quantum industry. We can see trends — the momentum of the industry — but [&#8230;]"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "The Quantum Insider",
+    "title" : "European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space",
+    "url" : "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/",
+    "published" : "2026-12-30T09:53:55Z",
+    "excerpt" : "Insider Brief The European Commission awarded a €25 million contract to a Thales Alenia Space-led consortium to test quantum key distribution (QKD) technology aboard a microsatellite. The 42-month pilot mission is part of the EU’s IRIS² secure connectivity program and aims to lay the groundwork for future quantum communications networks. The five-company consortium includes partners [&#8230;]"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "The Quantum Insider",
+    "title" : "UC San Diego to Lead $6 Million Statewide Quantum Computing Initiative",
+    "url" : "https://thequantuminsider.com/2026/12/30/uc-san-diego-to-lead-6-million-statewide-quantum-computing-initiative/",
+    "published" : "2026-12-30T09:30:12Z",
+    "excerpt" : "Insider Brief UC San Diego received $6 million to establish the Quantum California Innovation Center as part of California’s $30 million statewide investment in quantum science and technology. Based at UC San Diego’s Qualcomm Institute, the center will expand access to quantum computing systems, software and training while supporting research integrating quantum computing, high-performance computing [&#8230;]"
+  }, {
+    "beat" : "ai-datacenter",
+    "source" : "The Quantum Insider",
+    "title" : "Quantum computer errors are down to five in a million. Will they ever reach zero?",
+    "url" : "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero/",
+    "published" : "2026-12-29T17:44:02Z",
+    "excerpt" : "Insider brief In October, Quantinuum reported about five errors per million on its Helios quantum computer. For the long calculations companies are planning, that’s still far too many. Some errors come from outside the machine: cosmic rays hit one set of test qubits about every ten minutes. Better error correction also changes when quantum computers [&#8230;]"
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "Oil Futures Fall on Reported Build in U.S. Inventories",
+    "url" : "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main",
+    "published" : "2026-12-30T14:47:00Z",
+    "excerpt" : "Oil futures gained ground after an industry report showing a large weekly build in U.S. crude inventories, offsetting concerns about continuing shipping risks in the Middle East."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "Energy Prices a Key Driver of 2027 Foreign Exchange Outlook",
+    "url" : "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
+    "published" : "2026-12-30T14:36:00Z",
+    "excerpt" : "The DXY dollar index rose to a near 22-month high. The direction of energy prices will prove a major driver for currency trends in 2027, Societe Generale said."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "U.S. Natural Gas Futures Steady With February As Front Month",
+    "url" : "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-with-february-as-front-month-b9890fc1?mod=rss_markets_main",
+    "published" : "2026-12-30T14:30:00Z",
+    "excerpt" : "U.S. natural gas futures were steady with the February contract moving to the front of the curve amid weather forecasts calling for a milder-than-usual start to the new year."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "The Wall Street Again Faces Trillions of Dollars in New Issues",
+    "url" : "https://www.wsj.com/finance/investing/the-wall-street-again-faces-trillions-of-dollars-in-new-issues-61a7bce6?mod=rss_markets_main",
+    "published" : "2026-12-30T11:31:00Z",
+    "excerpt" : "Some of the best analysis and insight on investing, the wealth-management business and more."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "Sumitomo Mitsui to Take Control of India’s Yes Bank",
+    "url" : "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main",
+    "published" : "2026-12-30T11:09:00Z",
+    "excerpt" : "Sumitomo Mitsui Banking Corp. plans to take control of Yes Bank through a merger of its Indian branches with the Indian lender and a capital injection of up to $5.7 billion."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "How Bitcoin Lost Its Mojo",
+    "url" : "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5?mod=rss_markets_main",
+    "published" : "2026-12-30T10:30:00Z",
+    "excerpt" : "The biggest and oldest cryptocurrency is about to turn 18. It’s already in midlife crisis."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "Stock Market Today: Dow Edges Lower Ahead of Fed Minutes",
+    "url" : "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+    "published" : "2026-12-30T10:08:56Z",
+    "excerpt" : "Investors await clues on interest-rate trajectory next year"
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+    "url" : "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main",
+    "published" : "2026-12-30T09:31:00Z",
+    "excerpt" : "SK Hynix said it plans to purchase nearly $7 billion of equipment from ASML Holding to support its memory-chip production."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "Bitcoin, Gold Face Liquidity Pinch After Strikes on Cuba",
+    "url" : "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
+    "published" : "2026-12-30T09:10:00Z",
+    "excerpt" : "Gold traded below $3,600 following U.S. military strikes on Cuba and faces a liquidity squeeze, Moon Pursuit Capital said."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "European Stock Indexes Rise at Open",
+    "url" : "https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768?mod=rss_markets_main",
+    "published" : "2026-12-30T08:37:00Z",
+    "excerpt" : "Europe’s stock indexes opened higher. Lower oil prices supported energy-intensive stocks as the continent-wide Stoxx 600 rose 0.3%."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
+    "url" : "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
+    "published" : "2026-12-30T06:09:00Z",
+    "excerpt" : "Asian stocks were mixed in holiday-thinned trade as investors await the Federal Reserve’s latest meeting minutes for hints about its next move."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
+    "url" : "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f?mod=rss_markets_main",
+    "published" : "2026-12-30T03:00:00Z",
+    "excerpt" : "Crude has kept moving through the Strait of Hormuz—and surpluses are projected next year."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "The Cheap Smartphone Is Dead",
+    "url" : "https://www.wsj.com/tech/the-cheap-smartphone-is-dead-9ea46289?mod=rss_Technology",
+    "published" : "2026-12-30T15:06:00Z",
+    "excerpt" : "The high price of memory chips, triggered by the artificial-intelligence boom, has killed the budget smartphone."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "Why Putin, Trump and Zelensky Are All Trying to Win Elon Musk’s Favor",
+    "url" : "https://www.wsj.com/articles/why-putin-trump-and-zelensky-are-all-trying-to-win-elon-musks-favor-7b9995ea?mod=rss_Technology",
+    "published" : "2026-12-30T11:02:00Z",
+    "excerpt" : "Plus, Trump’s strike on Cuba has made it harder to negotiate the deal he wants—and test how much of 2026 you actually remember with our quiz."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "America’s Car Dealers Have Finally Run Into a Negotiator They Can’t Wear Down",
+    "url" : "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?mod=rss_Technology",
+    "published" : "2026-12-30T10:30:00Z",
+    "excerpt" : "Auto dealers find themselves pitted against AI bots that can’t be worn down by the usual tactics."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "How Elon Musk Became a One-Man Superpower in the Ukraine War",
+    "url" : "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?mod=rss_Technology",
+    "published" : "2026-12-30T02:00:00Z",
+    "excerpt" : "The founder of SpaceX, which dominates satellite internet, has faced threats from Russia, defied the Pentagon and left world leaders jockeying for his favor."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "Inside Meta’s Billion-Dollar Push to Gobble Up the World’s Books",
+    "url" : "https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4?mod=rss_Technology",
+    "published" : "2026-12-30T01:00:00Z",
+    "excerpt" : "Recent court filings reveal the company’s extensive pirating activity and pivot to scanning physical books as it sought to keep up with AI competitors."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "Opinion | What Will 2027 Bring? Students Make Their Predictions",
+    "url" : "https://www.wsj.com/opinion/what-will-2027-bring-students-make-their-predictions-0d952b81?mod=rss_Technology",
+    "published" : "2026-12-29T22:53:00Z",
+    "excerpt" : "The AI singularity, peace in the Middle East and other moving targets."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "Democrats Rework Their Congressional Agenda After Attack on Cuba",
+    "url" : "https://www.wsj.com/tech/ai/democrats-rework-their-congressional-agenda-after-attack-on-cuba-fb0e69ef?mod=rss_Technology",
+    "published" : "2026-12-29T22:49:00Z",
+    "excerpt" : "Plus, Google says its Gemini AI model was hacked last week, and Ukraine is turning to robots to keep its soldiers alive."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "Tech, Media & Telecom Roundup: Market Talk",
+    "url" : "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-9d1a3a32?mod=rss_Technology",
+    "published" : "2026-12-29T21:59:00Z",
+    "excerpt" : "Find insight on AI safety risks, Google, Samsung Electronics and more in the latest Market Talks covering technology, media and telecom."
+  }, {
+    "beat" : "markets",
+    "source" : "The Wall Street Journal",
+    "title" : "Democrats Turn Up Heat on AI’s Top Executives",
+    "url" : "https://www.wsj.com/tech/ai/democrats-turn-up-heat-on-ais-top-executives-48853c90?mod=rss_Technology",
+    "published" : "2026-12-29T19:00:00Z",
+    "excerpt" : "Lawmakers want to hear from Musk, Zuckerberg, Altman, others about the risks posed by artificial intelligence."
+  }, {
+    "beat" : "markets",
+    "source" : "MarketWatch",
+    "title" : "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+    "url" : "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "published" : "2026-12-30T14:30:00Z",
+    "excerpt" : "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
+  }, {
+    "beat" : "markets",
+    "source" : "MarketWatch",
+    "title" : "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
+    "url" : "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories",
+    "published" : "2026-12-30T14:00:00Z",
+    "excerpt" : "Juggling retirement planning with saving and paying off debt can be tough — but not impossible."
+  }, {
+    "beat" : "markets",
+    "source" : "MarketWatch",
+    "title" : "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+    "url" : "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+    "published" : "2026-12-30T13:15:00Z",
+    "excerpt" : "“He has given them until March 2027 to move out.”"
+  }, {
+    "beat" : "markets",
+    "source" : "MarketWatch",
+    "title" : "6 stocks that look attractive because they are beaten down by tax-loss selling",
+    "url" : "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+    "published" : "2026-12-30T12:30:00Z",
+    "excerpt" : "January can be a good time for investors to get healthy discounts on quality stocks"
+  }, {
+    "beat" : "markets",
+    "source" : "MarketWatch",
+    "title" : "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+    "url" : "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "published" : "2026-12-30T12:15:00Z",
+    "excerpt" : "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”"
+  }, {
+    "beat" : "markets",
+    "source" : "MarketWatch",
+    "title" : "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+    "url" : "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+    "published" : "2026-12-30T12:01:00Z",
+    "excerpt" : "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv."
+  }, {
+    "beat" : "markets",
+    "source" : "MarketWatch",
+    "title" : "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
+    "url" : "https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories",
+    "published" : "2026-12-30T12:00:00Z",
+    "excerpt" : "In 2027, investors will be looking for Tesla to achieve milestones and not just bank on a nice “narrative.”"
+  }, {
+    "beat" : "markets",
+    "source" : "MarketWatch",
+    "title" : "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
+    "url" : "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+    "published" : "2026-12-30T11:47:00Z",
+    "excerpt" : "Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "Where investors see opportunity in commercial real estate in 2027",
+    "url" : "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html",
+    "published" : "2026-12-30T15:15:09Z",
+    "excerpt" : "CNBC's Property Play surveys where investors see opportunity in commercial real estate in 2027."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "Restaurant bankruptcies hit record high in 2026",
+    "url" : "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+    "published" : "2026-12-30T14:42:56Z",
+    "excerpt" : "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "Our top 10 things to watch in the stock market Wednesday",
+    "url" : "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+    "published" : "2026-12-30T14:17:33Z",
+    "excerpt" : "Futures are indicating a small gain for the S&P 500 at the open after back-to-back down sessions."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "After years of waiting, some rare disease patients got first treatments this year",
+    "url" : "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+    "published" : "2026-12-30T14:07:31Z",
+    "excerpt" : "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "Trump's Cuba strikes raise stakes for Rubio in 2028",
+    "url" : "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+    "published" : "2026-12-30T13:48:53Z",
+    "excerpt" : "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+    "url" : "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+    "published" : "2026-12-30T13:48:35Z",
+    "excerpt" : "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+    "url" : "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+    "published" : "2026-12-30T13:33:31Z",
+    "excerpt" : "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "Bombshell court ruling takes down one of crypto’s hottest trades",
+    "url" : "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+    "published" : "2026-12-30T13:25:09Z",
+    "excerpt" : "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+    "url" : "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+    "published" : "2026-12-30T10:31:09Z",
+    "excerpt" : "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+    "url" : "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+    "published" : "2026-12-30T10:13:40Z",
+    "excerpt" : "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+    "url" : "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+    "published" : "2026-12-30T07:50:23Z",
+    "excerpt" : "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+    "url" : "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+    "published" : "2026-12-30T06:44:35Z",
+    "excerpt" : "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "Anthropic ends Claude data collection test from desktops after privacy backlash",
+    "url" : "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+    "published" : "2026-12-29T22:24:58Z",
+    "excerpt" : "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+    "url" : "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+    "published" : "2026-12-29T21:53:43Z",
+    "excerpt" : "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "Google says attacker stole code of Gemini AI models in cyber breach",
+    "url" : "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    "published" : "2026-12-29T21:08:46Z",
+    "excerpt" : "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+    "url" : "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+    "published" : "2026-12-29T16:16:00Z",
+    "excerpt" : "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+    "url" : "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+    "published" : "2026-12-29T04:42:42Z",
+    "excerpt" : "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing."
+  }, {
+    "beat" : "markets",
+    "source" : "CNBC",
+    "title" : "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+    "url" : "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+    "published" : "2026-12-29T03:44:43Z",
+    "excerpt" : "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027."
+  }, {
+    "beat" : "markets",
+    "source" : "The New York Times",
+    "title" : "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+    "url" : "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+    "published" : "2026-12-30T14:56:48Z",
+    "excerpt" : "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits."
+  }, {
+    "beat" : "markets",
+    "source" : "The New York Times",
+    "title" : "The Fed, A.I. and Other Big Questions for 2027",
+    "url" : "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+    "published" : "2026-12-30T12:16:46Z",
+    "excerpt" : "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching."
+  }, {
+    "beat" : "markets",
+    "source" : "The New York Times",
+    "title" : "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+    "url" : "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+    "published" : "2026-12-30T10:18:27Z",
+    "excerpt" : "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion."
+  }, {
+    "beat" : "markets",
+    "source" : "The New York Times",
+    "title" : "How Megaspeed Became a Conduit for Nvidia Chips to China",
+    "url" : "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+    "published" : "2026-12-30T10:17:27Z",
+    "excerpt" : "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China."
+  }, {
+    "beat" : "markets",
+    "source" : "The New York Times",
+    "title" : "America Is Making Drugs Again. Thank GLP-1s.",
+    "url" : "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+    "published" : "2026-12-30T10:01:33Z",
+    "excerpt" : "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas."
+  }, {
+    "beat" : "markets",
+    "source" : "The New York Times",
+    "title" : "Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026",
+    "url" : "https://www.nytimes.com/2026/12/30/obituaries/celebrity-notable-deaths.html",
+    "published" : "2026-12-30T10:00:23Z",
+    "excerpt" : "A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and whose stories you should know."
+  }, {
+    "beat" : "markets",
+    "source" : "The New York Times",
+    "title" : "How We’ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
+    "url" : "https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html",
+    "published" : "2026-12-30T03:20:30Z",
+    "excerpt" : "The food forecast calls for a year of sharper flavors on the plate and a softer, more human touch at restaurants."
+  }, {
+    "beat" : "markets",
+    "source" : "The New York Times",
+    "title" : "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
+    "url" : "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
+    "published" : "2026-12-30T00:21:26Z",
+    "excerpt" : "The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights."
+  }, {
+    "beat" : "markets",
+    "source" : "The New York Times",
+    "title" : "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+    "url" : "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+    "published" : "2026-12-29T22:24:29Z",
+    "excerpt" : "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all."
+  }, {
+    "beat" : "markets",
+    "source" : "The New York Times",
+    "title" : "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+    "url" : "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+    "published" : "2026-12-29T21:31:26Z",
+    "excerpt" : "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology."
+  }, {
+    "beat" : "markets",
+    "source" : "The New York Times",
+    "title" : "Judge Sets Next Steps in Elizabeth Holmes’s Attempt to Overturn Sentence",
+    "url" : "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html",
+    "published" : "2026-12-29T19:40:21Z",
+    "excerpt" : "In a brief federal court hearing in San Jose, Calif., Ms. Holmes’s lawyers argued that prosecutors withheld key evidence in the Theranos founder’s fraud trial."
+  }, {
+    "beat" : "markets",
+    "source" : "The New York Times",
+    "title" : "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+    "url" : "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+    "published" : "2026-12-29T19:17:00Z",
+    "excerpt" : "It was the first time a major A.I. developer confirmed that its proprietary code had been stolen by an outsider."
+  }, {
+    "beat" : "markets",
+    "source" : "The New York Times",
+    "title" : "Photography: An Obituary",
+    "url" : "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+    "published" : "2026-12-29T16:28:44Z",
+    "excerpt" : "Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly, says Jason Farago: They are fueling the greatest rupture of our visual culture in 200 years."
+  }, {
+    "beat" : "markets",
+    "source" : "Federal Reserve",
+    "title" : "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+    "url" : "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+    "published" : "2026-12-29T19:00:00Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "markets",
+    "source" : "The Block",
+    "title" : "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
+    "url" : "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
+    "published" : "2026-12-30T14:46:11Z",
+    "excerpt" : "A Coinbase executive has released his findings on the Bitcoin creator's early mining activity, inviting independent examination of the data."
+  }, {
+    "beat" : "markets",
+    "source" : "The Block",
+    "title" : "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+    "url" : "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+    "published" : "2026-12-30T09:01:02Z",
+    "excerpt" : "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs."
+  }, {
+    "beat" : "markets",
+    "source" : "The Block",
+    "title" : "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
+    "url" : "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+    "published" : "2026-12-30T01:07:39Z",
+    "excerpt" : "A judge denied Kalshi’s motion to dismiss the state’s complaint, which alleges the platform illegally offered sports betting."
+  }, {
+    "beat" : "markets",
+    "source" : "The Block",
+    "title" : "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+    "url" : "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+    "published" : "2026-12-29T18:54:26Z",
+    "excerpt" : "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency."
+  }, {
+    "beat" : "markets",
+    "source" : "The Block",
+    "title" : "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+    "url" : "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+    "published" : "2026-12-29T16:17:58Z",
+    "excerpt" : "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million."
+  }, {
+    "beat" : "markets",
+    "source" : "The Block",
+    "title" : "Artemis shuts down crypto business following acquisition by Token Terminal",
+    "url" : "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+    "published" : "2026-12-29T09:17:57Z",
+    "excerpt" : "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin."
+  }, {
+    "beat" : "health-tech",
+    "source" : "STAT",
+    "title" : "STAT+: 3 key issues to watch at the FDA in 2027",
+    "url" : "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
+    "published" : "2026-12-30T09:30:00Z",
+    "excerpt" : "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges."
+  }, {
+    "beat" : "health-tech",
+    "source" : "STAT",
+    "title" : "Opinion: STAT readers’ hottest takes on medicine in 2026",
+    "url" : "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
+    "published" : "2026-12-30T09:30:00Z",
+    "excerpt" : "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader."
+  }, {
+    "beat" : "health-tech",
+    "source" : "STAT",
+    "title" : "Opinion: How the U.S. medical school association thinks about AI",
+    "url" : "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
+    "published" : "2026-12-30T09:30:00Z",
+    "excerpt" : "“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders."
+  }, {
+    "beat" : "health-tech",
+    "source" : "STAT",
+    "title" : "8 charts that show just how broken the U.S. health insurance system really is",
+    "url" : "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss",
+    "published" : "2026-12-30T09:30:00Z",
+    "excerpt" : "STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly."
+  }, {
+    "beat" : "health-tech",
+    "source" : "STAT",
+    "title" : "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+    "url" : "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
+    "published" : "2026-12-29T09:30:00Z",
+    "excerpt" : "Access to drug prevention education often depends on where a young person goes to school."
+  }, {
+    "beat" : "health-tech",
+    "source" : "STAT",
+    "title" : "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+    "url" : "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
+    "published" : "2026-12-29T09:30:00Z",
+    "excerpt" : "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why."
+  }, {
+    "beat" : "health-tech",
+    "source" : "STAT",
+    "title" : "3 questions about drug and addiction policy to watch",
+    "url" : "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+    "published" : "2026-12-29T09:30:00Z",
+    "excerpt" : "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply."
+  }, {
+    "beat" : "health-tech",
+    "source" : "STAT",
+    "title" : "Opinion: STAT+: Why I’m so hopeful about the future of dementia",
+    "url" : "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss",
+    "published" : "2026-12-29T05:30:00Z",
+    "excerpt" : "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish."
+  }, {
+    "beat" : "health-tech",
+    "source" : "HIStalk",
+    "title" : "News 12/30/26",
+    "url" : "https://histalk2.com/2026/12/29/news-12-30-26/",
+    "published" : "2026-12-29T19:21:36Z",
+    "excerpt" : "Top News Orlando Health completes census reconciliation and will begin bringing Epic back online Thursday following a December 20 cyberattack that involved the Artex AI-powered hacking tool. A health system update says, &#8220;This system wide ..."
+  }, {
+    "beat" : "seattle",
+    "source" : "GeekWire",
+    "title" : "An author’s yearlong pursuit of a payout after Anthropic’s AI piracy comes to an ambiguous ending",
+    "url" : "https://www.geekwire.com/2026/anthropic-ai-piracy-payout/",
+    "published" : "2026-12-30T14:00:00Z",
+    "excerpt" : "For space and science journalist Alan Boyle, GeekWire contributor and author of \"The Case for Pluto,\" receiving a $1,100 check in the Anthropic copyright case leads to bigger questions about AI's future impact on authors and publishers. Read More"
+  }, {
+    "beat" : "seattle",
+    "source" : "GeekWire",
+    "title" : "The year in Amazon: New highs, record layoffs and a $220 billion spending spree",
+    "url" : "https://www.geekwire.com/2026/the-year-in-amazon-new-highs-record-layoffs-and-a-220-billion-spending-spree/",
+    "published" : "2026-12-29T18:46:06Z",
+    "excerpt" : "Amazon passed Walmart in 2026 to become the largest U.S. company by revenue and raised its capital spending plan to $220 billion, borrowing heavily to pay for AI. It also closed its Fresh and Go stores, lost 40 satellites in a rocket failure and bet big on OpenAI and Anthropic. Read More"
+  }, {
+    "beat" : "seattle",
+    "source" : "GeekWire",
+    "title" : "The year seemingly every climate story became a data center story",
+    "url" : "https://www.geekwire.com/2026/the-year-seemingly-every-climate-story-became-a-data-center-story/",
+    "published" : "2026-12-29T16:02:00Z",
+    "excerpt" : "Pick almost any climate story from 2026 and there's a good chance AI's power demands are part of it. The facilities are helping pay for next-gen nuclear and batteries and spurring new areas of innovation. But they're also pushing up Amazon's and Microsoft's emissions and drawing protests, and now lawmakers want a say. Read More"
+  }, {
+    "beat" : "seattle",
+    "source" : "GeekWire",
+    "title" : "Do you know your news? Take GeekWire’s quiz on the standout stories and strangest moments of 2026",
+    "url" : "https://www.geekwire.com/2026/geekwire-year-end-news-quiz/",
+    "published" : "2026-12-29T15:36:10Z",
+    "excerpt" : "GeekWire's Year-End News Quiz has 20 multiple-choice questions on the news of 2026, from Microsoft and Amazon to the Seahawks and Mark Zuckerberg's superyacht. Catch up on the stories you missed, then see if your friends can beat your score. Read More"
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+    "url" : "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+    "published" : "2026-12-30T15:10:50Z",
+    "excerpt" : "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity."
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
+    "url" : "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html",
+    "published" : "2026-12-30T14:34:40Z",
+    "excerpt" : "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film."
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "Award-Winning Australian Writer Denies Using A.I.",
+    "url" : "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html",
+    "published" : "2026-12-30T13:42:03Z",
+    "excerpt" : "Kailum Graves, who has won several literary awards this year, is under scrutiny for possible A.I. use in his writing. “I wrote my stories myself,” he said."
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+    "url" : "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+    "published" : "2026-12-30T13:33:52Z",
+    "excerpt" : "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”"
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+    "url" : "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+    "published" : "2026-12-30T13:05:19Z",
+    "excerpt" : "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack but offered Cuba little beyond words."
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
+    "url" : "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
+    "published" : "2026-12-30T12:55:52Z",
+    "excerpt" : "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?"
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
+    "url" : "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+    "published" : "2026-12-30T12:31:35Z",
+    "excerpt" : "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe."
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "2026 Was a Year of Gold-Fueled Chaos",
+    "url" : "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
+    "published" : "2026-12-30T12:28:56Z",
+    "excerpt" : "Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences."
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "Behind Trump’s Western Hemisphere Power Play",
+    "url" : "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+    "published" : "2026-12-30T11:25:56Z",
+    "excerpt" : "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere."
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
+    "url" : "https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html",
+    "published" : "2026-12-30T10:00:07Z",
+    "excerpt" : "In Sydney, an outbreak of tainted vape “juice,” sold as THC liquid, showed how easily the modern drug supply can be manipulated."
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
+    "url" : "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
+    "published" : "2026-12-30T14:46:48Z",
+    "excerpt" : "A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced."
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate",
+    "url" : "https://www.nytimes.com/2026/12/30/us/politics/work-requirements-medicaid.html",
+    "published" : "2026-12-30T14:20:44Z",
+    "excerpt" : "A wave of states will begin enforcing new work rules on Friday. Hospitals and nonprofits are scrambling to help recipients stay on the rolls."
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
+    "url" : "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+    "published" : "2026-12-30T13:54:41Z",
+    "excerpt" : "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”"
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "After Senate Win, Adam Hamilton Prepares for Swearing-In and Says He Aims to Unite Americans",
+    "url" : "https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html",
+    "published" : "2026-12-30T10:01:53Z",
+    "excerpt" : "The Kansas Democrat and megachurch pastor elected to represent his conservative state is among the fresh faces bringing a new perspective to Capitol Hill."
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "A $263 Million E.R. Bill Was a Typo. Medical Arbitrators Approved It Anyway.",
+    "url" : "https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html",
+    "published" : "2026-12-30T10:01:21Z",
+    "excerpt" : "In the government’s system for settling medical billing disputes, doctors have been awarded huge sums by mistake, like $96 million when they meant to ask for $9,600."
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
+    "url" : "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
+    "published" : "2026-12-30T02:25:01Z",
+    "excerpt" : "Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further military action if there was no progress."
+  }, {
+    "beat" : "world",
+    "source" : "The New York Times",
+    "title" : "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+    "url" : "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+    "published" : "2026-12-30T01:13:03Z",
+    "excerpt" : "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks."
+  }, {
+    "beat" : "world",
+    "source" : "The Wall Street Journal",
+    "title" : "U.A.E. Says Co-Pilot in FlyDubai Attack Made Video Praising Al Qaeda",
+    "url" : "https://www.wsj.com/world/middle-east/u-a-e-says-co-pilot-in-flydubai-attack-made-video-praising-al-qaeda-9cab3df1?mod=rss_worldnews",
+    "published" : "2026-12-30T13:31:00Z",
+    "excerpt" : "Prosecutors describe the airman as having claimed responsibility for the attack in footage filmed before the attempted hijack."
+  }, {
+    "beat" : "world",
+    "source" : "The Wall Street Journal",
+    "title" : "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
+    "url" : "https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews",
+    "published" : "2026-12-30T10:56:00Z",
+    "excerpt" : "The decision follows years of tension between Washington and Ankara over Turkey’s possession of the S-400."
+  }, {
+    "beat" : "world",
+    "source" : "The Wall Street Journal",
+    "title" : "New Bank Lending to Eurozone Businesses Jumped in November",
+    "url" : "https://www.wsj.com/economy/global/new-bank-lending-to-eurozone-businesses-jumped-in-november-575ad6d8?mod=rss_worldnews",
+    "published" : "2026-12-30T10:06:00Z",
+    "excerpt" : "Lending jumped in November despite rising borrowing costs as the European Central Bank has lifted its key interest rate to contain a pickup in inflation."
+  }, {
+    "beat" : "world",
+    "source" : "The Wall Street Journal",
+    "title" : "Kim Rebukes U.S. for Strike on Cuba but Praises Trump",
+    "url" : "https://www.wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews",
+    "published" : "2026-12-30T08:46:00Z",
+    "excerpt" : "The North Korean leader left the door open to a meeting with President Trump but set the bar high."
+  }, {
+    "beat" : "world",
+    "source" : "The Wall Street Journal",
+    "title" : "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
+    "url" : "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews",
+    "published" : "2026-12-30T03:00:00Z",
+    "excerpt" : "The secretive conglomerate that bankrolls Cuba’s armed forces is facing a cash squeeze."
+  }, {
+    "beat" : "world",
+    "source" : "The Wall Street Journal",
+    "title" : "How Elon Musk Became a One-Man Superpower in the Ukraine War",
+    "url" : "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?mod=rss_worldnews",
+    "published" : "2026-12-30T02:00:00Z",
+    "excerpt" : "The founder of SpaceX, which dominates satellite internet, has faced threats from Russia, defied the Pentagon and left world leaders jockeying for his favor."
+  }, {
+    "beat" : "world",
+    "source" : "The Wall Street Journal",
+    "title" : "Trump’s Strike on Cuba Has Made It Harder to Negotiate the Deal He Wants",
+    "url" : "https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015?mod=rss_worldnews",
+    "published" : "2026-12-30T02:00:00Z",
+    "excerpt" : "The U.S. attack is the latest and most significant challenge to unlocking a deal with the island’s communist leadership."
+  }, {
+    "beat" : "world",
+    "source" : "The Wall Street Journal",
+    "title" : "Opinion | What Will 2027 Bring? Students Make Their Predictions",
+    "url" : "https://www.wsj.com/opinion/what-will-2027-bring-students-make-their-predictions-0d952b81?mod=rss_worldnews",
+    "published" : "2026-12-29T22:53:00Z",
+    "excerpt" : "The AI singularity, peace in the Middle East and other moving targets."
+  }, {
+    "beat" : "world",
+    "source" : "The Wall Street Journal",
+    "title" : "Democrats Rework Their Congressional Agenda After Attack on Cuba",
+    "url" : "https://www.wsj.com/tech/ai/democrats-rework-their-congressional-agenda-after-attack-on-cuba-fb0e69ef?mod=rss_worldnews",
+    "published" : "2026-12-29T22:49:00Z",
+    "excerpt" : "Plus, Google says its Gemini AI model was hacked last week, and Ukraine is turning to robots to keep its soldiers alive."
+  }, {
+    "beat" : "world",
+    "source" : "BBC News",
+    "title" : "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+    "url" : "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+    "published" : "2026-12-30T15:10:12Z",
+    "excerpt" : "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
+  }, {
+    "beat" : "world",
+    "source" : "BBC News",
+    "title" : "Bishop says more than 30 Christians beheaded in Mozambique",
+    "url" : "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+    "published" : "2026-12-30T15:01:36Z",
+    "excerpt" : "The latest attacks have drawn condemnation from countries around the world."
+  }, {
+    "beat" : "world",
+    "source" : "BBC News",
+    "title" : "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+    "url" : "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+    "published" : "2026-12-30T13:14:06Z",
+    "excerpt" : "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
+  }, {
+    "beat" : "world",
+    "source" : "BBC News",
+    "title" : "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+    "url" : "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+    "published" : "2026-12-30T13:03:45Z",
+    "excerpt" : "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
+  }, {
+    "beat" : "world",
+    "source" : "BBC News",
+    "title" : "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+    "url" : "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+    "published" : "2026-12-30T13:02:34Z",
+    "excerpt" : "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital."
+  }, {
+    "beat" : "world",
+    "source" : "BBC News",
+    "title" : "New Dune film to be released in China despite cancellation of premiere",
+    "url" : "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+    "published" : "2026-12-30T12:51:21Z",
+    "excerpt" : "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama."
+  }, {
+    "beat" : "world",
+    "source" : "BBC News",
+    "title" : "Six dead during US East Coast storm as West Coast braces for own disruption",
+    "url" : "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+    "published" : "2026-12-30T12:01:59Z",
+    "excerpt" : "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather."
+  }, {
+    "beat" : "world",
+    "source" : "BBC News",
+    "title" : "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+    "url" : "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+    "published" : "2026-12-30T11:56:25Z",
+    "excerpt" : "There have been several deadly crowd-related incidents in Nigeria during the festive season."
+  }, {
+    "beat" : "world",
+    "source" : "BBC News",
+    "title" : "Corsican crime figure shot dead in French Riviera",
+    "url" : "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+    "published" : "2026-12-30T11:50:23Z",
+    "excerpt" : "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes."
+  }, {
+    "beat" : "world",
+    "source" : "BBC News",
+    "title" : "What reasons are US leaders giving for Cuba strikes?",
+    "url" : "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "published" : "2026-12-30T11:43:44Z",
+    "excerpt" : "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
+  }, {
+    "beat" : "world",
+    "source" : "NPR",
+    "title" : "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+    "url" : "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+    "published" : "2026-12-30T12:46:19Z",
+    "excerpt" : "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C."
+  }, {
+    "beat" : "world",
+    "source" : "NPR",
+    "title" : "Trump promises a 'free Cuba' at meeting of Latin American allies",
+    "url" : "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+    "published" : "2026-12-30T12:19:32Z",
+    "excerpt" : "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba."
+  }, {
+    "beat" : "world",
+    "source" : "NPR",
+    "title" : "In 2026, filmmaking turned to the artifice of storytelling",
+    "url" : "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+    "published" : "2026-12-30T12:00:00Z",
+    "excerpt" : "As reality and fiction blended with the proliferation of AI, storytellers went meta: Reality TV stars broke the fourth wall. Nathan Fielder went behind the scenes. Digger tricked us all."
+  }, {
+    "beat" : "world",
+    "source" : "NPR",
+    "title" : "Five moments that defined the U.S.-Cuba relationship",
+    "url" : "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+    "published" : "2026-12-30T10:45:00Z",
+    "excerpt" : "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says"
+  }, {
+    "beat" : "world",
+    "source" : "NPR",
+    "title" : "How the social safety net has shrunk under Trump",
+    "url" : "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+    "published" : "2026-12-30T10:00:00Z",
+    "excerpt" : "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that."
+  }, {
+    "beat" : "world",
+    "source" : "NPR",
+    "title" : "Smoke shops seem to be popping up everywhere, as cities try to fight back",
+    "url" : "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
+    "published" : "2026-12-30T10:00:00Z",
+    "excerpt" : "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use."
+  }, {
+    "beat" : "world",
+    "source" : "NPR",
+    "title" : "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+    "url" : "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+    "published" : "2026-12-30T10:00:00Z",
+    "excerpt" : "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer."
+  }, {
+    "beat" : "world",
+    "source" : "NPR",
+    "title" : "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
+    "url" : "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+    "published" : "2026-12-30T10:00:00Z",
+    "excerpt" : "The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats."
+  }, {
+    "beat" : "world",
+    "source" : "The Washington Post",
+    "title" : "Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion",
+    "url" : "https://www.washingtonpost.com/world/2026/12/30/kim-jong-un-says-us-actions-cuba-justify-north-koreas-military-expansion/",
+    "published" : "2026-12-30T15:00:00Z",
+    "excerpt" : "The North Korean leader spoke warmly of his personal relationship with President Donald Trump but sharply criticized U.S. policy toward his country."
+  }, {
+    "beat" : "world",
+    "source" : "The Washington Post",
+    "title" : "How CNN’s Havana bureau chief is covering the U.S. attack on Cuba",
+    "url" : "https://www.washingtonpost.com/national-security/2026/12/30/what-its-like-be-an-american-journalist-cuba-covering-attack/",
+    "published" : "2026-12-30T11:00:00Z",
+    "excerpt" : "At a time when all eyes are on Cuba, CNN's Patrick Oppmann is one of a few American reporters on the ground."
+  }, {
+    "beat" : "world",
+    "source" : "The Washington Post",
+    "title" : "How Trump seized Maduro and remade Venezuela into a vassal state",
+    "url" : "https://www.washingtonpost.com/world/2026/12/30/how-trump-seized-maduro-remade-venezuela-into-vassal-state/",
+    "published" : "2026-12-30T10:00:00Z",
+    "excerpt" : "Nearly a year after the United States took control, the country remains adrift and unstable, with remnants of the old regime intact and a return to democracy on hold."
+  }, {
+    "beat" : "world",
+    "source" : "The Washington Post",
+    "title" : "Cubans shaken by U.S. strikes fear getting caught up in a wider war",
+    "url" : "https://www.washingtonpost.com/world/2026/12/29/cubans-wait-uncertainty-their-leaders-stick-an-old-playbook/",
+    "published" : "2026-12-30T01:48:11Z",
+    "excerpt" : "Havana residents say they are worried about escalation and government crackdowns as their president vows to resist concessions to Trump."
+  }, {
+    "beat" : "world",
+    "source" : "The Washington Post",
+    "title" : "Netanyahu won’t vacate state-owned apartment after losing Israeli election",
+    "url" : "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/",
+    "published" : "2026-12-29T23:29:41Z",
+    "excerpt" : "The former Israeli prime minister says he can’t leave until security measures at his private home are in place."
+  }, {
+    "beat" : "world",
+    "source" : "The Washington Post",
+    "title" : "Cleanup underway at Havana port after U.S. strikes, satellite imagery shows",
+    "url" : "https://www.washingtonpost.com/world/2026/12/29/cleanup-underway-havana-port-after-us-strikes-satellite-imagery-shows/",
+    "published" : "2026-12-29T21:58:34Z",
+    "excerpt" : "The imagery shows heavy machinery clearing rubble from a building destroyed in Monday's strikes."
+  }, {
+    "beat" : "world",
+    "source" : "The Washington Post",
+    "title" : "At least 8 buildings damaged after U.S. strikes at Havana Port, images show",
+    "url" : "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/",
+    "published" : "2026-12-29T20:37:42Z",
+    "excerpt" : "President Trump said the strikes destroyed Cuba’s offensive drone and missile program. What was inside the damaged buildings remains unclear."
+  }, {
+    "beat" : "world",
+    "source" : "The Washington Post",
+    "title" : "Photographer recounts the extreme poverty he witnessed in Cuba",
+    "url" : "https://www.washingtonpost.com/world/2026/12/29/photographer-recounts-extreme-poverty-he-witnessed-cuba/",
+    "published" : "2026-12-29T19:00:00Z",
+    "excerpt" : "Lorenzo Tugnoli said the Cubans he met were angry about the U.S. ecomomic blockade but none wanted to attack the U.S."
+  }, {
+    "beat" : "world",
+    "source" : "Semafor",
+    "title" : "China moves to reduce its chip reliance on the US",
+    "url" : "https://www.semafor.com/article/12/30/2026/china-moves-to-reduce-its-chip-reliance-on-the-us",
+    "published" : "2026-12-30T11:09:04Z",
+    "excerpt" : "AI firm DeepSeek said this month it trained a new model in part with Huawei chips for the first time."
+  }, {
+    "beat" : "world",
+    "source" : "Semafor",
+    "title" : "Opposition to Washington's Cuba strikes grows",
+    "url" : "https://www.semafor.com/article/12/30/2026/opposition-to-washingtons-cuba-strikes-grows",
+    "published" : "2026-12-30T11:05:47Z",
+    "excerpt" : "Washington’s attack has been broadly rejected domestically, with almost two thirds of Americans opposing the strikes."
+  }, {
+    "beat" : "world",
+    "source" : "Semafor",
+    "title" : "Trump hails ‘extremely good’ Cuba talks",
+    "url" : "https://www.semafor.com/article/12/30/2026/trump-hails-extremely-good-cuba-talks",
+    "published" : "2026-12-30T11:03:42Z",
+    "excerpt" : "US President Donald Trump said Washington was holding “extremely good” talks with Cuba after carrying out military strikes against the Caribbean country, though analysts voiced skepticism that Havana would make any major concessions. US officials did not give details on who they were negotiating with in Cuba, or on what issues , but experts said the military action would likely drive the island’s leaders to dig in. “Instead, the strike … might have complicated the very negotiations Trump said…"
+  }, {
+    "beat" : "world",
+    "source" : "Semafor",
+    "title" : "Airlines look to beef up members' lounges as competition heats up",
+    "url" : "https://www.semafor.com/article/12/29/2026/airlines-opt-to-build-bigger-members-lounges-as-competition-heats-up",
+    "published" : "2026-12-29T22:29:55Z",
+    "excerpt" : "The airport lounge wars are facing a new challenge: maintaining an air of exclusivity while adding even more customers."
+  }, {
+    "beat" : "world",
+    "source" : "Semafor",
+    "title" : "Chinese regulators mandate buttons in cars",
+    "url" : "https://www.semafor.com/article/12/29/2026/chinese-regulators-mandate-buttons-in-cars",
+    "published" : "2026-12-29T22:28:34Z",
+    "excerpt" : "China will require physical buttons on car dashboards, a move that is likely to have global impact."
+  }, {
+    "beat" : "world",
+    "source" : "Semafor",
+    "title" : "Google says some Gemini code stolen",
+    "url" : "https://www.semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen",
+    "published" : "2026-12-29T22:26:24Z",
+    "excerpt" : "Google said Tuesday that hackers stole code from two of its Gemini AI models, marking an extraordinary instance of a leading technology firm suffering a significant cyber breach."
+  }, {
+    "beat" : "india",
+    "source" : "The Hindu",
+    "title" : "Nandyal sees 25% drop in reported cases in 2026",
+    "url" : "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-sees-25-drop-in-reported-cases-in-2026/article71872920.ece",
+    "published" : "2026-12-30T15:11:29Z",
+    "excerpt" : "Addressing the media, SP says district, however, reported a 2.3% increase in road accidents"
+  }, {
+    "beat" : "india",
+    "source" : "The Hindu",
+    "title" : "Centre likely to release ₹4,000 crore drought relief to Karnataka in two days, says H.D. Kumaraswamy",
+    "url" : "https://www.thehindu.com/news/national/karnataka/centre-likely-to-release-4000-crore-drought-relief-to-karnataka-in-two-days-says-hd-kumaraswamy/article71873126.ece",
+    "published" : "2026-12-30T15:06:34Z",
+    "excerpt" : "Union Minister accuses State government of politicising the issue; questions utilisation of rural employment funds"
+  }, {
+    "beat" : "india",
+    "source" : "The Hindu",
+    "title" : "Keralam CM defends attending wedding of son of lawyer accused of hate-mongering",
+    "url" : "https://www.thehindu.com/news/national/kerala/keralam-cm-defends-attending-wedding-of-son-of-lawyer-accused-of-hate-mongering/article71873198.ece",
+    "published" : "2026-12-30T15:05:16Z",
+    "excerpt" : "Satheesan says he had a close relationship with the family for decades and does not believe political differences should come into consideration for social engagements such as weddings"
+  }, {
+    "beat" : "india",
+    "source" : "The Hindu",
+    "title" : "One dead after violent altercation over petty dispute at Mysuru Race Club",
+    "url" : "https://www.thehindu.com/news/national/karnataka/one-dies-in-a-quarrel-over-petty-issue-in-mysuru-race-club/article71872000.ece",
+    "published" : "2026-12-30T15:03:47Z",
+    "excerpt" : "What began as an exchange of words between two groups over a petty issue soon escalated into a physical altercation"
+  }, {
+    "beat" : "india",
+    "source" : "The Hindu",
+    "title" : "In talks with Sri Lanka, India stressed fishermen issue be handled in humanitarian manner: MEA",
+    "url" : "https://www.thehindu.com/news/national/in-talks-with-sri-lanka-india-stressed-fishermen-issue-be-handled-in-humanitarian-manner-mea/article71873414.ece",
+    "published" : "2026-12-30T15:03:47Z",
+    "excerpt" : "The government of India attaches “highest priority” to the safety, security and welfare of Indian fishermen, the MEA has told the Committee on External Affairs"
+  }, {
+    "beat" : "india",
+    "source" : "The Hindu",
+    "title" : "Over 800 policemen for security during New Year celebrations in Kalaburagi",
+    "url" : "https://www.thehindu.com/news/national/karnataka/over-800-policemen-for-security-during-new-year-celebrations-in-kalaburagi/article71873207.ece",
+    "published" : "2026-12-30T15:03:38Z",
+    "excerpt" : "Seven check-posts set up to curb drunk driving, while special vigil will be kept at hotels and tourist spots"
+  }, {
+    "beat" : "india",
+    "source" : "The Hindu",
+    "title" : "Sambar deer found feeding on ‘biomedical waste’ in the Nilgiris",
+    "url" : "https://www.thehindu.com/news/cities/Coimbatore/sambar-deer-found-feeding-on-biomedical-waste-in-the-nilgiris/article71873145.ece",
+    "published" : "2026-12-30T15:02:59Z",
+    "excerpt" : ""
+  }, {
+    "beat" : "india",
+    "source" : "The Hindu",
+    "title" : "NMC to stop registering doctors’ additional qualifications from January 1",
+    "url" : "https://www.thehindu.com/news/national/nmc-to-stop-registering-doctors-additional-qualifications-from-january-1/article71873017.ece",
+    "published" : "2026-12-30T14:58:51Z",
+    "excerpt" : "State Medical Councils to exclusively handle such registrations from January 1, ahead of the launch of a new unified digital portal"
+  }, {
+    "beat" : "india",
+    "source" : "The Hindu",
+    "title" : "AI boom running increasingly on debt; RBI report calls out emerging financial stability risks",
+    "url" : "https://www.thehindu.com/business/ai-boom-running-increasingly-on-debt-rbi-report-calls-out-emerging-financial-stability-risks/article71873015.ece",
+    "published" : "2026-12-30T13:32:14Z",
+    "excerpt" : "The RBI’s Financial Stability Report says tech companies are funding AI infrastructure through borrowing, off-balance-sheet structures and circular deals, and warns of spillovers across credit and equity markets"
+  }, {
+    "beat" : "india",
+    "source" : "The Hindu",
+    "title" : "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’",
+    "url" : "https://www.thehindu.com/business/Industry/gccs-drive-one-third-of-tech-jobs-as-indias-workforce-grows-43/article71872644.ece",
+    "published" : "2026-12-30T13:27:54Z",
+    "excerpt" : "Although IT Services sector accounted for 56.0% of the workforce and added 120,000 professionals in CY2026, the hiring volumes were 14.3% lower against FY2025. Also start-up jobs declined by 25,000 in the year."
+  }, {
+    "beat" : "india",
+    "source" : "The Hindu",
+    "title" : "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
+    "url" : "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece",
+    "published" : "2026-12-30T13:20:26Z",
+    "excerpt" : "This is unlike the investment commitments made by Canada, the EFTA nations, and New Zealand in their respective trade deals with India, under which India can suspend tariff concessions if the commitments are not met"
+  }, {
+    "beat" : "india",
+    "source" : "The Hindu",
+    "title" : "Markets reverse early gains, fall 0.8% ahead of U.S. Fed minutes",
+    "url" : "https://www.thehindu.com/business/markets-fall-for-second-day-amid-bank-stock-sell-off-us-fed-rate-hike-fears-sensex-down-635-points/article71872502.ece",
+    "published" : "2026-12-30T12:39:07Z",
+    "excerpt" : "Persistent rupee weakness, elevated US Treasury yields and subdued global risk appetite continued to weigh on investor sentiment."
+  }, {
+    "beat" : "india",
+    "source" : "The Hindu",
+    "title" : "Centre sets up panel to review National Mineral Policy",
+    "url" : "https://www.thehindu.com/business/Economy/centre-sets-up-panel-to-review-national-mineral-policy/article71872364.ece",
+    "published" : "2026-12-30T11:23:23Z",
+    "excerpt" : "The revised framework sought to enhance transparency, strengthen regulation and enforcement, promote balanced social and economic development, and encourage sustainable mining practices."
+  }, {
+    "beat" : "india",
+    "source" : "The Hindu",
+    "title" : "Rupee falls 5 paise to close at 93.68 against U.S. dollar",
+    "url" : "https://www.thehindu.com/business/Industry/rupee-falls-5-paise-to-close-at-9368-against-us-dollar/article71872495.ece",
+    "published" : "2026-12-30T11:22:36Z",
+    "excerpt" : "At the interbank foreign exchange, the rupee opened at 93.63 and traded in the range of 93.58 to 93.78 during the intra-day session. It eventually settled at 93.68 (provisional), down 5 paise from its previous close"
+  }, {
+    "beat" : "india",
+    "source" : "Mint",
+    "title" : "Pavan Kapoor takes over as foreign secretary as India navigates geopolitical and trade challenges",
+    "url" : "https://www.livemint.com/news/pavan-kapoor-takes-over-as-foreign-secretary-as-india-navigates-geopolitical-and-trade-challenges-11798635540600.html",
+    "published" : "2026-12-30T14:57:35Z",
+    "excerpt" : "A 1990-batch Indian Foreign Service officer, Kapoor brings experience in Russia, Israel and the United Arab Emirates, as well as a stint in the national security establishment, to the country's top diplomatic post."
+  }, {
+    "beat" : "india",
+    "source" : "Mint",
+    "title" : "Two senior IFS officers get key MEA appointments: Who are Shambhu S Kumaran and Godavarthi Venkata Srinivas?",
+    "url" : "https://www.livemint.com/news/india/two-senior-ifs-officers-get-key-mea-appointments-who-are-shambhu-s-kumaran-and-godavarthi-venkata-srinivas-11798638773730.html",
+    "published" : "2026-12-30T14:27:59Z",
+    "excerpt" : "The appointments bring two experienced career diplomats into important positions at the MEA, which handles India's diplomatic relations, international economic engagement and bilateral partnerships."
+  }, {
+    "beat" : "india",
+    "source" : "Mint",
+    "title" : "Govt weighs extension of key tax refund schemes by up to nine months",
+    "url" : "https://www.livemint.com/news/govt-weighs-extension-of-key-tax-refund-schemes-by-up-to-nine-months-11798630297675.html",
+    "published" : "2026-12-30T14:04:24Z",
+    "excerpt" : "The latest plan comes as exporters, grappling with the West Asia war, seek uninterrupted and adequate refunds of levies and taxes paid on inputs used in exported products"
+  }, {
+    "beat" : "india",
+    "source" : "Mint",
+    "title" : "Centre approves ₹10,339 crore in drought relief for Maharashtra, Karnataka",
+    "url" : "https://www.livemint.com/news/india/centre-approves-10-339-crore-in-drought-relief-for-maharashtra-karnataka-11798631950765.html",
+    "published" : "2026-12-30T13:27:48Z",
+    "excerpt" : "The additional NDRF assistance aims to help Maharashtra and Karnataka tackle extensive crop losses and rural distress after deficient monsoon rainfall, as six states report drought conditions and rabi sowing remains below last year's levels."
+  }, {
+    "beat" : "india",
+    "source" : "Mint",
+    "title" : "Ahead of budget 2028, Prime Minister Modi to meet leading economists next week",
+    "url" : "https://www.livemint.com/news/ahead-of-budget-2028-prime-minister-modi-to-meet-leading-economists-next-week-11798619998073.html",
+    "published" : "2026-12-30T13:17:33Z",
+    "excerpt" : "The high-level meeting will likely focus on sustaining growth momentum amid global turmoil, leveraging free trade agreements (FTAs), and boosting investment, productivity, employment, and skilling."
+  }, {
+    "beat" : "india",
+    "source" : "Mint",
+    "title" : "Who is Sunil Kumar Singh? 1991-batch IRS officer appointed as CBDT chairman, succeeds Ravi Agrawal",
+    "url" : "https://www.livemint.com/news/india/who-is-sunil-kumar-singh-1991-batch-irs-officer-appointed-as-cbdt-chairman-succeeds-ravi-agrawal-11798633017321.html",
+    "published" : "2026-12-30T13:12:30Z",
+    "excerpt" : "The Centre appointed 1991-batch IRS officer Sunil Kumar Singh as CBDT chairman. He will succeed Ravi Agrawal and take charge on or after January 1, 2027, leading India’s direct tax administration."
+  }, {
+    "beat" : "india",
+    "source" : "Finshots",
+    "title" : "The best business stories of 2026",
+    "url" : "https://finshots.in/archive/the-best-business-stories-of-2026/",
+    "published" : "2026-12-30T01:30:36Z",
+    "excerpt" : "Hey folks, We&#x2019;re on a year-end break this week. But, as promised, we&#x2019;re going to bring you some of our best stories from the year. Today&#x2019;s edition is going to be a collection of our best business stories. The economics of stolen KitKats &#x2014; A story about how cargo theft affects the economy, with the stolen KitKat shipment as the backdrop. 3 retail lessons from the father of Japan&#x2019;s convenience store industry &#x2014; An explainer on why 7-Eleven Japan is so…"
+  }, {
+    "beat" : "india",
+    "source" : "Inc42",
+    "title" : "Will India’s 2026 Startup M&A Revival Carry Into 2027?",
+    "url" : "https://inc42.com/buzz/will-indias-2026-startup-ma-revival-carry-into-2027/",
+    "published" : "2026-12-30T13:30:43Z",
+    "excerpt" : "After two years of subdued activity, mergers and acquisitions (M&#38;As) in the Indian startup ecosystem picked up pace in 2026,&#8230;"
+  }, {
+    "beat" : "india",
+    "source" : "Inc42",
+    "title" : "Bank Of India Reports ₹5.2 Cr Cyber Fraud Involving 67 Customers",
+    "url" : "https://inc42.com/buzz/bank-of-india-reports-%e2%82%b95-2-cr-cyber-fraud-involving-67-customers/",
+    "published" : "2026-12-30T12:03:24Z",
+    "excerpt" : "Bank of India (BoI) has lodged a police complaint alleging that cybercriminals siphoned off over ₹5.2 Cr through 175 unauthorised&#8230;"
+  }, {
+    "beat" : "india",
+    "source" : "Inc42",
+    "title" : "A Look At Who Owns IPO-Bound FarEye And Who Sits On Its Board",
+    "url" : "https://inc42.com/buzz/a-look-at-who-owns-ipo-bound-fareye-and-who-sits-on-its-board/",
+    "published" : "2026-12-30T11:08:52Z",
+    "excerpt" : "Logistics SaaS platform FarEye joined the fray of new-age tech companies making a beeline to the bourses earlier this week&#8230;"
+  }, {
+    "beat" : "india",
+    "source" : "Inc42",
+    "title" : "Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026",
+    "url" : "https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026/",
+    "published" : "2026-12-30T10:54:46Z",
+    "excerpt" : "Indian startup funding reached a four-year high of $11.1 Bn in 2026, rising 8% from $10.2 Bn in 2025, according&#8230;"
+  }, {
+    "beat" : "india",
+    "source" : "Inc42",
+    "title" : "[Update] Jio Financial Services Confirms Cyberattack",
+    "url" : "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
+    "published" : "2026-12-30T10:40:07Z",
+    "excerpt" : "Update: 30 December 2026 16:05 IST Jio Financial Services has confirmed a cyberattack at its wholly owned subsidiary Jio Payments&#8230;"
+  }, {
+    "beat" : "india",
+    "source" : "Inc42",
+    "title" : "Cyberattacks On Banks, NFBCs Surge 112% YoY In 2026",
+    "url" : "https://inc42.com/buzz/cyberattacks-on-banks-nfbcs-surge-112-yoy-in-2026/",
+    "published" : "2026-12-30T09:42:07Z",
+    "excerpt" : "India’s banking and financial services sector reported a sharp rise in cyberattacks in 2026, with cybersecurity incidents involving RBI-regulated entities&#8230;"
+  }, {
+    "beat" : "career",
+    "source" : "The Pragmatic Engineer",
+    "title" : "The Pragmatic Engineer in 2026",
+    "url" : "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+    "published" : "2026-12-23T13:02:41Z",
+    "excerpt" : "This year’s most popular articles and podcast episodes &#8211; plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech"
+  }, {
+    "beat" : "career",
+    "source" : "The Pragmatic Engineer",
+    "title" : "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+    "url" : "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+    "published" : "2026-12-22T15:35:03Z",
+    "excerpt" : "Building software factories, organizational change from the inside, & reflections from veteran software engineers &#8211; plus links to 36 more essays by hands-on software professionals"
+  }, {
+    "beat" : "career",
+    "source" : "The Pragmatic Engineer",
+    "title" : "The Pulse: Why did Outlook Email go down for 24 hours?",
+    "url" : "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+    "published" : "2026-12-17T18:23:06Z",
+    "excerpt" : "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more"
+  }, {
+    "beat" : "career",
+    "source" : "The Pragmatic Engineer",
+    "title" : "Building AI agents with Angie Jones",
+    "url" : "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+    "published" : "2026-12-16T17:06:32Z",
+    "excerpt" : "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own."
+  }, {
+    "beat" : "career",
+    "source" : "Irrational Exuberance",
+    "title" : "2026 in review.",
+    "url" : "https://lethain.com/2026-in-review/",
+    "published" : "2026-12-20T15:00:00Z",
+    "excerpt" : "This has been the most chaotic year professionally in recent memory for me, and I&rsquo;ve learned more this year than I have in some three- or four- year stretches earlier in my career. It&rsquo;s also been a good family year. These are my notes. Previously: 2025 , 2024 , 2023 , 2022 , 2021 , 2020 , 2019 , 2018 , 2017 Goals This is my tenth year of writing publicly about my goals. A decade in, I have some thoughts on the process, but first let&rsquo;s check in on my decade goals I last revised…"
+  }, {
+    "beat" : "career",
+    "source" : "Irrational Exuberance",
+    "title" : "Has evaluating engineering performance changed in 2026?",
+    "url" : "https://lethain.com/eval-eng-perf-2026/",
+    "published" : "2026-12-20T13:00:00Z",
+    "excerpt" : "Part of my recent talk at Linear Orbit , about everything that hasn&rsquo;t changed in the past few years, focuses on the many times I&rsquo;ve had to relearn practices and tools over the course of my career. An attendee earlier in their career sent me a follow-up question that flips the premise a bit: I&rsquo;m particularly interested in how early-career engineers can develop independent technical judgment when AI is increasingly capable of handling the work through which that judgment was…"
+  }, {
+    "beat" : "career",
+    "source" : "Irrational Exuberance",
+    "title" : "Everything that hasn't changed",
+    "url" : "https://lethain.com/everything-that-hasnt-changed/",
+    "published" : "2026-12-12T13:00:00Z",
+    "excerpt" : "Each time I log into Twitter X, I am bombarded by the idea that the world has changed. When I post on LinkedIn, the majority of replies give me strong LLM vibes, but honestly it&rsquo;s unclear that the conversation quality has shifted much. I&rsquo;m also, personally, having more fun working in software than I&rsquo;ve had for many years, so I agree with the sensation that everything has changed. However, when we step away from the memes and the mania, it&rsquo;s true that the tools have…"
+  }, {
+    "beat" : "career",
+    "source" : "Irrational Exuberance",
+    "title" : "Approaching security as risks accelerate.",
+    "url" : "https://lethain.com/security-strategy/",
+    "published" : "2026-12-06T13:00:00Z",
+    "excerpt" : "As is often the case recently, it&rsquo;s been an interesting week on security with the NSA&rsquo;s advisory , rampant speculation on Twitter, and the excellent writeup from Filippo Valsorda . Behind this specific issue, though, is an even more important theme: the rate of security findings is going to continue accelerating over the next several years, and every engineering organization has to figure out a strategy for navigating that. With the hope that it will be useful, this is my high-level…"
+  }, {
+    "beat" : "career",
+    "source" : "Martin Fowler",
+    "title" : "Fragments: December 21",
+    "url" : "https://martinfowler.com/fragments/2026-12-21.html",
+    "published" : "2026-12-21T20:38:00Z",
+    "excerpt" : "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting analogy. In the 60’s and 70’s Formula 1 cars had powerful engines, but the safety measures didn’t keep up. So during that period a couple of drivers a year were killed, until the sport got safety under control. We seem to…"
+  }, {
+    "beat" : "career",
+    "source" : "Martin Fowler",
+    "title" : "Owning the story and outsourcing visuals to AI",
+    "url" : "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+    "published" : "2026-12-17T14:36:00Z",
+    "excerpt" : "AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against &#x2014; the same way a voiceover or piece-to-camera constrains AI-generated motion graphics. One-shotting the whole process without that discipline produces generic, wordy slides and plausible-sounding slop. Sumeet Gayathri Moghe urges us to own the narrative, and let AI handle the visuals. more…"
+  }, {
+    "beat" : "career",
+    "source" : "Martin Fowler",
+    "title" : "Fragments: December 15",
+    "url" : "https://martinfowler.com/fragments/2026-12-15.html",
+    "published" : "2026-12-15T14:29:00Z",
+    "excerpt" : "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic engineering . India is a major center of enterprise software development, so their perspective is important. As usual, I could only attend a few of the open-space sessions, but here are some of my notes on what we discussed. The session was held…"
+  }, {
+    "beat" : "career",
+    "source" : "Martin Fowler",
+    "title" : "Fragments: December 5",
+    "url" : "https://martinfowler.com/fragments/2026-12-05.html",
+    "published" : "2026-12-06T01:10:00Z",
+    "excerpt" : "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell Huang’s reinstatement marks the merging of the Trump administration’s lawlessness with Silicon Valley’s detestation for accountability, in a moment where there is…"
+  }, {
+    "beat" : "career",
+    "source" : "LeadDev",
+    "title" : "AI makes engineers look more senior than they are",
+    "url" : "https://leaddev.com/ai/ai-makes-engineers-look-more-senior-than-they-are?utm_source=leaddev&utm_medium=RSS",
+    "published" : "2026-12-23T08:06:06Z",
+    "excerpt" : "Assessing engineering seniority in the age of AI. The post AI makes engineers look more senior than they are appeared first on LeadDev ."
+  }, {
+    "beat" : "career",
+    "source" : "LeadDev",
+    "title" : "Stop squeezing AI into your old job",
+    "url" : "https://leaddev.com/leadership/stop-squeezing-ai-into-your-old-job?utm_source=leaddev&utm_medium=RSS",
+    "published" : "2026-12-22T08:22:32Z",
+    "excerpt" : "Engineering keeps calling the dog a cat. The post Stop squeezing AI into your old job appeared first on LeadDev ."
+  }, {
+    "beat" : "career",
+    "source" : "LeadDev",
+    "title" : "Banks are shipping AI code faster than they can test it",
+    "url" : "https://leaddev.com/ai/banks-are-shipping-ai-code-faster-than-they-can-test-it?utm_source=leaddev&utm_medium=RSS",
+    "published" : "2026-12-21T11:01:00Z",
+    "excerpt" : "Banks can’t test AI code fast enough. The post Banks are shipping AI code faster than they can test it appeared first on LeadDev ."
+  }, {
+    "beat" : "career",
+    "source" : "LeadDev",
+    "title" : "AI speed is burning out engineering teams",
+    "url" : "https://leaddev.com/leadership/ai-speed-is-burning-out-engineering-teams?utm_source=leaddev&utm_medium=RSS",
+    "published" : "2026-12-21T08:00:00Z",
+    "excerpt" : "Faster teams get more work, not more rest. The post AI speed is burning out engineering teams appeared first on LeadDev ."
+  }, {
+    "beat" : "career",
+    "source" : "LeadDev",
+    "title" : "AI code review misses 75% of hidden vulnerabilities",
+    "url" : "https://leaddev.com/technical-direction/ai-code-review-misses-75-of-hidden-vulnerabilities?utm_source=leaddev&utm_medium=RSS",
+    "published" : "2026-12-17T07:57:55Z",
+    "excerpt" : "Fast, cheap, and easily fooled. The post AI code review misses 75% of hidden vulnerabilities appeared first on LeadDev ."
+  }, {
+    "beat" : "career",
+    "source" : "LeadDev",
+    "title" : "Junior engineers are shipping without learning",
+    "url" : "https://leaddev.com/software-quality/junior-engineers-are-shipping-without-learning?utm_source=leaddev&utm_medium=RSS",
+    "published" : "2026-12-16T08:21:39Z",
+    "excerpt" : "How do junior engineers learn when agents write the code? The post Junior engineers are shipping without learning appeared first on LeadDev ."
+  }, {
+    "beat" : "career",
+    "source" : "InfoQ Architecture",
+    "title" : "Agoda Simplifies Complex Filter State Management with RSQL in URLs",
+    "url" : "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+    "published" : "2026-12-30T14:49:00Z",
+    "excerpt" : "Agoda adopted RSQL-based URL state management in its internal Supply CRM to make complex filtered views shareable and bookmarkable. The approach uses a common filter expression that the frontend and backend independently parse, while application-controlled mappings and SQL parameter binding protect dynamic query execution. By Leela Kumili"
+  }, {
+    "beat" : "career",
+    "source" : "InfoQ Architecture",
+    "title" : "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
+    "url" : "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+    "published" : "2026-12-30T11:00:00Z",
+    "excerpt" : "Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modeling streams as queryable tables backed by Apache Arrow, RocksDB, and zero-copy lakehouse tiering simplifies stateful Flink processing, cuts network costs via server-side pruning, and unifies real-time analytics and AI workloads. By Giannis Polyzos, Anton Borisov"
+  }, {
+    "beat" : "career",
+    "source" : "InfoQ Architecture",
+    "title" : "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+    "url" : "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+    "published" : "2026-12-28T19:00:00Z",
+    "excerpt" : "This week's Java roundup for December 21st, 2026, features news highlighting: TomEE JakartaEE API 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and Eclipse Jersey 5.0; Quakus support for Bazel; and introducing jHive, a neural network and LLM project. By Michael Redlich"
+  }, {
+    "beat" : "career",
+    "source" : "InfoQ Architecture",
+    "title" : "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
+    "url" : "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+    "published" : "2026-12-28T14:08:00Z",
+    "excerpt" : "Grab redesigned its Merchant Data Service to contain cache failures using admission control, workload isolation, circuit breakers, traffic controls, and client-side caching to protect critical reads and limit cascading failures. By Leela Kumili"
+  }, {
+    "beat" : "live-well",
+    "source" : "The New York Times",
+    "title" : "Our Favorite Fitness Tips of 2026",
+    "url" : "https://www.nytimes.com/2026/12/30/well/move/fitness-advice-2026.html",
+    "published" : "2026-12-30T10:00:23Z",
+    "excerpt" : "No matter what kind of exerciser you are, this advice can help you stay moving."
+  }, {
+    "beat" : "live-well",
+    "source" : "The New York Times",
+    "title" : "When Naming an Emergency Contact Causes a Crisis of Its Own",
+    "url" : "https://www.nytimes.com/2026/12/29/well/when-naming-an-emergency-contact-causes-a-crisis-of-its-own.html",
+    "published" : "2026-12-29T23:49:38Z",
+    "excerpt" : "In an anxious and lonely world, more and more people are struggling to answer the question that seems to appear on almost every form."
+  }, {
+    "beat" : "live-well",
+    "source" : "The New York Times",
+    "title" : "How Mental Health Changes in Old Age",
+    "url" : "https://www.nytimes.com/2026/12/23/well/mind/mental-health-aging-signs-treatments.html",
+    "published" : "2026-12-29T19:05:08Z",
+    "excerpt" : "The later decades can take an emotional toll. Here’s what to know and look out for."
+  }, {
+    "beat" : "live-well",
+    "source" : "The New York Times",
+    "title" : "My Stomach’s Upset. What Can I Take?",
+    "url" : "https://www.nytimes.com/2026/12/29/well/stomach-upset-holidays-meds-diarrhea-bloating.html",
+    "published" : "2026-12-29T10:01:02Z",
+    "excerpt" : "Holiday overindulging can lead to gastrointestinal discomfort. A variety of over-the-counter medications can help relieve the distress."
+  }, {
+    "beat" : "live-well",
+    "source" : "The New York Times",
+    "title" : "The Best Longevity Advice of 2026",
+    "url" : "https://www.nytimes.com/2026/12/29/well/best-longevity-advice-2026.html",
+    "published" : "2026-12-29T10:00:24Z",
+    "excerpt" : "These nine tips are backed by research and surprisingly simple."
+  }, {
+    "beat" : "live-well",
+    "source" : "The New York Times",
+    "title" : "Tree on Fire and ‘Live the Questions’",
+    "url" : "https://www.nytimes.com/2026/12/23/briefing/the-good-list-tree-on-fire.html",
+    "published" : "2026-12-28T13:55:31Z",
+    "excerpt" : "Plus, ring-ting-ting-a-ling too."
+  }, {
+    "beat" : "live-well",
+    "source" : "The New York Times",
+    "title" : "10 Nutrition Tips for 2027",
+    "url" : "https://www.nytimes.com/2026/12/28/well/eat/healthy-eating-tips-2027.html",
+    "published" : "2026-12-28T10:00:07Z",
+    "excerpt" : "Here’s what we learned about sugar, fermented foods, supplements, food poisoning and more in 2026."
+  }, {
+    "beat" : "live-well",
+    "source" : "The New York Times",
+    "title" : "How to Make Connections During the Holidays and Beyond",
+    "url" : "https://www.nytimes.com/2026/12/25/well/connect-with-people.html",
+    "published" : "2026-12-26T17:38:08Z",
+    "excerpt" : "These tips can help you bond with friends, neighbors and even people you pass on the street."
+  }, {
+    "beat" : "live-well",
+    "source" : "Peter Attia",
+    "title" : "Magnesium: risks of deficiency, how to correct it, supplement options, potential cognitive and sleep benefits, and more (AMA #54 rebroadcast)",
+    "url" : "https://peterattiamd.com/magnesium/",
+    "published" : "2026-12-21T05:15:00Z",
+    "excerpt" : "“ The more deficient you are in magnesium, the more you will be helped by supplementing magnesium .” —Peter Attia The post Magnesium: risks of deficiency, how to correct it, supplement options, potential cognitive and sleep benefits, and more (AMA #54 rebroadcast) appeared first on Peter Attia MD ."
+  }, {
+    "beat" : "live-well",
+    "source" : "Peter Attia",
+    "title" : "An “opportunity” to prevent ovarian cancer",
+    "url" : "https://peterattiamd.com/an-opportunity-to-prevent-ovarian-cancer/",
+    "published" : "2026-12-19T12:00:00Z",
+    "excerpt" : "Opportunistic salpingectomy could significantly reduce risk for a deadly cancer The post An “opportunity” to prevent ovarian cancer appeared first on Peter Attia MD ."
+  }, {
+    "beat" : "live-well",
+    "source" : "Peter Attia",
+    "title" : "Is stroke becoming more common in younger adults?",
+    "url" : "https://peterattiamd.com/strokes-in-young-people/",
+    "published" : "2026-12-16T05:00:00Z",
+    "excerpt" : "What the data show and how to lower risk The post Is stroke becoming more common in younger adults? appeared first on Peter Attia MD ."
+  }, {
+    "beat" : "live-well",
+    "source" : "Peter Attia",
+    "title" : "#419 – AMA #92: Peter evaluates shilajit, retatrutide, vagus nerve stimulation, vibration plates, and colostrum—proven, promising, fuzzy, noise, or nonsense?",
+    "url" : "https://peterattiamd.com/ama92/",
+    "published" : "2026-12-14T05:15:00Z",
+    "excerpt" : "“When you don't have an objective way to measure something, it's it's really tough to to point to what it means to get better.”‒ Peter Attia The post #419 – AMA #92: Peter evaluates shilajit, retatrutide, vagus nerve stimulation, vibration plates, and colostrum—proven, promising, fuzzy, noise, or nonsense? appeared first on Peter Attia MD ."
+  }, {
+    "beat" : "live-well",
+    "source" : "Cal Newport",
+    "title" : "Thinking is Wondrously Human",
+    "url" : "https://calnewport.com/thinking-is-wondrously-human/",
+    "published" : "2026-12-28T11:00:00Z",
+    "excerpt" : "I recently received a heartening message from a podcast listener named Steve. “I realized a few years ago that I knew very little about Shakespeare, ... Read more The post Thinking is Wondrously Human appeared first on Cal Newport ."
+  }, {
+    "beat" : "live-well",
+    "source" : "Cal Newport",
+    "title" : "The Internet is Dying. Maybe That’s Okay?",
+    "url" : "https://calnewport.com/the-internet-is-dying-maybe-thats-okay/",
+    "published" : "2026-12-14T11:00:00Z",
+    "excerpt" : "Last week, a YouTuber named Mrwhosetheboss posted a video titled ​“Why the Internet is Dying.”​ Within a day, it attracted over six million views. This ... Read more The post The Internet is Dying. Maybe That’s Okay? appeared first on Cal Newport ."
+  }, {
+    "beat" : "live-well",
+    "source" : "NutritionFacts.org",
+    "title" : "Is Burning Incense Worse Than Smoking?",
+    "url" : "https://nutritionfacts.org/blog/is-burning-incense-worse-than-smoking/",
+    "published" : "2026-12-29T13:00:11Z",
+    "excerpt" : "Burning incense has been found to generate about four times the particulate matter as burning cigarettes. Frankincense and myrrh date back to thousands of years [&#8230;]"
+  }, {
+    "beat" : "live-well",
+    "source" : "NutritionFacts.org",
+    "title" : "Foods That Cause Halitosis (Bad Breath)",
+    "url" : "https://nutritionfacts.org/blog/foods-that-cause-halitosis-bad-breath/",
+    "published" : "2026-12-24T13:00:22Z",
+    "excerpt" : "Most bad breath is due to the decay of sulfur-containing proteins.  It’s been estimated that 90 million Americans or about 30% of the U.S. population [&#8230;]"
+  }, {
+    "beat" : "live-well",
+    "source" : "NutritionFacts.org",
+    "title" : "Can You Eat Your Way to Fresher Breath?",
+    "url" : "https://nutritionfacts.org/blog/can-you-eat-your-way-to-fresher-breath/",
+    "published" : "2026-12-22T13:00:17Z",
+    "excerpt" : "A high-fiber meal is put to the test to reduce bad breath. The word halitosis is derived from the Latin and Greek terms for “abnormal” [&#8230;]"
+  }, {
+    "beat" : "live-well",
+    "source" : "NutritionFacts.org",
+    "title" : "How Fenugreek May Help Prevent and Treat Diabetes",
+    "url" : "https://nutritionfacts.org/blog/how-fenugreek-may-help-prevent-and-treat-diabetes/",
+    "published" : "2026-12-17T13:00:00Z",
+    "excerpt" : "The spice fenugreek contains 4-hydroxyisoleucine, a peculiar amino acid that may explain its benefits for controlling blood sugar. The spice fenugreek is considered to be [&#8230;]"
+  }, {
+    "beat" : "live-well",
+    "source" : "NutritionFacts.org",
+    "title" : "The Wait Is Over: How Not to Hurt Out Now!",
+    "url" : "https://nutritionfacts.org/blog/the-wait-is-over-how-not-to-hurt-out-now/",
+    "published" : "2026-12-15T13:00:31Z",
+    "excerpt" : "The wait is over! It’s official: How Not to Hurt is out today! My new book brings the latest evidence-based research to light, revealing how [&#8230;]"
+  }, {
+    "beat" : "live-well",
+    "source" : "NutritionFacts.org",
+    "title" : "Listen Up: The Evidence on Preventing and Treating Hearing Loss",
+    "url" : "https://nutritionfacts.org/blog/listen-up-the-evidence-on-preventing-and-treating-hearing-loss/",
+    "published" : "2026-12-10T13:00:30Z",
+    "excerpt" : "Is hearing loss inevitable? In the United States, for instance, age-related hearing loss affects about a quarter of those in their 60s, more than half [&#8230;]"
+  }, {
+    "beat" : "live-well",
+    "source" : "The Conversation",
+    "title" : "I’m a weight loss doctor, and here are 5 myths I wish my patients would ignore – and 1 thing I always recommend",
+    "url" : "https://theconversation.com/im-a-weight-loss-doctor-and-here-are-5-myths-i-wish-my-patients-would-ignore-and-1-thing-i-always-recommend-298449",
+    "published" : "2026-12-30T14:16:02Z",
+    "excerpt" : "You don’t have to give up your favorite foods – but you do have to develop your own ways of eating mindfully."
+  }, {
+    "beat" : "live-well",
+    "source" : "The Conversation",
+    "title" : "Is it possible to slow or reverse aging? When it comes to your heart, the answer is yes",
+    "url" : "https://theconversation.com/is-it-possible-to-slow-or-reverse-aging-when-it-comes-to-your-heart-the-answer-is-yes-296117",
+    "published" : "2026-12-28T15:14:18Z",
+    "excerpt" : "There is no magic pill for longevity. But there are many ways you can increase not only how long you live but how many years you have in good health."
+  }, {
+    "beat" : "live-well",
+    "source" : "The Conversation",
+    "title" : "No food is good or bad, but putting morality on the dinner table can be harmful for everyone’s health",
+    "url" : "https://theconversation.com/no-food-is-good-or-bad-but-putting-morality-on-the-dinner-table-can-be-harmful-for-everyones-health-297162",
+    "published" : "2026-12-21T14:11:18Z",
+    "excerpt" : "What you eat and the size of your body are often treated as measures of your moral worth. But labeling certain foods or body sizes as bad can be harmful to everyone."
+  }, {
+    "beat" : "live-well",
+    "source" : "The Conversation",
+    "title" : "When a loved one has misophonia, holiday gatherings around the table can leave the whole family feeling on edge",
+    "url" : "https://theconversation.com/when-a-loved-one-has-misophonia-holiday-gatherings-around-the-table-can-leave-the-whole-family-feeling-on-edge-298132",
+    "published" : "2026-12-18T13:32:57Z",
+    "excerpt" : "Holiday celebrations are often built around food, which can be challenging if a family member has misophonia. skynesher/E+ via Getty Images Sharing a meal is one of the most universal ways that people forge and deepen connections. Weekday dinners can promote household bonding, and festive gatherings with friends and family over delicious food can be a highlight of the holiday season. But for people with misophonia , the prospect of eating with others can provoke stress, dread and conflict.…"
+  }, {
+    "beat" : "live-well",
+    "source" : "The Conversation",
+    "title" : "Experiences of racism are linked to depression and suicidal thoughts among Colorado teens",
+    "url" : "https://theconversation.com/experiences-of-racism-are-linked-to-depression-and-suicidal-thoughts-among-colorado-teens-298085",
+    "published" : "2026-12-18T13:31:45Z",
+    "excerpt" : "Students of color are far more likely to report experiences of racism than their white counterparts."
+  }, {
+    "beat" : "live-well",
+    "source" : "The Conversation",
+    "title" : "New heart disease guidelines change how doctors calculate risk – and how you can lower it",
+    "url" : "https://theconversation.com/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it-299315",
+    "published" : "2026-12-17T23:27:42Z",
+    "excerpt" : "Preventing the buildup of plaque in arteries – the major cause of heart attack and stroke – is key Rasi Bhadramani/iStock via Getty Images Plus Although 80% of cardiovascular disease is preventable , heart disease remains the leading cause of death in the United States. On Dec. 10, 2026, the American Heart Association and American College of Cardiology released new guidelines for preventing cardiovascular disease , updating their recommendations for the first time since 2019. The guidelines…"
+  }, {
+    "beat" : "live-well",
+    "source" : "Farnam Street",
+    "title" : "Year In Review: The Knowledge Project",
+    "url" : "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
+    "published" : "2026-12-17T10:55:00Z",
+    "excerpt" : "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of speed like Elon (Jon McNeill, Former President of Tesla) Grow and maintain &#8230; The post Year In Review: The Knowledge Project appeared first on Farnam Street ."
+  }, {
+    "beat" : "live-well",
+    "source" : "Farnam Street",
+    "title" : "Ron Johnson: Building the Apple Store with Steve Jobs",
+    "url" : "https://fs.blog/knowledge-project-podcast/ron-johnson/",
+    "published" : "2026-12-03T10:55:00Z",
+    "excerpt" : "Ron Johnson created the Apple Store with Steve Jobs. When they first met, Apple’s entire product lineup—four products— fit on a small table. Ron came from Target, where every single store carried 100,000 items. &#8220;Is this &#8230; it?&#8221; he asked Jobs. Yet every Tuesday, Ron and Steve met in a warehouse near Cupertino to design &#8230; The post Ron Johnson: Building the Apple Store with Steve Jobs appeared first on Farnam Street ."
+  } ],
+  "sourcesReached" : 59,
+  "sourcesFailed" : [ {
+    "source" : "Import AI",
+    "reason" : "HTTP 403"
+  }, {
+    "source" : "The Seattle Times",
+    "reason" : "HTTP 202"
+  }, {
+    "source" : "The Indian Express",
+    "reason" : "HTTP 403"
+  }, {
+    "source" : "Zen Habits",
+    "reason" : "HTTP 404"
+  } ],
+  "recentHeadlines" : [ {
+    "date" : "2026-12-27",
+    "headline" : "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "url" : "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "url" : "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+    "url" : "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+    "url" : "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Israel kills Hezbollah military chief in major attack in Lebanon",
+    "url" : "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+    "url" : "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
+    "url" : "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Big Tech’s Worst Nightmare Is a Lawyer From New Mexico",
+    "url" : "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?mod=rss_Technology"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Endings and Beginnings",
+    "url" : "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+    "url" : "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "url" : "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "url" : "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+    "url" : "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
+    "url" : "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+    "url" : "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+    "url" : "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "The Pulse: Why did Outlook Email go down for 24 hours?",
+    "url" : "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Microsoft’s buyouts, Zuck’s superyacht, Seattle’s ‘third act,’ and more of the year’s top stories",
+    "url" : "https://www.geekwire.com/2026/microsofts-buyouts-zucks-superyacht-seattles-third-act-and-more-of-the-years-top-stories/"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Apparent Russian missile was flying toward arms depot in Finland, military says",
+    "url" : "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Serbia votes in presidential election in the wake of deadly factory blasts",
+    "url" : "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+    "url" : "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+    "url" : "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "url" : "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "See How China’s Navy Is Advancing in the Pacific",
+    "url" : "https://www.wsj.com/world/asia/see-how-chinas-navy-is-advancing-in-the-pacific-30807f7d?mod=rss_worldnews"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
+    "url" : "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%",
+    "url" : "https://www.thehindu.com/business/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71860084.ece"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Chips are rolling out; now India has to build an industry",
+    "url" : "https://www.thehindu.com/business/Industry/chips-are-rolling-out-now-india-has-to-build-an-industry/article71855963.ece"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "Srinagar sees heaviest single-day snowfall in over a decade; all flights cancelled, highway shut, 7 dead",
+    "url" : "https://www.livemint.com/news/india/srinagar-sees-heaviest-single-day-snowfall-in-over-a-decade-all-flights-cancelled-highway-shut-7-dead-11798365236304.html"
+  }, {
+    "date" : "2026-12-27",
+    "headline" : "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+    "url" : "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+    "url" : "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "url" : "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+    "url" : "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Stocks Slip, Dollar Strengthens After U.S. Strikes Cuba",
+    "url" : "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "url" : "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Oil Futures Edge Up as U.S. Strike on Cuba Adds Some Risk",
+    "url" : "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Gold, Silver Prices Fall in Post-Holiday Trading",
+    "url" : "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+    "url" : "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+    "url" : "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+    "url" : "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Big Deals Dominated 2026. Can 2027 Repeat That Success?",
+    "url" : "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+    "url" : "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Gas turbines as prime power: what changes when the on-site plant is the utility",
+    "url" : "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Soaring AI costs fuel a new market for stolen computing power",
+    "url" : "https://www.seattletimes.com/business/soaring-ai-costs-fuel-a-new-market-for-stolen-computing-power/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_business"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "US-Gulf ties face key test over chips",
+    "url" : "https://www.semafor.com/article/12/28/2026/us-gulf-ties-face-key-test-over-chips"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+    "url" : "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+    "url" : "https://therecord.media/france-cyberattack-ransomware-anubis"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+    "url" : "https://therecord.media/krakow-poland-cyberattack-outages"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Academic publishing giant Springer Nature hit by cyberattack",
+    "url" : "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Vodafone data breach exposes banking details of some UK customers",
+    "url" : "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Microsoft to disable Exchange Online basic auth by default in January",
+    "url" : "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "AI firm Mistral hit by cyberattack, underscoring hacking threats",
+    "url" : "https://www.semafor.com/article/12/28/2026/ai-firm-mistral-hit-by-cyberattack-underscoring-hacking-threats"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+    "url" : "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
+    "url" : "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
+    "url" : "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Publishing Git repos with a static site generator",
+    "url" : "https://simonwillison.net/2026/Dec/27/git-repos-static/"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+    "url" : "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Morning Headlines 12/28/26",
+    "url" : "https://histalk2.com/2026/12/27/morning-headlines-12-28-26/"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "STAT+: 3 major trends to watch in telehealth",
+    "url" : "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "What the dot-com frenzy looked like up close, and what it says about AI",
+    "url" : "https://www.geekwire.com/2026/what-the-dot-com-frenzy-looked-like-up-close-and-what-it-says-about-ai/"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Inside Elon Musk’s relationship with Jensen Huang",
+    "url" : "https://www.seattletimes.com/business/inside-elon-musks-relationship-with-jensen-huang/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_business"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+    "url" : "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+    "url" : "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Secret Report Found Air Force Was Unprepared for Iran War",
+    "url" : "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+    "url" : "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "L&T, NVIDIA join hands to build gigawatt-scale AI factory in India",
+    "url" : "https://www.thehindu.com/business/Industry/lt-nvidia-join-hands-to-build-gigawatt-scale-ai-factory-in-india/article71865398.ece"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Cyber incidents puts India's banking defences to the test",
+    "url" : "https://www.livemint.com/news/cyber-incidents-puts-indias-banking-defences-to-the-test-11798461211954.html"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Harness AI, brace for quantum threats: RBI sets tech agenda for banks",
+    "url" : "https://www.livemint.com/news/harness-ai-brace-for-quantum-threats-rbi-sets-tech-agenda-for-banks-11798464021845.html"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Rupee slumps 50 paise to close at 93.51 against U.S. dollar",
+    "url" : "https://www.thehindu.com/business/markets/rupee-slumps-50-paise-to-close-at-9351-against-us-dollar/article71864810.ece"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Junior engineers are shipping without learning",
+    "url" : "https://leaddev.com/software-quality/junior-engineers-are-shipping-without-learning?utm_source=leaddev&utm_medium=RSS"
+  }, {
+    "date" : "2026-12-28",
+    "headline" : "Banks are shipping AI code faster than they can test it",
+    "url" : "https://leaddev.com/ai/banks-are-shipping-ai-code-faster-than-they-can-test-it?utm_source=leaddev&utm_medium=RSS"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "url" : "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Citrix discloses breach, urges customers to rotate credentials",
+    "url" : "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Red Hat takes Ansible Galaxy offline following security breach",
+    "url" : "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Anthropic ends Claude data collection test from desktops after privacy backlash",
+    "url" : "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+    "url" : "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
+    "url" : "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "How Megaspeed Became a Conduit for Nvidia Chips to China",
+    "url" : "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Crude Futures Steady in Light Holiday Trading",
+    "url" : "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "The Wall Street Capital Bonanza Is About to Get More Intense",
+    "url" : "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "The Misguided Government Rule Creating AI Blind Spots",
+    "url" : "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?mod=rss_markets_main"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
+    "url" : "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+    "url" : "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
+    "url" : "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "AWS has a new way to hike prices, and GPUs may just be the beginning",
+    "url" : "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
+    "url" : "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+    "url" : "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "url" : "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+    "url" : "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Mistral AI discloses breach, asks users to rotate credentials",
+    "url" : "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+    "url" : "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Japan suspends some online services after My Number Portal breach",
+    "url" : "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Asian banks scramble over AI-assisted hacks",
+    "url" : "https://www.semafor.com/article/12/29/2026/asian-banks-scramble-over-ai-assisted-hacks"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+    "url" : "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+    "url" : "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+    "url" : "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "The recovery of the Morris Worm's original source code, after 38 years",
+    "url" : "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Morning Headlines 12/29/26",
+    "url" : "https://histalk2.com/2026/12/28/morning-headlines-12-29-26/"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "California clears NorthBay Health's $450M hospital purchase from Providence",
+    "url" : "https://www.fiercehealthcare.com/providers/california-clears-northbay-healths-450m-hospital-purchase-providence"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+    "url" : "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Bill Gates has a new $10B nonprofit with more leeway than the Gates Foundation",
+    "url" : "https://www.geekwire.com/2026/bill-gates-has-a-new-10b-nonprofit-with-more-leeway-than-the-gates-foundation/"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Satya Nadella’s unease about AI: Microsoft CEO openly wonders if people will be better off",
+    "url" : "https://www.geekwire.com/2026/satya-nadellas-unease-about-ai-microsoft-ceo-openly-wonders-if-people-will-be-better-off/"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Mystery solved: Who’s taking over the big Seagen drug plant left empty by Pfizer",
+    "url" : "https://www.geekwire.com/2026/mystery-solved-whos-taking-over-the-big-seagen-drug-plant-left-empty-by-pfizer/"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+    "url" : "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Gaza death toll passes 75,000, Health Ministry says",
+    "url" : "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Putin tells Finland’s president a malfunction sent missile into Finnish territory",
+    "url" : "https://www.washingtonpost.com/world/2026/12/28/putin-tells-finlands-president-malfunction-sent-missile-into-finnish-territory/"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "How Ukrainian Commanders Adapted to the ‘Uncontrolled Chaos’ of Robot Warfare",
+    "url" : "https://www.wsj.com/world/europe/how-ukrainian-commanders-adapted-to-the-uncontrolled-chaos-of-robot-warfare-b907a245?mod=rss_worldnews"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+    "url" : "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+    "url" : "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "India is not prepared for comprehensive regulation of cryptos, finds Parliamentary Standing Committee",
+    "url" : "https://www.thehindu.com/business/Economy/india-is-not-prepared-for-comprehensive-regulation-of-cryptos-finds-parliamentary-standing-committee/article71868849.ece"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "SBI digital services restored after overnight outage; shares slip over 1%",
+    "url" : "https://www.thehindu.com/business/Industry/sbi-digital-services-restored-after-overnight-outage-shares-slip-over-1/article71867774.ece"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Sanctions-hit Banco Exterior de Cuba, Exim Bank in contact for recast of New Delhi’s credit lines: Cuban envoy Aguilera",
+    "url" : "https://www.livemint.com/news/sanctionshit-banco-exterior-de-cuba-exim-bank-in-contact-for-recast-of-new-delhi-s-credit-lines-cuban-envoy-aguilera-11798547890735.html"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
+    "url" : "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Owning the story and outsourcing visuals to AI",
+    "url" : "https://martinfowler.com/articles/never-send-slides/owning-the-story.html"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "AI speed is burning out engineering teams",
+    "url" : "https://leaddev.com/leadership/ai-speed-is-burning-out-engineering-teams?utm_source=leaddev&utm_medium=RSS"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Fragments: December 21",
+    "url" : "https://martinfowler.com/fragments/2026-12-21.html"
+  }, {
+    "date" : "2026-12-29",
+    "headline" : "Junior engineers are shipping without learning",
+    "url" : "https://leaddev.com/software-quality/junior-engineers-are-shipping-without-learning?utm_source=leaddev&utm_medium=RSS"
+  } ],
+  "learnTitlesUsed" : [ "Why weak software, not broken math, is the likelier way in", "Why model checking finds the failures tests miss", "Telling tool changes from constraints that stay put", "Planning for a rising rate of security findings", "Pricing technical debt in dollars before you ask for time", "Treating an ad hierarchy as a graph, not a join", "A probabilistic guard needs a deterministic floor", "Why one connection can still race itself", "Counting requests across an edge without a round trip", "Sorting a system into fast variables and slow ones", "Pinning each record to one database during a live migration", "Making a technical update clear, relevant and actionable", "Ask whether it changed before you fetch it again", "Letting an MCP server return only what the task needs", "Rotating a credential is not revoking trust", "Rehearsing payment failure with a fake processor", "Which parts of a design should you expect to outlast the tools", "Letting workers slow down before dependencies fall over", "Where the bottleneck moves when agents write the code", "Ask for capacity before you admit the work", "One door for many tools: running an MCP gateway", "When a build bot holds the release keys", "What stays yours when the consumer loop goes managed", "Deleting dead flags with agents, and proving each deletion", "Keeping consensus moving when the leader is slow", "Reproduce a claim inside your own walls before you plan on it", "Keeping product context out of a shared core", "Moving an agent's rules out of the prompt and into a checker", "Third-party scripts as a supply-chain surface", "Putting a cache and a fallback in front of LLM search", "Why a result is not yet a result", "Writing down what a dataset promises", "Build first, reconcile later: the Explorer Pattern", "Splitting the decider from the doer in a dispatch system", "When a shared inference server becomes a side channel", "Treating an AI agent as an insider", "Replaying failure on purpose", "Making verification a loop, not a gate", "Why a faster kube-proxy backend is being retired", "Where an AI coding agent's reach should end", "When the disclosure clock runs faster than the patch", "How a quiet bug became a global cascade" ],
+  "problems" : [ "No prices could be fetched. Leave watchlist.movers empty and set asOf to \"unavailable\".", "Earnings calendar unavailable (Received RST_STREAM: Internal error). Leave watchlist.earnings empty." ]
+}
