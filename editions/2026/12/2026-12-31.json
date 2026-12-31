@@ -1,0 +1,408 @@
+{
+  "date": "2026-12-31",
+  "kind": "weekday",
+  "generatedAt": "2026-12-31T15:19:03Z",
+  "frontPage": [
+    {
+      "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "summary": "Brent and WTI crude futures rose 6% after The New York Times reported that President Trump is considering major new strikes on Iran. Oil is heading for its biggest annual gain in 5 years.",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "source": "CNBC",
+      "whyItMatters": "An energy-price shock lands on power-hungry AI buildouts and on inflation expectations that the Fed has just described as stuck."
+    },
+    {
+      "headline": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software and remote logins.",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "source": "BleepingComputer",
+      "whyItMatters": "Teams that depend on ECC, DSA or Diffie-Hellman in TLS, SSH and signing paths now have a concrete reason to inventory those dependencies and schedule post-quantum migration."
+    },
+    {
+      "headline": "European banks shut off online services as cyberattacks surge",
+      "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks, some after security breaches and others as a precaution, amid concern that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "source": "The Record",
+      "whyItMatters": "Precautionary shutdowns show that deliberately degrading service is now part of incident response, and a decision worth rehearsing before it is needed."
+    },
+    {
+      "headline": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+      "summary": "The French government took its tax website offline and suspended driver's license applications after a cyber intrusion. Prime Minister Sébastien Lecornu warned that an unprecedented wave of cyberattacks is disrupting public services.",
+      "url": "https://therecord.media/france-cyberattacks-website-offline",
+      "source": "The Record",
+      "whyItMatters": "One intrusion taking several public services offline points to shared identity and platform dependencies that widen the blast radius."
+    },
+    {
+      "headline": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+      "summary": "The New York Times reports that engineers at SpaceX covertly used Anthropic's AI models to train the Grok chatbot. Anthropic noticed, and access was cut off.",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "The New York Times",
+      "whyItMatters": "For any API-served model, detecting bulk harvesting of outputs is now part of the threat model, alongside the usual abuse controls."
+    },
+    {
+      "headline": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+      "summary": "Minutes of the Federal Reserve's December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank's 2 percent target. Officials said progress on inflation had stalled.",
+      "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+      "source": "The New York Times",
+      "whyItMatters": "A Fed leaning toward hikes keeps pressure on long-duration technology valuations and on the debt financing behind data-center buildouts."
+    },
+    {
+      "headline": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+      "summary": "President Trump signed a bill banning Chinese cars from the US market for the next 15 years. The measure locks China, the world's largest auto exporter, out until at least 2042.",
+      "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+      "source": "The New York Times",
+      "whyItMatters": "The ban extends trade and technology decoupling into connected vehicles and the software they run."
+    }
+  ],
+  "watchlist": {
+    "asOf": "unavailable",
+    "movers": [],
+    "earnings": [],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2027-01-01",
+        "event": "U.S. stock markets closed for New Year's Day",
+        "note": "No trading; positions and orders wait for the next session."
+      },
+      {
+        "date": "2027-01-08",
+        "event": "Jobs report for December (8:30 a.m. ET)",
+        "note": "Watch for labor-market strength, which bears on the Fed's rate path."
+      },
+      {
+        "date": "2027-01-13",
+        "event": "Consumer Price Index for December (8:30 a.m. ET)",
+        "note": "Watch inflation data after the Fed minutes said progress had stalled."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+          "summary": "Copper futures rallied after President Trump imposed a 15% US tariff on refined copper imports from Jan. 1. CNBC reports the duty rises to 30% in 2028.",
+          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes",
+          "summary": "The Wall Street Journal reports bitcoin was more than 5% higher after signs of growing consensus among developers on quantum-proofing the technology.",
+          "url": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main",
+          "source": "The Wall Street Journal"
+        },
+        {
+          "headline": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
+          "summary": "The New York Times reports the S&P 500 entered the final trading day up 7 percent for the year, after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.",
+          "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+          "summary": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming.",
+          "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+          "summary": "TestMu AI introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices.",
+          "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network",
+          "summary": "NeuralSat, a $3.2m pre-seed orbital data center startup, has contracted EnduroSat, a flight-proven manufacturer, for its Neuron-0 orbital compute relay network.",
+          "url": "https://www.datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network/",
+          "source": "Data Center Dynamics"
+        },
+        {
+          "headline": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+          "summary": "A Texas congressman is challenging the permitting process for a SpaceX-linked gas plant, and environmental groups have raised concern over the portable status of its turbines.",
+          "url": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+          "source": "Data Center Dynamics"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign Against LiteLLM Gateways and MCP Servers",
+          "summary": "Symantec reported Mooncrack, a campaign against LiteLLM proxies and MCP tool interfaces, seen on one honeypot from a single IP. The actor tried credential spraying, SSRF to AWS metadata and SQL injection; no payloads executed. Recommended controls include removing admin endpoints from public access, enforcing IMDSv2 and restricting egress.",
+          "url": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Zoho confirms data breach after hackers compromise employee accounts",
+          "summary": "Zoho disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.",
+          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "New Vim flaw allows Linux, macOS command execution when opening files",
+          "summary": "BleepingComputer reports a vulnerability in the terminal-based Vim editor that allows attackers to run arbitrary operating system commands when a file is opened on Linux and other Unix-like systems.",
+          "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+          "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+          "summary": "The Bittensor foundation said developers had not applied a previously released security fix when attackers exploited a wallet migration flaw to steal 229,000 TAO.",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+          "source": "The Block"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+          "summary": "The Kubernetes blog says that in large clusters etcd is no longer the usual bottleneck; kube-apiserver instead hits a Go garbage collection wall, because updating an object means decoding, converting, merging and encoding the whole object. The v1.38 work targets that by cutting allocations.",
+          "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+          "source": "Kubernetes Blog"
+        },
+        {
+          "headline": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+          "summary": "Kubernetes v1.38 introduces an alpha feature that lets individual Pods set their own process ID limits, building on node-level PID limiting available since 1.14.",
+          "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+          "source": "Kubernetes Blog"
+        },
+        {
+          "headline": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+          "summary": "Netflix describes rebuilding the platform that runs machine learning over every title it receives, producing assets such as artwork, clips and synopses and insights such as tags and maturity ratings. The team found that most of the old pipeline was waiting.",
+          "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+          "source": "Netflix Tech Blog"
+        },
+        {
+          "headline": "Ruby 4.1.0 addresses the RAMpocalypse",
+          "summary": "Ruby 4.1.0 cuts memory usage by 16% on railsbench, adds per-Ractor garbage collection and readies ZJIT for production, according to The Register.",
+          "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
+          "source": "The Register"
+        },
+        {
+          "headline": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
+          "summary": "Airbus is laying the groundwork to move sensitive workloads from AWS to a French cloud by the end of 2028, while leaving plenty of other workloads on AWS.",
+          "url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+          "source": "The Register"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": [
+        {
+          "headline": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
+          "summary": "Medicare says it is 'crushing' waste, fraud and abuse with AI-backed prior authorizations. Critics are raising concerns about denials of care and a lack of information about appeals.",
+          "url": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
+          "source": "MarketWatch"
+        },
+        {
+          "headline": "STAT+: 3 key issues to watch at the FDA in 2027",
+          "summary": "STAT lists three issues to watch at the FDA in 2027, including that Bernie Sanders is in charge of a crucial funding bill and that the rise of AI presents major challenges.",
+          "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
+          "source": "STAT"
+        },
+        {
+          "headline": "Opinion: How the U.S. medical school association thinks about AI",
+          "summary": "Leaders of the US medical school association write that educators in medicine and other health professions must adopt new methods to determine what works, for whom and in what setting.",
+          "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
+          "source": "STAT"
+        }
+      ]
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "The year in Microsoft: A $357B plunge, a wild rebound, political clashes and buyouts for thousands",
+          "summary": "GeekWire's year in review says Microsoft lost $357 billion in market value in a single day in January 2026, then gained nearly $450 billion in a day in July.",
+          "url": "https://www.geekwire.com/2026/the-year-in-microsoft-a-357b-plunge-a-wild-rebound-political-clashes-and-buyouts-for-thousands/",
+          "source": "GeekWire",
+          "tags": [
+            "MSFT"
+          ]
+        },
+        {
+          "headline": "Washington state to receive $9.6M in $337M Snapchat settlement over youth safety claims",
+          "summary": "Washington state will receive $9.6M of a $337M Snapchat settlement over youth safety claims. Teens will face default daily time limits and overnight blocks, following a similar multistate settlement with Meta in August.",
+          "url": "https://www.geekwire.com/2026/washington-state-to-receive-9-6m-in-337m-snapchat-settlement-over-youth-safety-claims/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "What’s that solar farm worth? This startup is building a Zillow for clean energy",
+          "summary": "Climate tech startup Buckstop will launch in January a 'Zillow for solar installations' tool that helps owners and buyers work out what a facility is worth.",
+          "url": "https://www.geekwire.com/2026/whats-that-solar-farm-worth-this-startup-is-building-a-zillow-for-clean-energy/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "Is it art? UW researchers used AI to map Seattle’s murals, sculptures and tagged trash cans",
+          "summary": "University of Washington researchers used AI to scan Google Street View and build a searchable map of Seattle's murals, sculptures and other street art.",
+          "url": "https://www.geekwire.com/2026/is-it-art-uw-researchers-used-ai-to-map-seattles-murals-sculptures-and-tagged-trash-cans/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+          "summary": "The Pentagon says China rehearsed ways to keep US forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island.",
+          "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "summary": "Russia and Ukraine entered a two-day New Year ceasefire and are set to swap more prisoners. A third holiday truce is set for Jan. 6 to Jan. 8 for Orthodox Christmas.",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+          "source": "NPR"
+        },
+        {
+          "headline": "Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions",
+          "summary": "A federal judge called the arguments of Google, Meta and TikTok 'unpersuasive', clearing the way for a California state law restricting them to take effect on Friday.",
+          "url": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
+          "source": "The New York Times",
+          "tags": [
+            "GOOGL",
+            "META"
+          ]
+        },
+        {
+          "headline": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+          "summary": "Snap settled with a coalition of 38 state attorneys general over child social media use, for up to $500 million, four months after Meta's agreement.",
+          "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "China's factory activity contracts for a third straight month",
+          "summary": "China's factory activity contracted for a third straight month. The non-manufacturing PMI came in at 50, compared with 49.7 in November.",
+          "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+          "summary": "An Indian minister said at least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir.",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+          "source": "NPR"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL",
+          "summary": "Petronet LNG declared force majeure for supplies to IOCL, BPCL and GAIL. The Hindu notes that before the conflict, Qatar was traditionally India's largest and most reliable LNG supplier.",
+          "url": "https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services",
+          "summary": "ICICI Bank's mobile app and internet banking services were disrupted, the latest digital outage at an Indian bank, amid heightened cybersecurity concerns after a succession of incidents involving suspected unauthorised access.",
+          "url": "https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Modi’s first term saw lowest average growth since 1999, new government data show",
+          "summary": "The Hindu reports that new back-series government data show growth in Modi's second term was the second-slowest, despite a smaller COVID impact and a better recovery than earlier estimated.",
+          "url": "https://www.thehindu.com/business/Economy/modis-first-term-saw-lowest-average-growth-since-1999-new-government-data-shows/article71876584.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+          "summary": "CNBC reports that gold's worst drop since 2013 puts India's booming loan industry at risk; Bain Capital, Blackstone and MUFG invested in Indian shadow lenders earlier this year.",
+          "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "Owning the story and outsourcing visuals to AI",
+          "summary": "Martin Fowler's post says AI can generate slides and videos but does best after the narrative is settled; writing it as a speech or script gives AI a tight specification to design against.",
+          "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+          "source": "Martin Fowler"
+        },
+        {
+          "headline": "Approaching security as risks accelerate.",
+          "summary": "The blog notes a week of security news, with the NSA's advisory, speculation on Twitter and a writeup from Filippo Valsorda, and argues that the more important theme behind it is how to approach security as risks accelerate.",
+          "url": "https://lethain.com/security-strategy/",
+          "source": "Irrational Exuberance"
+        },
+        {
+          "headline": "Everything that hasn't changed",
+          "summary": "A post drawn from a recent talk argues that much has not changed in the past few years, citing the many times the author has had to relearn practices and tools over a career.",
+          "url": "https://lethain.com/everything-that-hasnt-changed/",
+          "source": "Irrational Exuberance"
+        },
+        {
+          "headline": "AI makes engineers look more senior than they are",
+          "summary": "LeadDev examines how to assess engineering seniority in the age of AI.",
+          "url": "https://leaddev.com/ai/ai-makes-engineers-look-more-senior-than-they-are?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev"
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "System design",
+    "format": "explainer",
+    "title": "Moving a data lake by running both homes at once",
+    "body": "Uber has finished a three-year migration of a 750 petabyte, on-premises Hadoop-based data lake to Google Cloud Platform without interrupting production. InfoQ's report credits one decision above the rest: Uber ran the data lake as a hybrid environment spanning on-premises and cloud infrastructure while the move was under way.\n\nTake the design idea on its own terms. A migration of this size cannot be a cutover, because a cutover bets everything on one date. Treating the old and new homes as one logical system for a long period turns the move into many small, reversible steps. Each dataset or pipeline can move when it is ready, and each step can be checked against the system that is still running.\n\nThat choice has costs worth naming. A hybrid period means paying for two environments at once, and it means data and jobs now cross a boundary that did not exist before. Latency, egress cost and failure modes at that boundary are new, and a design that ignores them will find them in production. Consistency also needs an answer: at any moment, each piece of data should have one place that is authoritative, so readers never have to guess which copy is current.\n\nWhat to take into your own designs. First, decide up front how long the hybrid state will last and who owns the boundary between the two sides; a temporary seam tends to become permanent without an owner. Second, move in units that can be rolled back, and define what passing looks like before each move rather than after. Third, keep production consumers unaware of where data lives, so that location becomes a routing decision instead of a code change in every client. Fourth, measure the seam itself, with traffic, error rates and cost, since it is where surprises collect.\n\nThe source is a news summary, so the details of Uber's tooling are not covered here. Read the original engineering write-up before copying specifics; the principle, not the mechanism, is what this piece draws from it.",
+    "url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "Most cardiovascular disease is preventable, and stopping plaque from building up in the arteries is the key goal, so ask a clinician how the updated guidelines calculate your risk and which habits lower it.",
+      "url": "https://theconversation.com/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it-299315"
+    },
+    "eating": {
+      "tip": "You do not have to give up favorite foods to manage weight; the advice is to develop your own ways of eating mindfully.",
+      "url": "https://theconversation.com/im-a-weight-loss-doctor-and-here-are-5-myths-i-wish-my-patients-would-ignore-and-1-thing-i-always-recommend-298449"
+    },
+    "productivity": {
+      "tip": "To make a habit stick, start with the two-minute rule: shrink the habit to something that takes two minutes so it is easy to begin.",
+      "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2027-01-01",
+      "note": "U.S. stock markets closed for New Year's Day"
+    },
+    {
+      "date": "2027-01-08",
+      "note": "Jobs report for December (8:30 a.m. ET)"
+    },
+    {
+      "date": "2027-01-13",
+      "note": "Consumer Price Index for December (8:30 a.m. ET)"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 61,
+    "fetchesFailed": [
+      "The Chip Letter",
+      "The Seattle Times",
+      "The Indian Express",
+      "Zen Habits",
+      "Netflix Tech Blog"
+    ],
+    "sectionsShort": [],
+    "fullReads": 0
+  }
+}
