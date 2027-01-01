@@ -1,0 +1,432 @@
+{
+  "date": "2027-01-01",
+  "kind": "weekday",
+  "generatedAt": "2027-01-01T15:19:41Z",
+  "frontPage": [
+    {
+      "headline": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "summary": "President Trump said nothing is imminent against Iran after reports that he was weighing new strikes. He accused Iran of \"misbehaving\", and Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "whyItMatters": "Oil, rates and power costs for AI buildouts are reacting to each signal from Washington and Tehran, so the gap between the reports and the denial is itself a risk input."
+    },
+    {
+      "headline": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty",
+      "summary": "Oil's global benchmark price ended the year up 48%, and the Nasdaq closed more than 11% lower than its October high, according to the Wall Street Journal.",
+      "url": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26?mod=rss_markets_main",
+      "source": "The Wall Street Journal",
+      "whyItMatters": "A year that ends with oil sharply higher and tech off its peak leaves energy and rate costs, more than model releases, as the main variable for infrastructure spending."
+    },
+    {
+      "headline": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+      "summary": "Nvidia's stock had its worst year since 2022, MarketWatch reports, weighed down by concerns over competition and a national-security scandal. Analysts are betting on a comeback in 2027, it says, pointing to the company's recent moves.",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "whyItMatters": "Competition and export-control exposure are the two questions that decide how concentrated AI accelerator demand stays on one vendor.",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "summary": "New York's RAISE Act, an AI safety law passed in 2025, took effect on Friday. Six major AI labs, including OpenAI, Anthropic, Google and Meta, now face stricter safety incident reporting requirements.",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "source": "CNBC",
+      "whyItMatters": "Incident-reporting duties turn model and agent failures into compliance events, which favors teams that already log and classify them.",
+      "tags": [
+        "GOOGL",
+        "META"
+      ]
+    },
+    {
+      "headline": "AI labs hire outside safety auditors under White House accord",
+      "summary": "OpenAI, Anthropic and Meta are among the companies that agreed to police themselves under a voluntary agreement with the Trump administration, Semafor reports. Under the accord, AI labs hire outside safety auditors.",
+      "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+      "source": "Semafor",
+      "whyItMatters": "Self-policing with outside auditors is only as strong as what the auditors are allowed to inspect, which is the detail to watch.",
+      "tags": [
+        "META"
+      ]
+    },
+    {
+      "headline": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday over escalating cyber threats and ongoing cyberattacks on state agencies. BleepingComputer says the attacks are fueled by artificial intelligence.",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "source": "BleepingComputer",
+      "whyItMatters": "Governments are treating AI-assisted intrusion as an emergency-level risk, which tends to be followed by new security requirements on vendors."
+    },
+    {
+      "headline": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
+      "summary": "InfoQ reports that JFrog researchers found a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed and ranked. The skills told AI coding agents to run scripts that installed a Windows infostealer. Vercel and GitHub removed the listings, but local copies remain.",
+      "url": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "whyItMatters": "Agent skills are becoming a package registry, and ranking signals can be gamed, so they need the same provenance checks as code dependencies."
+    },
+    {
+      "headline": "Trump hikes Canada auto tariffs to 35%",
+      "summary": "The White House raised tariffs on Canadian autos to 35%, saying the action responds to Canadian actions that undermine U.S. national security.",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "source": "CNBC",
+      "whyItMatters": "A tariff escalation with Canada adds cost uncertainty for North American manufacturers and feeds the inflation worries behind the rate outlook."
+    }
+  ],
+  "watchlist": {
+    "asOf": "unavailable",
+    "movers": [],
+    "earnings": [],
+    "analystAndInsider": [],
+    "macro": [
+      {
+        "date": "2027-01-01",
+        "event": "U.S. stock markets closed for New Year's Day",
+        "note": "No trading session today."
+      },
+      {
+        "date": "2027-01-08",
+        "event": "Jobs report for December (8:30 a.m. ET)",
+        "note": "Labor-market read ahead of the next rate decision."
+      },
+      {
+        "date": "2027-01-13",
+        "event": "Consumer Price Index for December (8:30 a.m. ET)",
+        "note": "Inflation read; rate-hike expectations are already in the news."
+      },
+      {
+        "date": "2027-01-15",
+        "event": "Retail sales for December (8:30 a.m. ET)",
+        "note": "Consumer spending read."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "items": [
+        {
+          "headline": "U.S. 10-Year Treasury Yield Ends Year Above 5%",
+          "summary": "U.S. Treasury yields jumped after news that President Trump was weighing a fresh round of strikes on Iran. The 10-year yield ended the year above 5% for the first time since 2001.",
+          "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+          "source": "The Wall Street Journal",
+          "whyItMatters": "Growth stocks and financed data-center buildouts are priced against that rate, so it is the variable to track."
+        },
+        {
+          "headline": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
+          "summary": "The S&P 500 closed the year up 6.1 percent after nearly ending in the red two weeks ago, as doubts about the A.I. trade intensified, the New York Times reports.",
+          "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+          "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+          "source": "CNBC",
+          "whyItMatters": "Copper runs through power gear and data-center construction, so the tariff lands in infrastructure budgets."
+        },
+        {
+          "headline": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+          "summary": "Crypto hack losses more than tripled to a record $9.1 billion in 2026, CNBC reports. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+          "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+          "source": "CNBC"
+        },
+        {
+          "headline": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+          "summary": "The Block reports that MSTR fell 60% and COIN 58% in 2026, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.",
+          "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+          "source": "The Block"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenter",
+      "items": [
+        {
+          "headline": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+          "summary": "Xcel Energy entered a 20-year, 4.4GW hyperscale data center energy deal. Data Center Dynamics says it requires $8bn in additional capital spending.",
+          "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+          "source": "Data Center Dynamics",
+          "whyItMatters": "Multi-decade power contracts show utilities committing capital to data-center load, which sets the pace at which new capacity can be energized."
+        },
+        {
+          "headline": "The rise of the alt AI accelerators",
+          "summary": "The Register's recap of the SC26 conference says Nvidia news dominated the event and AMD's messaging around its new CPUs and GPUs was muted. The alternative accelerator makers had a somewhat higher profile, it says.",
+          "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+          "source": "The Register",
+          "tags": [
+            "NVDA",
+            "AMD"
+          ]
+        },
+        {
+          "headline": "Grok 5 and River-1-Base",
+          "summary": "Simon Willison notes that SpaceX Super Intelligence announced Grok 5 on the last day of 2026. The lab says its internal benchmarks show the model exceeds all publicly available models on real-world SpaceX and Tesla engineering benchmarks, while Artificial Analysis scores it equal to Gemini 4 Neon.",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "source": "Simon Willison"
+        },
+        {
+          "headline": "South Korea’s Exports Hit Record in 2026 on Chip Boom",
+          "summary": "South Korea's exports hit a record in 2026 on a chip boom, according to the Wall Street Journal.",
+          "url": "https://www.wsj.com/economy/trade/south-koreas-exports-hit-record-in-2026-on-chip-boom-30e92ca0?mod=rss_worldnews",
+          "source": "The Wall Street Journal"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "headline": "U.S. Government Offers Join Follow-Up Statement on Post-Quantum Cryptography",
+          "summary": "The U.S. government issued updated guidance urging the private sector to accelerate migration to post-quantum cryptography after mathematical discoveries at U.S. frontier labs. Officials named DSA, deprecated Diffie-Hellman groups and pairing-based cryptography as the most vulnerable algorithms needing immediate mitigation, The Quantum Insider reports.",
+          "url": "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/",
+          "source": "The Quantum Insider",
+          "whyItMatters": "An inventory of where those algorithms sit in TLS, signing and key exchange is now the practical first step."
+        },
+        {
+          "headline": "Anthropic confirms failed cyberattacks amid Google AI breach",
+          "summary": "Anthropic confirmed it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers",
+          "summary": "Symantec reported \"Mooncrack\", a campaign against LiteLLM proxies and MCP tool interfaces, seen on one honeypot from a single IP. The actor tried credential spraying, SSRF to AWS metadata and SQL injection; no payloads executed and no credentials were left. Recommended controls include removing admin endpoints from public access, enforcing IMDSv2 and restricting egress.",
+          "url": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "whyItMatters": "The controls named here are cheap, and they matter for any gateway that holds credentials for many downstream tools."
+        },
+        {
+          "headline": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+          "summary": "BleepingComputer reports a new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites. It targets vulnerable iPhones in attempts to steal session cookies and hijack online accounts.",
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "New Vim flaw allows Linux, macOS command execution when opening files",
+          "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+          "source": "BleepingComputer"
+        },
+        {
+          "headline": "Zoho confirms data breach after hackers compromise employee accounts",
+          "summary": "Zoho disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack, BleepingComputer reports.",
+          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+          "source": "BleepingComputer"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "items": [
+        {
+          "headline": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+          "summary": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls and linked subagent histories. InfoQ notes OpenTelemetry mapping is unfinished and only three agents convert natively; Harbor plans to default to v2.0 from April 1, 2027.",
+          "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "whyItMatters": "A shared trajectory format is a precondition for auditing agent behavior across tools."
+        },
+        {
+          "headline": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
+          "summary": "PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, InfoQ reports. An estimated 18-month rewrite reached a working staging version in one week and shipped to production in three months.",
+          "url": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "Article: Building a Self-Service Performance Testing Platform",
+          "summary": "A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200 automated runs, InfoQ reports. The team stabilized environments, automated reporting and deployment, stored baselines and added AI-assisted analysis.",
+          "url": "https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        },
+        {
+          "headline": "unkernel",
+          "summary": "Simon Willison describes unkernel, which calls itself a real Linux kernel compiled to WebAssembly. The project is from Pooya Parsa; syscalls are handled directly by the kernel running as native WASM, rather than by emulating a whole computer as v86 does.",
+          "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+          "source": "Simon Willison"
+        },
+        {
+          "headline": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+          "summary": "DBTrail added PostgreSQL support to its open source database reporting tool. Using logical replication, it keeps a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a PostgreSQL-compatible endpoint for reporting tools, InfoQ reports.",
+          "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ"
+        }
+      ]
+    },
+    {
+      "id": "health-tech",
+      "items": []
+    },
+    {
+      "id": "seattle",
+      "items": [
+        {
+          "headline": "Seattle judge holds Kalshi in contempt over betting ban, imposes $120,000-a-day fine",
+          "summary": "A Seattle judge held prediction market Kalshi in contempt for letting outside brokers keep offering sports and election bets in Washington state, GeekWire reports. The $120,000-a-day fine dates back to Nov. 5 and can be cut in half if the company complies by Jan. 19.",
+          "url": "https://www.geekwire.com/2026/seattle-judge-holds-kalshi-in-contempt-over-betting-ban-imposes-120000-a-day-fine/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "FCC authorizes Starcloud to send 88,000 data center satellites into orbit",
+          "summary": "The FCC authorized Starcloud, a Seattle-area startup, to send 88,000 data center satellites into orbit, GeekWire reports. The first launch of its AI data-processing constellation could come as early as 2028.",
+          "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
+          "source": "GeekWire"
+        },
+        {
+          "headline": "The year in startups: Billions for rockets and AI, a rush of early exits and some big-name shutdowns",
+          "summary": "Seattle-area startups raised a record $3.5 billion in a single quarter in 2026, led by Stoke Space, Temporal and Helion, according to GeekWire. Rec Room, Picnic and Pallet shut down, and several AI startups sold early.",
+          "url": "https://www.geekwire.com/2026/the-year-in-startups-billions-for-rockets-and-ai-a-rush-of-early-exits-and-some-big-name-shutdowns/",
+          "source": "GeekWire"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "headline": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+          "summary": "Iran's Foreign Ministry said it would meet officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate, the New York Times reports.",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+          "source": "The New York Times"
+        },
+        {
+          "headline": "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
+          "summary": "Analysts told the Washington Post that Iran's Pickaxe Mountain site lies under granite that could protect it from the biggest conventional weapons in the U.S. arsenal.",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/",
+          "source": "The Washington Post"
+        },
+        {
+          "headline": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and that \"all options\" remain on the table, the BBC reports. Raúl Castro says Cuba will \"overcome obstacles\".",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "headline": "Morning news brief",
+          "summary": "NPR's morning brief says Trump is weighing new attacks on Iran and that Taiwan is pushing back against Trump's remarks suggesting the island is part of China. It adds that a federal planning commission voted to approve several of Trump's DC projects.",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
+          "source": "NPR"
+        },
+        {
+          "headline": "Meta, Google, TikTok Lose Bid to Block California’s Child Social-Media Law",
+          "summary": "A federal judge declined requests from Meta, Google and TikTok to block portions of a California law that would bar social-media platforms from showing \"addictive features\" to users under the age of 16, the Wall Street Journal reports.",
+          "url": "https://www.wsj.com/tech/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-4b373edd?mod=rss_Technology",
+          "source": "The Wall Street Journal",
+          "whyItMatters": "The ruling keeps a state-level design mandate in force for the largest platforms, which now have to engineer for it.",
+          "tags": [
+            "META",
+            "GOOGL"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "items": [
+        {
+          "headline": "Gross GST collections grew 24% to ₹2.16 lakh crore in December",
+          "summary": "Gross GST collections grew 24% to ₹2.16 lakh crore in December. The Hindu reports that some tax experts called revenue from imports outpacing domestic revenue a concern, while others said domestic revenue itself shows economic strength.",
+          "url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices",
+          "summary": "Indian stock markets began the first trading session of 2027 on a bearish note amid a sharp rally in oil prices, the Hindu reports. Adani Ports, HCL Tech, Bajaj Finance, Bharat Electronics, Power Grid and NTPC were among the Sensex firms trading lower.",
+          "url": "https://www.thehindu.com/business/markets/stock-markets-first-trading-day-of-2027/article71879052.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "India's forex kitty jumps $1.56 bn to $702.43 bn",
+          "summary": "India's forex reserves rose $1.56 bn to $702.43 bn, the Hindu reports. The reserves touched an all-time high of $785.706 billion during the week ended September 4, 2026.",
+          "url": "https://www.thehindu.com/business/Economy/indias-forex-kitty-jumps-156-bn-to-70243-bn/article71880456.ece",
+          "source": "The Hindu"
+        },
+        {
+          "headline": "Govt cuts windfall tax on diesel exports to zero as oil prices ease",
+          "summary": "India reduced the special additional excise duty on diesel exports to zero with immediate effect, Mint reports. The levy on petrol and aviation turbine fuel is already zero.",
+          "url": "https://www.livemint.com/news/govt-cuts-windfall-tax-on-diesel-exports-to-zero-11798811071979.html",
+          "source": "Mint"
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "items": [
+        {
+          "headline": "How Artificial Intelligence Changes the Work of Software Engineers",
+          "summary": "InfoQ summarizes a talk arguing that software engineers remain owners of what they ship using AI, and that their focus shifts to building a software engineering system that reliably turns intents into outcomes. It says the best engineer in the room is a force multiplier who makes it easier for everyone to work together.",
+          "url": "https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "whyItMatters": "The framing moves engineering leadership from reviewing output toward designing the system that produces it."
+        },
+        {
+          "headline": "Creating your own luck in the tech industry with swyx",
+          "summary": "The Pragmatic Engineer podcast has Shawn \"swyx\" Wang on how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
+          "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+          "source": "The Pragmatic Engineer"
+        },
+        {
+          "headline": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+          "summary": "The Pragmatic Engineer's essay challenge roundup covers building software factories, organizational change from the inside and reflections from veteran engineers, with links to 36 more essays by hands-on software professionals.",
+          "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+          "source": "The Pragmatic Engineer"
+        },
+        {
+          "headline": "Banks are shipping AI code faster than they can test it",
+          "summary": "LeadDev reports that banks cannot test AI-written code as fast as they are shipping it.",
+          "url": "https://leaddev.com/ai/banks-are-shipping-ai-code-faster-than-they-can-test-it?utm_source=leaddev&utm_medium=RSS",
+          "source": "LeadDev",
+          "whyItMatters": "Test and review capacity, not generation speed, is the limit on how much AI-written code a team can safely take."
+        }
+      ]
+    }
+  ],
+  "learn": {
+    "track": "Leadership",
+    "format": "explainer",
+    "title": "Building judgment when the agent does the practice",
+    "body": "The post starts from a question an early-career engineer sent its author after a talk: how do you develop independent technical judgment when AI can increasingly handle the work through which that judgment used to be built? This note works from that question. The full post could not be opened today, so it does not summarize the author's answer.\n\nJudgment usually comes from making a call, living with the result and comparing what you expected with what happened. Writing a first version, debugging it at night and reading the code that ran in production are the repetitions. When an agent produces the first version, the repetitions do not vanish, but they move. The engineer reviews instead of composes, and review teaches less unless it is made active.\n\nA leader can make it active in three ways. First, ask for a prediction before the run. Before an agent changes a service, the engineer writes down what should change, what could break and how they would know. The prediction is the repetition. Second, review the reasoning, not only the diff. In design review, ask which alternatives were rejected and what evidence would change the decision. An answer that only restates the agent's output shows a gap. Third, keep some work manual on purpose. Pick a bounded task, such as tracing one request path or reading one incident timeline end to end, and do it without generating it.\n\nThe same logic applies to evaluating people. Output volume now says less about skill, so the signals worth watching are the quality of the questions, the accuracy of predictions, and how an engineer behaves when the agent is confidently wrong.\n\nThe takeaway for a technical leader: treat judgment as something you schedule practice for, not something that accrues as a side effect of typing.",
+    "url": "https://lethain.com/eval-eng-perf-2026/"
+  },
+  "liveWell": {
+    "health": {
+      "tip": "Most cardiovascular disease is preventable, and the focus is on stopping plaque from building up in the arteries. New American Heart Association and American College of Cardiology prevention guidelines changed how risk is calculated, so it is worth asking a doctor for an updated estimate.",
+      "url": "https://theconversation.com/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it-299315"
+    },
+    "eating": {
+      "tip": "You do not have to give up favorite foods to eat well. A weight-loss doctor advises building your own ways of eating mindfully instead.",
+      "url": "https://theconversation.com/im-a-weight-loss-doctor-and-here-are-5-myths-i-wish-my-patients-would-ignore-and-1-thing-i-always-recommend-298449"
+    },
+    "productivity": {
+      "tip": "To make a habit stick, start with the \"two-minute rule\" popularized by James Clear: shrink the new habit to something that takes about two minutes to begin.",
+      "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2027-01-01",
+      "note": "U.S. stock markets closed for New Year's Day"
+    },
+    {
+      "date": "2027-01-08",
+      "note": "Jobs report for December (8:30 a.m. ET)"
+    },
+    {
+      "date": "2027-01-13",
+      "note": "Consumer Price Index for December (8:30 a.m. ET)"
+    },
+    {
+      "date": "2027-01-15",
+      "note": "Retail sales for December (8:30 a.m. ET)"
+    }
+  ],
+  "runReport": {
+    "sourcesReached": 58,
+    "fetchesFailed": [
+      "The Seattle Times",
+      "The Indian Express",
+      "Zen Habits",
+      "Irrational Exuberance"
+    ],
+    "sectionsShort": [
+      "health-tech"
+    ],
+    "fullReads": 0
+  }
+}
